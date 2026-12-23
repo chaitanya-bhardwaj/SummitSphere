@@ -1,4 +1,4 @@
-# SummitSphere Ã°Å¸Ââ€Ã¯Â¸Â
+# SummitSphere 🏔️
 
 A trail guide and trip planner for trekking in India, covering 72 mapped routes across 18 states and union territories.
 
@@ -71,44 +71,44 @@ SummitSphere puts route discovery, live mountain weather, elevation profiles, of
 
 ```text
 SummitSphere/
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ docs/
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ diagrams/                 # Editable Excalidraw architecture & flow diagrams (+ SVGs)
-Ã¢â€â€š   Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ screenshots/              # Live application screenshots
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ backend/
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ app.js                    # Express app factory, CORS, Helmet, rate limits
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ server.js                 # Production server entrypoint (auto-seeds 72 treks on empty DB)
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ localServer.js            # Zero-setup local server (in-memory MongoDB + seeded data)
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ seed.js                   # Idempotent catalogue seeder (--force to reset)
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ treksSeed.json            # 72 curated treks with guides, seasons, budgets & sources
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ trailExtras.json          # 137 gallery WebP photos + 153 sourced trail reports
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ tracks/                   # OpenStreetMap polyline geometry JSON files
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ models/                   # Trek, User, Review, Bookmark (+ Trip in tripRoutes)
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ controllers/              # trekController, userController, reviewController, weatherController
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ routes/                   # trek, trip, review, bookmark, user, admin, weather, health
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ middleware/               # requireAuth, upload (Cloudinary / data-URI fallback), validate
-Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ utils/                    # catalog (slugs/thumbs/extras), external (caching/DEM), trails, emailService
-Ã¢â€â€š   Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ test/                     # 14 backend integration & health tests
-Ã¢â€â€š
-Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ frontend/
-    Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ public/
-    Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ _redirects            # Cloudflare Pages SPA fallback routing
-    Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ robots.txt            # Crawler rules & sitemap reference
-    Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ sitemap.xml           # 74 static & /trek/:slug URLs
-    Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ manifest.webmanifest  # Installable PWA metadata
-    Ã¢â€â€š   Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ sw.js                 # Service Worker caching app shell & saved offline guides
-    Ã¢â€â€š   Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ treks/                # HD WebP covers (up to 1920px), 960x640 thumbnails & gallery assets
-    Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ vitest.config.ts          # Vitest + jsdom test configuration
-    Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ src/
-        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ App.tsx               # Lazy-loaded routes, ErrorBoundary & MobileBottomNav
-        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ index.css             # Warm stone, forest green & charcoal theme styles
-        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ pages/                # Home, TrekFinder, TrekDetails, Trips, TripPlanner, SharedTrip,
-        Ã¢â€â€š                         # Profile, Bookmarks, CreateTrek, EditTrek, AdminDashboard, Auth pages
-        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ components/           # Navbar, MobileBottomNav, DiscoveryBar, TrekCard, CatalogMap,
-        Ã¢â€â€š                         # CompareTray, TrekMap, Elevation, WeatherWidget, ReviewList, ReviewForm, TrekPDF, ErrorBoundary
-        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ lib/                  # api, discovery, packing, offline, imageCompress, trekGuide, trekImages
-        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ hooks/                # useCatalogue, useAuthContext, useLogin, useSignup, useLogout, useDebounce
-        Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ context/              # AuthContext, DarkModeContext
-        Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ types/                # Shared TypeScript interfaces
+├── docs/
+│   ├── diagrams/                 # Editable Excalidraw architecture & flow diagrams (+ SVGs)
+│   └── screenshots/              # Live application screenshots
+├── backend/
+│   ├── app.js                    # Express app factory, CORS, Helmet, rate limits
+│   ├── server.js                 # Production server entrypoint (auto-seeds 72 treks on empty DB)
+│   ├── localServer.js            # Zero-setup local server (in-memory MongoDB + seeded data)
+│   ├── seed.js                   # Idempotent catalogue seeder (--force to reset)
+│   ├── treksSeed.json            # 72 curated treks with guides, seasons, budgets & sources
+│   ├── trailExtras.json          # 137 gallery WebP photos + 153 sourced trail reports
+│   ├── tracks/                   # OpenStreetMap polyline geometry JSON files
+│   ├── models/                   # Trek, User, Review, Bookmark (+ Trip in tripRoutes)
+│   ├── controllers/              # trekController, userController, reviewController, weatherController
+│   ├── routes/                   # trek, trip, review, bookmark, user, admin, weather, health
+│   ├── middleware/               # requireAuth, upload (Cloudinary / data-URI fallback), validate
+│   ├── utils/                    # catalog (slugs/thumbs/extras), external (caching/DEM), trails, emailService
+│   └── test/                     # 14 backend integration & health tests
+│
+└── frontend/
+    ├── public/
+    │   ├── _redirects            # Cloudflare Pages SPA fallback routing
+    │   ├── robots.txt            # Crawler rules & sitemap reference
+    │   ├── sitemap.xml           # 74 static & /trek/:slug URLs
+    │   ├── manifest.webmanifest  # Installable PWA metadata
+    │   ├── sw.js                 # Service Worker caching app shell & saved offline guides
+    │   └── treks/                # HD WebP covers (up to 1920px), 960x640 thumbnails & gallery assets
+    ├── vitest.config.ts          # Vitest + jsdom test configuration
+    └── src/
+        ├── App.tsx               # Lazy-loaded routes, ErrorBoundary & MobileBottomNav
+        ├── index.css             # Warm stone, forest green & charcoal theme styles
+        ├── pages/                # Home, TrekFinder, TrekDetails, Trips, TripPlanner, SharedTrip,
+        │                         # Profile, Bookmarks, CreateTrek, EditTrek, AdminDashboard, Auth pages
+        ├── components/           # Navbar, MobileBottomNav, DiscoveryBar, TrekCard, CatalogMap,
+        │                         # CompareTray, TrekMap, Elevation, WeatherWidget, ReviewList, ReviewForm, TrekPDF, ErrorBoundary
+        ├── lib/                  # api, discovery, packing, offline, imageCompress, trekGuide, trekImages
+        ├── hooks/                # useCatalogue, useAuthContext, useLogin, useSignup, useLogout, useDebounce
+        ├── context/              # AuthContext, DarkModeContext
+        └── types/                # Shared TypeScript interfaces
 ```
 
 ---
@@ -221,7 +221,7 @@ npm run build
 
 ## Data Sources & Attribution
 
-- **Map & route tracks**: Route polylines Ã‚Â© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL) via [Waymarked Trails](https://hiking.waymarkedtrails.org/) (44 route relations and 28 assembled way routes). Interactive basemaps via Esri World Topo & World Imagery.
+- **Map & route tracks**: Route polylines © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL) via [Waymarked Trails](https://hiking.waymarkedtrails.org/) (44 route relations and 28 assembled way routes). Interactive basemaps via Esri World Topo & World Imagery.
 - **Weather & terrain**: [Open-Meteo](https://open-meteo.com/) forecasts and [Copernicus DEM](https://open-meteo.com/en/docs/elevation-api) elevation data.
 - **Photography**: Curated Wikimedia Commons photos converted to local WebP thumbnails and gallery assets, with per-photo author and licence credits listed inside each trek's **Sources & credits** section.
 - **Guides & trail reports**: Durations, seasons, distances, and per-person local budgets are estimates (excluding travel to the region). Every trek links directly to its reference sources.
@@ -232,4 +232,4 @@ npm run build
 
 **Chaitanya Bhardwaj**
 
-[Portfolio](https://chaitanya-bhardwaj.is-a.dev) Ã‚Â· [GitHub](https://github.com/chaitanya-bhardwaj) Ã‚Â· [LinkedIn](https://www.linkedin.com/in/chaitanya-bhardwaj-1a1a81372/) Ã‚Â· [chaitanyabh97@gmail.com](mailto:chaitanyabh97@gmail.com)
+[Portfolio](https://chaitanya-bhardwaj.is-a.dev) · [GitHub](https://github.com/chaitanya-bhardwaj) · [LinkedIn](https://www.linkedin.com/in/chaitanya-bhardwaj-1a1a81372/) · [chaitanyabh97@gmail.com](mailto:chaitanyabh97@gmail.com)
