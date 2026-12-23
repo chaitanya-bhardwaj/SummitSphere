@@ -552,7 +552,15 @@ const TrekDetails = () => {
                   center={trek.geometry ? [trek.geometry.coordinates[1], trek.geometry.coordinates[0]] : undefined}
                 />
               </Suspense>
-              {!fromOfflineCache && <Elevation key={trek._id} id={trek._id} />}
+              {!fromOfflineCache && (
+                <Elevation
+                  key={trek._id}
+                  id={trek._id}
+                  lines={trek.lines}
+                  itinerary={trek.itinerary}
+                  coordinates={trek.geometry?.coordinates}
+                />
+              )}
             </div>
 
             {glanceRows.length > 0 && (

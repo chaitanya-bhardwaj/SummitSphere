@@ -25,7 +25,10 @@ async function fetchJson(url) {
     headers: { 'User-Agent': 'SummitSphere/2.0 (Indian trekking directory)' },
     signal: AbortSignal.timeout(15000),
   });
-  if (!response.ok) throw Error('Upstream unavailable');
+  if (!response.ok) {
+    console.warn(`Upstream ${response.status} for ${new URL(url).hostname}${new URL(url).pathname}`);
+    throw Error(`Upstream unavailable (${response.status})`);
+  }
   return response.json();
 }
 

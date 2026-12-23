@@ -73,6 +73,37 @@ function reading(value: number | null | undefined, unit: string) {
   return value == null ? '—' : Math.round(value) + unit;
 }
 
+async function fetchDirectForecast(lat: number, lon: number, signal: AbortSignal): Promise<WeatherDay[]> {
+  const query = new URLSearchParams({
+    latitude: Number(lat).toFixed(5),
+    longitude: Number(lon).toFixed(5),
+    daily: 'weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,snowfall_sum,relative_humidity_2m_mean,wind_speed_10m_max',
+    timezone: 'Asia/Kolkata',
+    forecast_days: '7',
+  });
+  const res = await fetch('https://api.open-meteo.com/v1/forecast?' + query, { signal });
+  if (!res.ok) throw Error('Forecast unavailable');
+  const { daily } = await res.json();
+  if (!daily?.time || daily.time.length !== 7) throw Error('Incomplete forecast');
+  return daily.time.map((date: string, i: number) => {
+    const low = daily.temperature_2m_min[i];
+    const high = daily.temperature_2m_max[i];
+    const code = daily.weather_code[i];
+    if (![low, high, code].every(Number.isFinite)) throw Error('Incomplete forecast');
+    return {
+      date,
+      low,
+      high,
+      code,
+      rain: daily.precipitation_probability_max?.[i] ?? null,
+      precipitation: daily.precipitation_sum?.[i] ?? null,
+      snow: daily.snowfall_sum?.[i] ?? null,
+      humidity: daily.relative_humidity_2m_mean?.[i] ?? null,
+      wind: daily.wind_speed_10m_max?.[i] ?? null,
+    };
+  });
+}
+
 export default function WeatherWidget({ lat, lon }: { lat: number; lon: number }) {
   const [days, setDays] = useState<WeatherDay[]>();
   const [selected, setSelected] = useState(0);
@@ -81,6 +112,10 @@ export default function WeatherWidget({ lat, lon }: { lat: number; lon: number }
   useEffect(() => {
     const ctrl = new AbortController();
     apiFetch<WeatherDay[]>('/api/weather?lat=' + lat + '&lon=' + lon, { signal: ctrl.signal })
+      .catch(() => {
+        if (ctrl.signal.aborted) throw new DOMException('Aborted', 'AbortError');
+        return fetchDirectForecast(lat, lon, ctrl.signal);
+      })
       .then((data) => { if (!ctrl.signal.aborted) setDays(data); })
       .catch(() => { if (!ctrl.signal.aborted) setDays([]); });
     return () => ctrl.abort();
