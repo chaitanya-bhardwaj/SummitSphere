@@ -7,4 +7,4 @@ Disallow: /saved
 Disallow: /create
 Disallow: /edit-trek/
 
-Sitemap: https://summitsphere-3ds.pages.dev/sitemap.xml
+Sitemap: https://summitsphere.pages.dev/sitemap.xml
