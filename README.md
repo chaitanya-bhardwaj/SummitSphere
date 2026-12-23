@@ -1,8 +1,8 @@
-# SummitSphere 🏔️
+# SummitSphere ðŸ”ï¸
 
 A trail guide and trip planner for trekking in India, covering 72 mapped routes across 18 states and union territories.
 
-**Live Demo:** [summitsphere.pages.dev](https://summitsphere.pages.dev)
+**Live Demo:** [summitsphere-3ds.pages.dev](https://summitsphere-3ds.pages.dev)
 
 ---
 
@@ -71,44 +71,44 @@ SummitSphere puts route discovery, live mountain weather, elevation profiles, of
 
 ```text
 SummitSphere/
-├── docs/
-│   ├── diagrams/                 # Editable Excalidraw architecture & flow diagrams (+ SVGs)
-│   └── screenshots/              # Live application screenshots
-├── backend/
-│   ├── app.js                    # Express app factory, CORS, Helmet, rate limits
-│   ├── server.js                 # Production server entrypoint (auto-seeds 72 treks on empty DB)
-│   ├── localServer.js            # Zero-setup local server (in-memory MongoDB + seeded data)
-│   ├── seed.js                   # Idempotent catalogue seeder (--force to reset)
-│   ├── treksSeed.json            # 72 curated treks with guides, seasons, budgets & sources
-│   ├── trailExtras.json          # 137 gallery WebP photos + 153 sourced trail reports
-│   ├── tracks/                   # OpenStreetMap polyline geometry JSON files
-│   ├── models/                   # Trek, User, Review, Bookmark (+ Trip in tripRoutes)
-│   ├── controllers/              # trekController, userController, reviewController, weatherController
-│   ├── routes/                   # trek, trip, review, bookmark, user, admin, weather, health
-│   ├── middleware/               # requireAuth, upload (Cloudinary / data-URI fallback), validate
-│   ├── utils/                    # catalog (slugs/thumbs/extras), external (caching/DEM), trails, emailService
-│   └── test/                     # 14 backend integration & health tests
-│
-└── frontend/
-    ├── public/
-    │   ├── _redirects            # Cloudflare Pages SPA fallback routing
-    │   ├── robots.txt            # Crawler rules & sitemap reference
-    │   ├── sitemap.xml           # 74 static & /trek/:slug URLs
-    │   ├── manifest.webmanifest  # Installable PWA metadata
-    │   ├── sw.js                 # Service Worker caching app shell & saved offline guides
-    │   └── treks/                # HD WebP covers (up to 1920px), 960x640 thumbnails & gallery assets
-    ├── vitest.config.ts          # Vitest + jsdom test configuration
-    └── src/
-        ├── App.tsx               # Lazy-loaded routes, ErrorBoundary & MobileBottomNav
-        ├── index.css             # Warm stone, forest green & charcoal theme styles
-        ├── pages/                # Home, TrekFinder, TrekDetails, Trips, TripPlanner, SharedTrip,
-        │                         # Profile, Bookmarks, CreateTrek, EditTrek, AdminDashboard, Auth pages
-        ├── components/           # Navbar, MobileBottomNav, DiscoveryBar, TrekCard, CatalogMap,
-        │                         # CompareTray, TrekMap, Elevation, WeatherWidget, ReviewList, ReviewForm, TrekPDF, ErrorBoundary
-        ├── lib/                  # api, discovery, packing, offline, imageCompress, trekGuide, trekImages
-        ├── hooks/                # useCatalogue, useAuthContext, useLogin, useSignup, useLogout, useDebounce
-        ├── context/              # AuthContext, DarkModeContext
-        └── types/                # Shared TypeScript interfaces
+â”œâ”€â”€ docs/
+â”‚   â”œâ”€â”€ diagrams/                 # Editable Excalidraw architecture & flow diagrams (+ SVGs)
+â”‚   â””â”€â”€ screenshots/              # Live application screenshots
+â”œâ”€â”€ backend/
+â”‚   â”œâ”€â”€ app.js                    # Express app factory, CORS, Helmet, rate limits
+â”‚   â”œâ”€â”€ server.js                 # Production server entrypoint (auto-seeds 72 treks on empty DB)
+â”‚   â”œâ”€â”€ localServer.js            # Zero-setup local server (in-memory MongoDB + seeded data)
+â”‚   â”œâ”€â”€ seed.js                   # Idempotent catalogue seeder (--force to reset)
+â”‚   â”œâ”€â”€ treksSeed.json            # 72 curated treks with guides, seasons, budgets & sources
+â”‚   â”œâ”€â”€ trailExtras.json          # 137 gallery WebP photos + 153 sourced trail reports
+â”‚   â”œâ”€â”€ tracks/                   # OpenStreetMap polyline geometry JSON files
+â”‚   â”œâ”€â”€ models/                   # Trek, User, Review, Bookmark (+ Trip in tripRoutes)
+â”‚   â”œâ”€â”€ controllers/              # trekController, userController, reviewController, weatherController
+â”‚   â”œâ”€â”€ routes/                   # trek, trip, review, bookmark, user, admin, weather, health
+â”‚   â”œâ”€â”€ middleware/               # requireAuth, upload (Cloudinary / data-URI fallback), validate
+â”‚   â”œâ”€â”€ utils/                    # catalog (slugs/thumbs/extras), external (caching/DEM), trails, emailService
+â”‚   â””â”€â”€ test/                     # 14 backend integration & health tests
+â”‚
+â””â”€â”€ frontend/
+    â”œâ”€â”€ public/
+    â”‚   â”œâ”€â”€ _redirects            # Cloudflare Pages SPA fallback routing
+    â”‚   â”œâ”€â”€ robots.txt            # Crawler rules & sitemap reference
+    â”‚   â”œâ”€â”€ sitemap.xml           # 74 static & /trek/:slug URLs
+    â”‚   â”œâ”€â”€ manifest.webmanifest  # Installable PWA metadata
+    â”‚   â”œâ”€â”€ sw.js                 # Service Worker caching app shell & saved offline guides
+    â”‚   â””â”€â”€ treks/                # HD WebP covers (up to 1920px), 960x640 thumbnails & gallery assets
+    â”œâ”€â”€ vitest.config.ts          # Vitest + jsdom test configuration
+    â””â”€â”€ src/
+        â”œâ”€â”€ App.tsx               # Lazy-loaded routes, ErrorBoundary & MobileBottomNav
+        â”œâ”€â”€ index.css             # Warm stone, forest green & charcoal theme styles
+        â”œâ”€â”€ pages/                # Home, TrekFinder, TrekDetails, Trips, TripPlanner, SharedTrip,
+        â”‚                         # Profile, Bookmarks, CreateTrek, EditTrek, AdminDashboard, Auth pages
+        â”œâ”€â”€ components/           # Navbar, MobileBottomNav, DiscoveryBar, TrekCard, CatalogMap,
+        â”‚                         # CompareTray, TrekMap, Elevation, WeatherWidget, ReviewList, ReviewForm, TrekPDF, ErrorBoundary
+        â”œâ”€â”€ lib/                  # api, discovery, packing, offline, imageCompress, trekGuide, trekImages
+        â”œâ”€â”€ hooks/                # useCatalogue, useAuthContext, useLogin, useSignup, useLogout, useDebounce
+        â”œâ”€â”€ context/              # AuthContext, DarkModeContext
+        â””â”€â”€ types/                # Shared TypeScript interfaces
 ```
 
 ---
@@ -221,7 +221,7 @@ npm run build
 
 ## Data Sources & Attribution
 
-- **Map & route tracks**: Route polylines © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL) via [Waymarked Trails](https://hiking.waymarkedtrails.org/) (44 route relations and 28 assembled way routes). Interactive basemaps via Esri World Topo & World Imagery.
+- **Map & route tracks**: Route polylines Â© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL) via [Waymarked Trails](https://hiking.waymarkedtrails.org/) (44 route relations and 28 assembled way routes). Interactive basemaps via Esri World Topo & World Imagery.
 - **Weather & terrain**: [Open-Meteo](https://open-meteo.com/) forecasts and [Copernicus DEM](https://open-meteo.com/en/docs/elevation-api) elevation data.
 - **Photography**: Curated Wikimedia Commons photos converted to local WebP thumbnails and gallery assets, with per-photo author and licence credits listed inside each trek's **Sources & credits** section.
 - **Guides & trail reports**: Durations, seasons, distances, and per-person local budgets are estimates (excluding travel to the region). Every trek links directly to its reference sources.
@@ -232,4 +232,4 @@ npm run build
 
 **Chaitanya Bhardwaj**
 
-[Portfolio](https://chaitanya-bhardwaj.is-a.dev) · [GitHub](https://github.com/chaitanya-bhardwaj) · [LinkedIn](https://www.linkedin.com/in/chaitanya-bhardwaj-1a1a81372/) · [chaitanyabh97@gmail.com](mailto:chaitanyabh97@gmail.com)
+[Portfolio](https://chaitanya-bhardwaj.is-a.dev) Â· [GitHub](https://github.com/chaitanya-bhardwaj) Â· [LinkedIn](https://www.linkedin.com/in/chaitanya-bhardwaj-1a1a81372/) Â· [chaitanyabh97@gmail.com](mailto:chaitanyabh97@gmail.com)
