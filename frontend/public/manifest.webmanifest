@@ -1,0 +1,17 @@
+{
+  "name": "SummitSphere — Indian Trekking Guide & Trip Planner",
+  "short_name": "SummitSphere",
+  "description": "72 mapped treks across India with route maps, weather alerts, offline trail guides, and private trip planning.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf9f6",
+  "theme_color": "#2d6a4f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

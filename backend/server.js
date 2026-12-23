@@ -1,35 +1,32 @@
-const express = require('express');
 const mongoose = require('mongoose');
-const cors = require('cors');
 require('dotenv').config();
 
-const trekRoutes = require('./routes/trekRoutes');
-const userRoutes = require('./routes/userRoutes');
-const reviewRoutes = require('./routes/reviewRoutes');
-const bookingRoutes = require('./routes/bookingRoutes');
-const bookmarkRoutes = require('./routes/bookmarkRoutes');
-const adminRoutes = require('./routes/adminRoutes');
-const weatherRoutes = require('./routes/weatherRoutes');
-const app = express();
+const { createApp } = require('./app');
+const Trek = require('./models/Trek');
+const { seedDatabase } = require('./seed');
 
-app.use(cors());
-app.use(express.json());
-app.use('/health', require('./routes/healthRoutes')(mongoose.connection));
+if (!process.env.MONGO_URI) {
+  console.error('Missing MONGO_URI environment variable.');
+  process.exit(1);
+}
 
-app.use('/api/user', userRoutes);
-app.use('/api/treks', trekRoutes);
-app.use('/api/reviews', reviewRoutes);
-app.use('/api/bookings', bookingRoutes);
-app.use('/api/bookmarks', bookmarkRoutes);
-app.use('/api/admin', adminRoutes);
-app.use('/api/weather', weatherRoutes);
-mongoose.connect(process.env.MONGO_URI)
-  .then(() => {
-    console.log('System Online: Connected to MongoDB');
+if (!process.env.JWT_SECRET) {
+  console.error('Missing JWT_SECRET environment variable.');
+  process.exit(1);
+}
+
+const app = createApp({ connection: mongoose.connection });
+
+mongoose
+  .connect(process.env.MONGO_URI)
+  .then(async () => {
+    await Trek.syncIndexes();
+    await seedDatabase({ silent: true });
+    console.log('Connected to MongoDB');
     const PORT = process.env.PORT || 5000;
-    app.listen(PORT, () => console.log(`Basecamp Active on Port ${PORT}`));
+    app.listen(PORT, () => console.log(`SummitSphere API listening on port ${PORT}`));
   })
-  .catch(err => {
-    console.error('✗ Connection Error:', err);
-    process.exit(1); // Kill the server if DB fails
+  .catch((err) => {
+    console.error('Connection Error:', err.message);
+    process.exit(1);
   });

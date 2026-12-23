@@ -1,1381 +1,4049 @@
 [
   {
+    "_id": "6b2bc16e9888ef051a0d58d5",
     "name": "Kedarkantha",
     "state": "Uttarakhand",
-    "difficulty": "Easy",
-    "duration": 4,
-    "maxAltitude": 12500,
-    "price": 8500,
-    "description": "Kedarkantha is India's most beloved winter trek, threading through some of the densest deodar and oak forests in Uttarakhand before opening onto pristine snow bowls. The pre-dawn summit push rewards you with a panoramic sweep of peaks \u2014 Swargarohini, Bandarpoonch, and Kala Nag \u2014 glowing in the first light. Frozen campsites, starlit skies, and the silence of deep snow make this a bucket-list Himalayan experience for beginners and veterans alike.",
-    "imageUrl": "https://images.unsplash.com/photo-1605649487212-47bdab064df7?w=1200&q=80",
-    "startPoint": "Sankri",
-    "endPoint": "Kedarkantha Summit",
-    "groupSize": "8-12",
-    "rating": "4.8",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Basecamp Briefing",
-        "description": "Arrival at Sankri and acclimatization."
-      },
-      {
-        "day": 2,
-        "title": "Juda Ka Talab",
-        "description": "Trek through dense pine forests to the frozen lake."
-      },
-      {
-        "day": 3,
-        "title": "Base Camp",
-        "description": "Push to Kedarkantha base camp."
-      },
-      {
-        "day": 4,
-        "title": "Summit",
-        "description": "Pre-dawn summit push and descent."
-      }
-    ],
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        78.1722,
-        31.0225
-      ]
-    }
-  },
-  {
-    "name": "Brahmatal",
-    "state": "Uttarakhand",
+    "duration": 5,
     "difficulty": "Moderate",
-    "duration": 6,
-    "maxAltitude": 12250,
-    "price": 9500,
-    "description": "Brahmatal offers one of the finest frozen lake experiences in the Indian Himalaya, set against dramatic backdrops of Mt. Trishul (7,120 m) and Mt. Nanda Ghunti (6,309 m). The trek winds through rhododendron forests that blaze crimson in spring and threads above the snowline for most of its length in winter. The high-altitude meadows and the surreal mirrored surface of Brahmatal lake at 12,250 ft are the kind of views you'll keep returning to.",
-    "imageUrl": "https://images.unsplash.com/photo-1586348943529-beaae6c28db9?w=1200&q=80",
-    "startPoint": "Lohajung",
-    "endPoint": "Brahmatal",
-    "groupSize": "8-12",
-    "rating": "4.7",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Arrival",
-        "description": "Reach Lohajung basecamp."
-      },
-      {
-        "day": 2,
-        "title": "Bekaltal",
-        "description": "Trek through rhododendron and oak forests."
-      },
-      {
-        "day": 3,
-        "title": "Brahmatal",
-        "description": "Trek to the high altitude lake."
-      },
-      {
-        "day": 4,
-        "title": "Summit Push",
-        "description": "Climb Brahmatal Pass for panoramic views."
-      },
-      {
-        "day": 5,
-        "title": "Descent",
-        "description": "Trek down to Lohajung."
-      },
-      {
-        "day": 6,
-        "title": "Departure",
-        "description": "Drive back to Kathgodam."
-      }
-    ],
+    "description": "The wooded climb above the Tons valley opens onto the summit ridge. The mapped approach starts at Halthari.",
     "geometry": {
       "type": "Point",
       "coordinates": [
-        79.5211,
-        30.0822
+        78.1718992,
+        31.0225288
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=51280671",
+    "imageUrl": "/treks/51280671.webp",
+    "photo": {
+      "author": "Kanthi Kiran",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kedarkantha_Peak.jpg",
+      "title": "Kedarkantha Peak.jpg"
+    },
+    "osmId": 15913459,
+    "trackName": "Halthari to Kedarkantha",
+    "maxAltitude": 12421,
+    "startPoint": "Sankri",
+    "endPoint": "Sankri",
+    "guide": {
+      "distance": "20 km",
+      "highPointM": 3800,
+      "season": "Dec–Mar, Apr–Jun",
+      "budget": [
+        6500,
+        11000
+      ],
+      "access": "Take the morning bus or a shared taxi from Dehradun via Purola and Mori.",
+      "days": [
+        "Arrive in Sankri",
+        "Climb through pine forest to Juda Ka Talab",
+        "Move up to Kedarkantha base camp",
+        "Climb the summit ridge and descend to Hargaon",
+        "Walk back to Sankri"
+      ],
+      "stay": "Village guesthouse, then forest camps",
+      "permits": "Arrange Govind sanctuary entry and camping fees through the Sankri forest office or your guide.",
+      "packing": "Gaiters, insulated gloves and snow grips in winter",
+      "water": "Fill up in Sankri and at camp. Winter springs can freeze.",
+      "signal": "Save the route before Mori. Signal drops beyond Sankri.",
+      "sources": [
+        "https://uttarakhandtourism.gov.in/sites/default/files/trek-doc/2022-02/Itinerary_KEDARKANTHA%20Trek_1.pdf#page=1",
+        "https://indiahikes.com/kedarkantha-trek",
+        "https://discoverwithdheeraj.com/kedarkantha-trek-comprehensive-guide/"
       ]
     }
   },
   {
-    "name": "Roopkund",
-    "state": "Uttarakhand",
-    "difficulty": "Hard",
-    "duration": 8,
-    "maxAltitude": 15750,
-    "price": 14500,
-    "description": "The Roopkund trek leads to a glacial lake at 15,750 ft whose shores hold one of the greatest mysteries of the Himalaya \u2014 hundreds of ancient human skeletons, believed to be victims of a catastrophic hailstorm. The trail traverses twin bugyals of Ali and Bedni, considered the most beautiful high-altitude meadows in India, before a brutal ascent to Junargali Pass. Every step of this challenging trek is rewarded with landscapes that feel borrowed from the roof of the world.",
-    "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=80",
-    "startPoint": "Lohajung",
-    "endPoint": "Roopkund Lake",
-    "groupSize": "8-12",
-    "rating": "4.9",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Briefing",
-        "description": "Lohajung arrival and gear check."
-      },
-      {
-        "day": 2,
-        "title": "Didina",
-        "description": "Descent to the Neel Ganga river."
-      },
-      {
-        "day": 3,
-        "title": "Ali Bugyal",
-        "description": "Steep ascent into the alpine meadows."
-      },
-      {
-        "day": 4,
-        "title": "Patar Nachauni",
-        "description": "High altitude meadow walk."
-      },
-      {
-        "day": 5,
-        "title": "Bhagwabasa",
-        "description": "Climb through Kalu Vinayak temple."
-      },
-      {
-        "day": 6,
-        "title": "The Mystery Lake",
-        "description": "Summit to Roopkund and Junargali."
-      },
-      {
-        "day": 7,
-        "title": "Bedni",
-        "description": "Rapid descent to Bedni Bugyal."
-      },
-      {
-        "day": 8,
-        "title": "Return",
-        "description": "Trek back to basecamp."
-      }
-    ],
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        79.7322,
-        30.2611
-      ]
-    }
-  },
-  {
+    "_id": "6b2bc16e9888ef051a0d58d6",
     "name": "Valley of Flowers",
     "state": "Uttarakhand",
+    "duration": 5,
     "difficulty": "Moderate",
-    "duration": 6,
-    "maxAltitude": 14100,
-    "price": 10500,
-    "description": "Tucked inside a glacially-carved valley in the Zanskar range, the Valley of Flowers National Park is a UNESCO World Heritage site that transforms into an astonishing canvas of over 500 species of alpine wildflowers during the monsoon. The trail passes through Govindghat and Ghangaria before entering the valley proper, where snow-fed streams meander through meadows blanketed in blue poppies, brahmakamal, and anemones. A rare pilgrimage for naturalists and trekkers in equal measure.",
-    "imageUrl": "https://images.unsplash.com/photo-1471513671800-b09c87e1497c?w=1200&q=80",
-    "startPoint": "Govindghat",
-    "endPoint": "Hemkund Sahib",
-    "groupSize": "8-12",
-    "rating": "4.6",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Briefing",
-        "description": "Arrival at Govindghat."
-      },
-      {
-        "day": 2,
-        "title": "Ghangaria",
-        "description": "Trek alongside the Pushpawati river."
-      },
-      {
-        "day": 3,
-        "title": "The Valley",
-        "description": "Explore the majestic Valley of Flowers."
-      },
-      {
-        "day": 4,
-        "title": "Hemkund Sahib",
-        "description": "Steep ascent to the glacial lake."
-      },
-      {
-        "day": 5,
-        "title": "Descent",
-        "description": "Return to Govindghat."
-      },
-      {
-        "day": 6,
-        "title": "Departure",
-        "description": "End of expedition."
-      }
-    ],
+    "description": "From Ghangaria, the path follows the Pushpawati into a broad meadow framed by rock walls.",
     "geometry": {
       "type": "Point",
       "coordinates": [
-        79.5911,
-        30.7222
+        79.6175,
+        30.73
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=800207",
+    "imageUrl": "/treks/800207.webp",
+    "photo": {
+      "author": "Original: Rohit Sharma Derivative work: UnpetitproleX",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Valley_of_flowers_national_park,_Uttarakhand,_India_03_(edit).jpg",
+      "title": "Valley of flowers national park, Uttarakhand, India 03 (edit).jpg"
+    },
+    "maxAltitude": 11824,
+    "osmId": 11241655,
+    "trackName": "Valley of Flowers",
+    "startPoint": "Pulna",
+    "endPoint": "Pulna",
+    "guide": {
+      "distance": "28–34 km",
+      "highPointM": 3505,
+      "season": "Jul–Sep",
+      "budget": [
+        6000,
+        11000
+      ],
+      "access": "Travel via Joshimath to Govindghat and take a local jeep to Pulna.",
+      "days": [
+        "Reach Govindghat",
+        "Ride to Pulna and follow the river to Ghangaria",
+        "Enter the valley early and return to Ghangaria",
+        "Walk down to Pulna and ride to Govindghat",
+        "Return via Joshimath"
+      ],
+      "stay": "Book a lodge in Ghangaria. Overnight stays inside the valley are prohibited.",
+      "permits": "Buy the three-day park ticket at Ghangaria. The 2026 rate was ₹200 for Indian visitors and ₹800 for international visitors. Day visits only.",
+      "packing": "Rain cover, waterproof shoes and a dry change of socks",
+      "water": "Fill in Ghangaria before entering the park.",
+      "signal": "Expect patchy reception in Ghangaria and little inside the valley.",
+      "sources": [
+        "https://uttarakhandtourism.gov.in/sites/default/files/trek-doc/2021-02/Itinerary_Valley%20of%20Flowers.pdf#page=1",
+        "https://www.uttarakhandbook.in/treks/valley-of-flowers-trek",
+        "https://www.treknomads.com/blogs/valley-of-flowers-faq",
+        "https://badrinath-temple.org/valley-of-flowers/"
       ]
     }
   },
   {
-    "name": "Har Ki Dun",
+    "_id": "6b2bc16e9888ef051a0d58d7",
+    "name": "Roopkund",
     "state": "Uttarakhand",
-    "difficulty": "Moderate",
-    "duration": 7,
-    "maxAltitude": 11700,
-    "price": 11500,
-    "description": "Har Ki Dun \u2014 'Valley of Gods' \u2014 is one of the oldest inhabited trekking valleys in India, cradled by the peaks of Swargarohini and Hata. The trail follows the Tons river through charming Garhwali villages, dense silver birch forests, and vast open meadows still practising ancient barter traditions. Mythologically, this is believed to be the route the Pandavas took to heaven \u2014 and the otherworldly beauty of the valley at twilight makes that legend entirely believable.",
-    "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=80",
-    "startPoint": "Sankri",
-    "endPoint": "Har Ki Dun Valley",
-    "groupSize": "8-12",
-    "rating": "4.5",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Briefing",
-        "description": "Sankri arrival."
-      },
-      {
-        "day": 2,
-        "title": "Taluka",
-        "description": "Drive to Taluka and trek to Pauni Garaat."
-      },
-      {
-        "day": 3,
-        "title": "Kalkatiyadhaar",
-        "description": "Trek through dense forests."
-      },
-      {
-        "day": 4,
-        "title": "The Valley",
-        "description": "Explore the majestic Har Ki Dun."
-      },
-      {
-        "day": 5,
-        "title": "Osla",
-        "description": "Descend to the ancient village."
-      },
-      {
-        "day": 6,
-        "title": "Taluka",
-        "description": "Return to the roadhead."
-      },
-      {
-        "day": 7,
-        "title": "Departure",
-        "description": "Expedition complete."
-      }
-    ],
+    "duration": 8,
+    "difficulty": "Hard",
+    "description": "A small glacial lake sits below the Junargali ridge. The map shows the approach from Kanol.",
     "geometry": {
       "type": "Point",
       "coordinates": [
-        78.2911,
-        31.1322
+        79.73166667,
+        30.26222222
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=1632070",
+    "imageUrl": "/treks/1632070.webp",
+    "photo": {
+      "author": "Schwiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Roopkund_Lake.jpg",
+      "title": "Roopkund Lake.jpg"
+    },
+    "osmId": 12297059,
+    "trackName": "Kanol to Roopkund",
+    "maxAltitude": 15696,
+    "startPoint": "Wan",
+    "endPoint": "Wan",
+    "guide": {
+      "distance": "50–60 km",
+      "highPointM": 4800,
+      "season": "May–Jun, Sep–Oct",
+      "budget": [
+        14000,
+        22000
+      ],
+      "access": "Book a shared jeep from Kathgodam via Lohajung to Wan.",
+      "days": [
+        "Reach Lohajung",
+        "Drive to Wan and climb to Gehroli Patal",
+        "Cross the Bedni meadows to the permitted camp",
+        "Climb towards Patar Nachauni",
+        "Move up towards Bhagwabasa",
+        "Visit Roopkund if cleared and descend to camp",
+        "Return through the forest to Wan",
+        "Ride back from Lohajung"
+      ],
+      "stay": "Lohajung lodge and authorised forest camps below the meadows",
+      "permits": "Confirm current lake access, forest fees and permitted camping sites in Lohajung. Meadow rules changed in 2026.",
+      "packing": "Warm gloves, gaiters and shoes suited to snow",
+      "water": "Refill at camp. Carry the full supply for the lake climb.",
+      "signal": "Download maps in Lohajung. Plan for no service above Wan.",
+      "sources": [
+        "https://www.indiahikes.com/roopkund",
+        "https://trekthehimalayas.com/roopkund-trek",
+        "https://discoverwithdheeraj.com/your-trip-to-roopkund-or-dayara-bugyal-could-now-be-in-trouble/"
       ]
     }
   },
   {
+    "_id": "6b2bc16e9888ef051a0d58d8",
+    "name": "Pindari Glacier",
+    "state": "Uttarakhand",
+    "duration": 7,
+    "difficulty": "Moderate",
+    "description": "The Pindar valley leads past Khati and Dwali towards the snout of the glacier.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        80.004553,
+        30.265786
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=1013156",
+    "imageUrl": "/treks/1013156.webp",
+    "photo": {
+      "author": "Yann (talk)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pindari_glacier,_Uttarakhand,_India.jpg",
+      "title": "Pindari glacier, Uttarakhand, India.jpg"
+    },
+    "maxAltitude": 12438,
+    "osmId": 11240609,
+    "trackName": "Kathi to Pindari Glacier",
+    "coordinateUrl": "https://www.openstreetmap.org/relation/11240609",
+    "mapLabel": "Khati to Zero Point",
+    "startPoint": "Khati",
+    "endPoint": "Khati",
+    "guide": {
+      "distance": "40–48 km",
+      "highPointM": 3660,
+      "season": "Apr–Jun, Sep–Oct",
+      "budget": [
+        9000,
+        16000
+      ],
+      "access": "Arrange a jeep from Bageshwar through Kapkot to the Kharkiya roadhead for Khati.",
+      "days": [
+        "Reach Bageshwar",
+        "Drive up the valley and walk into Khati",
+        "Follow the Pindar to Dwali",
+        "Climb to Phurkia",
+        "Walk to Zero Point and return to Phurkia",
+        "Descend through Dwali to Khati",
+        "Walk out to the road and return to Bageshwar"
+      ],
+      "stay": "Khati homestays and rest houses or camps at Dwali and Phurkia",
+      "permits": "Register at the local forest post and pay the applicable trail and camp charges. The walk ends at Zero Point.",
+      "packing": "Rain shell, warm layer and poles for the moraine",
+      "water": "Treat stream water between Khati and Phurkia.",
+      "signal": "Make calls in Kapkot. Service farther up the valley is unreliable.",
+      "sources": [
+        "https://www.bikatadventures.com/Home/Itinerary/pindari-glacier-trek",
+        "https://www.uttarakhandtourismcenter.com/trek/pindari-glacier/",
+        "https://www.thesearchingsouls.com/pindari-glacier-trek/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58d9",
+    "name": "Yamunotri",
+    "state": "Uttarakhand",
+    "duration": 2,
+    "difficulty": "Moderate",
+    "description": "The pilgrimage path climbs from Janki Chatti to the temple and hot springs beside the Yamuna.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        78.462741,
+        30.998959
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=1128632",
+    "imageUrl": "/treks/1128632.webp",
+    "photo": {
+      "author": "Anurag.vq",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File%3ARanges_of_Yamunotri.jpg",
+      "title": "Ranges of Yamunotri.jpg"
+    },
+    "maxAltitude": 10456,
+    "osmId": 11567328,
+    "trackName": "Yamunotri",
+    "coordinateUrl": "https://www.openstreetmap.org/relation/11567328",
+    "startPoint": "Janki Chatti",
+    "endPoint": "Janki Chatti",
+    "guide": {
+      "distance": "12 km",
+      "highPointM": 3233,
+      "season": "May–Jun, Sep–Oct",
+      "budget": [
+        1500,
+        4000
+      ],
+      "access": "Take a bus or taxi from Barkot via Hanuman Chatti.",
+      "days": [
+        "Stay overnight in Janki Chatti",
+        "Climb to Yamunotri temple and return along the pilgrim path"
+      ],
+      "stay": "Guesthouses in Janki Chatti or Kharsali",
+      "permits": "Complete the state Char Dham registration before the trip. Ponies and palanquins cost extra.",
+      "packing": "Rain layer, warm clothes and shoes with wet-stone grip",
+      "water": "Carry a bottle and refill at pilgrim stops.",
+      "signal": "Send travel updates from Barkot before the temple climb.",
+      "sources": [
+        "https://www.uttarakhandtourism.gov.in/destination/yamunotri",
+        "https://registrationandtouristcare.uk.gov.in/dham_detail.php?dham=MQ%3D%3D",
+        "https://discoverwithdheeraj.com/yamunotri-the-most-complete-guide"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58da",
+    "name": "Chopta to Chandrashila",
+    "state": "Uttarakhand",
+    "duration": 2,
+    "difficulty": "Moderate",
+    "description": "Beyond Tungnath temple, a short ridge rises to a viewpoint over the Garhwal Himalaya.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        79.221236,
+        30.486425
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=24783994",
+    "imageUrl": "/treks/24783994.webp",
+    "photo": {
+      "author": "AjitK332",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:AjitHota-ChandrasilaPeak.jpg",
+      "title": "AjitHota-ChandrasilaPeak.jpg"
+    },
+    "maxAltitude": 11978,
+    "osmId": 11243961,
+    "trackName": "Tunganath",
+    "coordinateUrl": "https://www.openstreetmap.org/relation/11243961",
+    "startPoint": "Chopta",
+    "endPoint": "Chopta",
+    "guide": {
+      "distance": "9–10 km",
+      "highPointM": 4000,
+      "season": "Mar–Jun, Sep–Nov",
+      "budget": [
+        2000,
+        4500
+      ],
+      "access": "Take a shared jeep from Ukhimath towards Chopta via Dugalbitta.",
+      "days": [
+        "Settle in at Chopta",
+        "Follow the stone trail to Tungnath, climb the ridge to Chandrashila and return"
+      ],
+      "stay": "Stay in a Chopta lodge or Dugalbitta homestay.",
+      "permits": "Pay sanctuary entry at the trail gate. The ridge and temple have separate seasonal access.",
+      "packing": "Windproof jacket, warm hat and traction for snow",
+      "water": "Fill at Chopta. The temple stalls are seasonal.",
+      "signal": "Download the ridge map in Ukhimath.",
+      "sources": [
+        "https://lakehavenresort.in/chandrashila",
+        "https://www.bikatadventures.com/Home/Itinerary/chopta-chandrashila-trek",
+        "https://www.bikatadventures.com/Home/Itinerary/Chopta-chandrashila-trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58db",
+    "name": "Dayara Bugyal",
+    "state": "Uttarakhand",
+    "duration": 4,
+    "difficulty": "Moderate",
+    "description": "Above the village of Barsu, oak forest gives way to rolling high pastures.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        78.5550349,
+        30.8383656
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=66322660",
+    "coordinateUrl": "https://www.wikidata.org/wiki/Q105063084",
+    "imageUrl": "/treks/66322660.webp",
+    "photo": {
+      "author": "Satdeep Gill",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File%3AEn_route_to_Dayara_Bugyal_at_Gui_camp_01.jpg",
+      "title": "En route to Dayara Bugyal at Gui camp 01.jpg"
+    },
+    "osmId": 15937017,
+    "trackName": "Dayara",
+    "maxAltitude": 11503,
+    "startPoint": "Raithal",
+    "endPoint": "Raithal",
+    "guide": {
+      "distance": "18–22 km",
+      "highPointM": 3605,
+      "season": "Dec–Mar, Apr–Jun, Sep–Nov",
+      "budget": [
+        5500,
+        9500
+      ],
+      "access": "Take the Gangotri road from Uttarkashi to Bhatwari and a shared cab up to Raithal.",
+      "days": [
+        "Reach Raithal",
+        "Climb through oak forest to Gui",
+        "Walk across Dayara to the upper ridge and return to camp",
+        "Descend to Raithal"
+      ],
+      "stay": "Raithal homestays and forest camps near Gui",
+      "permits": "Arrange forest entry and a designated campsite through the village operator. Keep tents off the meadow.",
+      "packing": "Gaiters for snow, sun protection and a fleece",
+      "water": "Refill in Raithal and at Gui before the meadow walk.",
+      "signal": "Finish calls in Raithal. Reception varies on the ridge.",
+      "sources": [
+        "https://www.bikatadventures.com/home/Itinerary/Dayara-Bugyal-Trek",
+        "https://www.indiahikes.com/dayara-bugyal-trek",
+        "https://indiahikes.com/dayara-bugyal-trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58dc",
+    "name": "Hemkund Sahib",
+    "state": "Uttarakhand",
+    "duration": 4,
+    "difficulty": "Hard",
+    "description": "The climb from Ghangaria ends at a lakeside gurdwara surrounded by steep mountain walls.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        79.61598333,
+        30.70021667
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=5971915",
+    "imageUrl": "/treks/5971915.webp",
+    "photo": {
+      "author": "Satbir 4",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Hemkunt-003.jpg",
+      "title": "Hemkunt-003.jpg"
+    },
+    "osmId": 11308638,
+    "trackName": "Hemkund Sahib",
+    "maxAltitude": 13786,
+    "startPoint": "Govindghat",
+    "endPoint": "Govindghat",
+    "guide": {
+      "distance": "38 km",
+      "highPointM": 4329,
+      "season": "Jun–Sep",
+      "budget": [
+        4000,
+        8500
+      ],
+      "access": "Take the Badrinath road from Joshimath to Govindghat. A jeep to Pulna shortens the walk.",
+      "days": [
+        "Reach Govindghat",
+        "Climb to Ghangaria",
+        "Walk up to the gurdwara and lake and return to Ghangaria",
+        "Descend to Govindghat"
+      ],
+      "stay": "Lodges and gurdwara accommodation in Govindghat and Ghangaria",
+      "permits": "Register for the Hemkund Sahib yatra. Overnight stays at the lake are prohibited.",
+      "packing": "Head covering, gloves and waterproof jacket",
+      "water": "Refill in Ghangaria and at pilgrim facilities.",
+      "signal": "Save registration offline. Service on the climb is intermittent.",
+      "sources": [
+        "https://registrationandtouristcare.uk.gov.in/dham_detail.php?dham=NQ%3D%3D",
+        "https://www.uttarakhandtourism.gov.in/destination/hemkunt-sahib",
+        "https://www.treksandtrails.in/treks/hemkund-sahib/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58dd",
+    "name": "Tungnath",
+    "state": "Uttarakhand",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "A paved path from Chopta crosses open slopes to the stone temple below Chandrashila.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        79.21527778,
+        30.48944444
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=10656333",
+    "imageUrl": "/treks/10656333.webp",
+    "photo": {
+      "author": "Varun Shiv Kapur",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tungnath_temple.jpg",
+      "title": "Tungnath temple.jpg"
+    },
+    "maxAltitude": 11109,
+    "wayIds": [
+      120109799
+    ],
+    "trackName": "Chopta to Tungnath",
+    "mapLabel": "Chopta to Tungnath",
+    "startPoint": "Chopta",
+    "endPoint": "Chopta",
+    "guide": {
+      "distance": "7 km",
+      "highPointM": 3669,
+      "season": "May–Jun, Sep–Oct",
+      "budget": [
+        500,
+        1500
+      ],
+      "access": "Reach Chopta by jeep from Ukhimath or Gopeshwar.",
+      "days": [
+        "Climb the paved path to Tungnath and return to the Chopta gate"
+      ],
+      "stay": "Lodges in Chopta or nearby Baniyakund",
+      "permits": "Pay the forest gate charge at Chopta. Temple opening dates change each year.",
+      "packing": "Shoes with good grip and a warm layer for the temple stop",
+      "water": "Carry water from Chopta even when stalls are open.",
+      "signal": "Arrange the ride back before climbing. Reception varies.",
+      "sources": [
+        "https://www.indiahikes.com/blog/the-complete-guide-to-tungnath-temple-history-trek-distance-weather--opening-dates",
+        "https://uttarakhandtourism.gov.in/sites/default/files/trek-doc/2021-08/chopta%20chandrashila%20trek_itinerary.pdf#page=1",
+        "https://discoverwithdheeraj.com/delhi-tungnath-chandrashilla-uttarakhand-travel-guide/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58de",
+    "name": "Dodital",
+    "state": "Uttarakhand",
+    "duration": 5,
+    "difficulty": "Moderate",
+    "description": "The route follows the Asi Ganga valley to a freshwater lake in the forest.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        78.5253,
+        30.8978
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=21773565",
+    "imageUrl": "/treks/21773565.webp",
+    "photo": {
+      "author": "Sumita Roy Dutta",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dodital_Lake_Uttarakhand_India_2017DSCN4898.jpg",
+      "title": "Dodital Lake Uttarakhand India 2017DSCN4898.jpg"
+    },
+    "maxAltitude": 10102,
+    "wayIds": [
+      542836343,
+      542836340
+    ],
+    "trackName": "Dodital lake approach",
+    "mapLabel": "Dodital approach",
+    "startPoint": "Agoda",
+    "endPoint": "Agoda",
+    "guide": {
+      "distance": "30–36 km",
+      "highPointM": 3310,
+      "season": "Apr–Jun, Sep–Nov",
+      "budget": [
+        6500,
+        11500
+      ],
+      "access": "Hire a jeep from Uttarkashi towards Sangam Chatti and Agoda.",
+      "days": [
+        "Reach Agoda",
+        "Walk to Bebra by the stream",
+        "Climb via Manjhi to Dodital",
+        "Return to Bebra through the forest",
+        "Walk out to Agoda"
+      ],
+      "stay": "Village homestays and forest camps at Bebra and Dodital",
+      "permits": "Arrange the forest permit and camping charges before leaving the valley.",
+      "packing": "Rain shell and dry socks for the forest path",
+      "water": "Treat water from the streams at Bebra and Manjhi.",
+      "signal": "Save directions in Uttarkashi. Do not count on service at the lake.",
+      "sources": [
+        "https://aquaterra.in/dodital-lake-trek-uttarakhand-india/",
+        "https://apekshaadventure.com/tour/dodital/",
+        "https://www.bikatadventures.com/Home/Itinerary/dodital-Trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58df",
+    "name": "Deoria Tal",
+    "state": "Uttarakhand",
+    "duration": 2,
+    "difficulty": "Moderate",
+    "description": "The lake above Sari village reflects the Chaukhamba massif on still mornings.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        79.12777778,
+        30.52222222
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=22088211",
+    "imageUrl": "/treks/22088211.webp",
+    "photo": {
+      "author": "Rajborah123",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File%3AReflection_of_himalaya_on_deoria_tal.jpg",
+      "title": "Reflection of himalaya on deoria tal.jpg"
+    },
+    "osmId": 11243960,
+    "trackName": "Dewariya Tal",
+    "maxAltitude": 7822,
+    "startPoint": "Sari",
+    "endPoint": "Sari",
+    "guide": {
+      "distance": "5–6 km",
+      "highPointM": 2438,
+      "season": "Mar–May, Oct–Dec",
+      "budget": [
+        1500,
+        3000
+      ],
+      "access": "Take a local jeep from Ukhimath to Sari village.",
+      "days": [
+        "Stay in Sari and explore the village",
+        "Climb to the lake viewpoint early and follow the steps back"
+      ],
+      "stay": "Choose a Sari homestay for the early start.",
+      "permits": "Buy the sanctuary ticket on the approach. Use village accommodation outside the lake area.",
+      "packing": "Light jacket and shoes with grip for the stone steps",
+      "water": "Fill in Sari. Leave lake water undisturbed.",
+      "signal": "Village reception is a better bet than the forest path.",
+      "sources": [
+        "https://www.offtrackindia.com/blog/deoria-tal-trek-guide/",
+        "https://www.tourmyholiday.com/exclusion-details/deoria-tal-lake",
+        "https://kedarresorts.com/itinerary/deoria-tal/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58e0",
+    "name": "Gaumukh Tapovan",
+    "state": "Uttarakhand",
+    "duration": 6,
+    "difficulty": "Hard",
+    "description": "Walk up the Bhagirathi valley from Gangotri towards the glacier and the meadows beneath Shivling.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        79.0808,
+        30.9268
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=26444954",
+    "imageUrl": "/treks/26444954.webp",
+    "photo": {
+      "author": "Barry Silver from Tokyo",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Gaumukh.jpg",
+      "title": "View of Gaumukh.jpg"
+    },
+    "osmId": 11247852,
+    "trackName": "Gangotri to Tapovan",
+    "maxAltitude": 13028,
+    "startPoint": "Gangotri",
+    "endPoint": "Gangotri",
+    "guide": {
+      "distance": "41 km",
+      "highPointM": 4330,
+      "season": "May–Jun, Sep–Oct",
+      "budget": [
+        12000,
+        20000
+      ],
+      "access": "Take the shared jeep from Uttarkashi via Harsil to Gangotri.",
+      "days": [
+        "Arrive in Gangotri",
+        "Acclimatise and complete the park formalities",
+        "Walk via Chirbasa to Bhojbasa",
+        "Visit Gaumukh and climb with a guide to Tapovan",
+        "Descend to Bhojbasa",
+        "Follow the Bhagirathi back to Gangotri"
+      ],
+      "stay": "Gangotri guesthouse, Bhojbasa rest house and organised camp at Tapovan",
+      "permits": "Arrange a Gangotri National Park permit and glacier guide. The first two days cost about ₹150 for Indian visitors and ₹600 for international visitors. Extra days cost more.",
+      "packing": "Insulated layers, sunglasses and gloves for the moraine",
+      "water": "Carry treated water from camp for the glacier crossing.",
+      "signal": "Plan for no reception after the Gangotri gate.",
+      "sources": [
+        "https://uttarakhandtourism.gov.in/sites/default/files/itineraries-pdf/Itinerary_Gangotri%2C%20Gaumukh%20to%20Tapovan.pdf#page=1",
+        "https://indiahikes.com/gaumukh-tapovan",
+        "https://www.uttarakhandtourism.gov.in/destination/gangotri-national-park",
+        "https://discoverwithdheeraj.com/gaumukh-travel-guide-the-birthplace-bhagirathi-river/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58e1",
+    "name": "Satopanth Tal",
+    "state": "Uttarakhand",
+    "duration": 6,
+    "difficulty": "Hard",
+    "description": "Beyond Mana, the Alaknanda valley narrows into a landscape of moraine and glacial lakes.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        79.35694444,
+        30.74361111
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=27393021",
+    "imageUrl": "/treks/27393021.webp",
+    "photo": {
+      "author": "Soumit ban",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Spt20.JPG",
+      "title": "Spt20.JPG"
+    },
+    "maxAltitude": 14259,
+    "wayIds": [
+      604232334
+    ],
+    "trackName": "Satopanth lake approach",
+    "mapLabel": "Lake approach",
+    "startPoint": "Mana",
+    "endPoint": "Mana",
+    "guide": {
+      "distance": "44–50 km",
+      "highPointM": 4600,
+      "season": "Jun, Sep–Oct",
+      "budget": [
+        14000,
+        23000
+      ],
+      "access": "Travel from Joshimath to Badrinath and take a short taxi ride to Mana.",
+      "days": [
+        "Reach Badrinath",
+        "Acclimatise and arrange permits",
+        "Start at Mana and follow the Alaknanda to Lakshmi Van",
+        "Climb to Chakratirtha",
+        "Walk to Satopanth Tal and return to camp",
+        "Retrace the valley to Mana"
+      ],
+      "stay": "Badrinath lodge and supported camps at Lakshmi Van and Chakratirtha",
+      "permits": "Ask the Joshimath administration and forest office about border clearance, guide and camp fees before heading to Mana.",
+      "packing": "Stiff-soled boots, poles and a warm sleeping bag",
+      "water": "Bring treatment for glacial streams and fill before the lake ascent.",
+      "signal": "Expect no reliable reception beyond Mana.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/satopanth-tal-trek",
+        "https://cooltrails.com/treks/india/uttarakhand/satopanth-tal-trek",
+        "https://www.bikatadventures.com/home/Itinerary/satopanth-lake-trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58e2",
     "name": "Hampta Pass",
     "state": "Himachal Pradesh",
-    "difficulty": "Moderate",
     "duration": 5,
-    "maxAltitude": 14100,
-    "price": 9500,
-    "description": "Hampta Pass (14,100 ft) is one of the most dramatic crossings in Himachal Pradesh, connecting the lush green Kullu Valley with the stark, moon-like landscape of the Lahaul plateau in a single day's walk. The contrast is staggering \u2014 dense alpine meadows and rushing rivers on one side, absolute arid emptiness on the other. The crossing itself is thrilling and technical in places, and the optional day trip to the emerald-green Chandratal Lake makes this trek one of the finest in the Western Himalaya.",
-    "imageUrl": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?w=1200&q=80",
-    "startPoint": "Manali",
-    "endPoint": "Chatru",
-    "groupSize": "8-12",
-    "rating": "4.8",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Jobra",
-        "description": "Drive from Manali and trek to Chika."
-      },
-      {
-        "day": 2,
-        "title": "Balu Ka Gera",
-        "description": "River crossings and meadow walks."
-      },
-      {
-        "day": 3,
-        "title": "The Pass",
-        "description": "Cross Hampta Pass and descend to Shea Goru."
-      },
-      {
-        "day": 4,
-        "title": "Spiti Valley",
-        "description": "Trek to Chatru and drive to Chandratal."
-      },
-      {
-        "day": 5,
-        "title": "Return",
-        "description": "Drive back to Manali via Rohtang."
-      }
-    ],
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        77.3411,
-        32.2522
-      ]
-    }
-  },
-  {
-    "name": "Beas Kund",
-    "state": "Himachal Pradesh",
-    "difficulty": "Easy",
-    "duration": 3,
-    "maxAltitude": 12772,
-    "price": 6500,
-    "description": "Beas Kund is a sacred glacial lake nestled below the Rohtang Pass at 13,054 ft, believed to be the source of the Beas River and the place where the sage Vyas composed the Mahabharata. The three-day trek from Dhundi offers sweeping views of Shitidhar, Friendship Peak, and Hanuman Tibba \u2014 a gallery of 6,000 m peaks accessible without technical climbing. Perfect for first-time high-altitude trekkers seeking big mountain drama without extreme commitment.",
-    "imageUrl": "https://images.unsplash.com/photo-1519904981063-b0cf448d479e?w=1200&q=80",
-    "startPoint": "Solang Valley",
-    "endPoint": "Beas Kund",
-    "groupSize": "8-12",
-    "rating": "4.4",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Bakarthach",
-        "description": "Trek through meadows of Dhundi."
-      },
-      {
-        "day": 2,
-        "title": "The Glacial Lake",
-        "description": "Climb the moraine to Beas Kund."
-      },
-      {
-        "day": 3,
-        "title": "Descent",
-        "description": "Return to Solang."
-      }
-    ],
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        77.1211,
-        32.3622
-      ]
-    }
-  },
-  {
-    "name": "Buran Ghati",
-    "state": "Himachal Pradesh",
-    "difficulty": "Hard",
-    "duration": 8,
-    "maxAltitude": 15000,
-    "price": 15500,
-    "description": "Buran Ghati Pass (15,000 ft) offers one of the most exhilarating descents in Himalayan trekking \u2014 a near-vertical rappel down a snow wall on the far side of the pass. The approach through the Sangla Valley and Rupin basin covers dense forests, flower-strewn meadows, and high-altitude campsites with views of Kinnaur Kailash. This is a serious, physically demanding trek that rewards those who come prepared with some of the most dramatic terrain in Himachal Pradesh.",
-    "imageUrl": "https://images.unsplash.com/photo-1434394354979-a235cd36269d?w=1200&q=80",
-    "startPoint": "Janglik",
-    "endPoint": "Barua",
-    "groupSize": "8-12",
-    "rating": "4.9",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Briefing",
-        "description": "Arrival at Janglik."
-      },
-      {
-        "day": 2,
-        "title": "Dayara",
-        "description": "Trek through pine and oak."
-      },
-      {
-        "day": 3,
-        "title": "Litham",
-        "description": "Enter the sweeping meadows."
-      },
-      {
-        "day": 4,
-        "title": "Chandranahan",
-        "description": "Acclimatization walk to the alpine lake."
-      },
-      {
-        "day": 5,
-        "title": "Dhunda",
-        "description": "Climb to the base of the pass."
-      },
-      {
-        "day": 6,
-        "title": "The Ice Wall",
-        "description": "Cross Buran Ghati and rappel down."
-      },
-      {
-        "day": 7,
-        "title": "River Camp",
-        "description": "Trek to the river junction."
-      },
-      {
-        "day": 8,
-        "title": "Barua",
-        "description": "Final descent to civilization."
-      }
-    ],
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        78.1111,
-        31.3322
-      ]
-    }
-  },
-  {
-    "name": "Bhrigu Lake",
-    "state": "Himachal Pradesh",
     "difficulty": "Moderate",
-    "duration": 4,
-    "maxAltitude": 14000,
-    "price": 7500,
-    "description": "Bhrigu Lake (14,100 ft) sits above the Kullu Valley and is revered as the bathing spot of the sage Bhrigu. The short but steep three-day trek passes through some of the finest high-altitude meadows in Himachal, with unobstructed views of the entire Rohtang range and the distant peaks of the Zanskar. The lake itself remains partially frozen even in peak summer, its dark waters surrounded by a crescent of snowfield \u2014 a moment of pure Himalayan serenity.",
-    "imageUrl": "https://images.unsplash.com/photo-1439405326854-014607f694d7?w=1200&q=80",
-    "startPoint": "Gulaba",
-    "endPoint": "Bhrigu Lake",
-    "groupSize": "8-12",
-    "rating": "4.5",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Jonker Thatch",
-        "description": "Steep ascent into the meadows."
-      },
-      {
-        "day": 2,
-        "title": "Rola Kholi",
-        "description": "Traverse the high altitude grass."
-      },
-      {
-        "day": 3,
-        "title": "The Lake",
-        "description": "Push to the frozen Bhrigu Lake."
-      },
-      {
-        "day": 4,
-        "title": "Descent",
-        "description": "Return to Gulaba."
-      }
-    ],
+    "description": "This crossing links the forests of Kullu with the rocky slopes above the Chandra valley.",
     "geometry": {
       "type": "Point",
       "coordinates": [
-        77.2611,
-        32.3122
+        77.249793,
+        32.274714
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=49224963",
+    "imageUrl": "/treks/49224963.webp",
+    "photo": {
+      "author": "Raja Selvaraj",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hampta_Pass_Himachal_Pradesh_India.jpg",
+      "title": "Hampta Pass Himachal Pradesh India.jpg"
+    },
+    "osmId": 11230779,
+    "trackName": "Hampta Pass",
+    "coordinateUrl": "https://www.openstreetmap.org/relation/11230779",
+    "maxAltitude": 9616,
+    "startPoint": "Jobra",
+    "endPoint": "Chhatru",
+    "guide": {
+      "distance": "26 km",
+      "highPointM": 4287,
+      "season": "Jun–Sep",
+      "budget": [
+        8500,
+        14500
+      ],
+      "access": "Take a reserved cab from Manali to Jobra via the dam road.",
+      "days": [
+        "Walk from Jobra to Chika",
+        "Follow the stream to Balu Ka Ghera",
+        "Cross Hampta Pass to Shea Goru",
+        "Descend to Chhatru and visit Chandratal if the road is open",
+        "Return by road to Manali"
+      ],
+      "stay": "Organised tents at Chika, Balu Ka Ghera, Shea Goru and Chhatru",
+      "permits": "Have the Manali operator arrange forest entry, camps and dam road access.",
+      "packing": "River sandals, dry socks and a windproof shell",
+      "water": "Treat stream water and fill before the pass.",
+      "signal": "Plan for no signal between Jobra and the Spiti road.",
+      "sources": [
+        "https://indiahikes.com/hampta-pass",
+        "https://trekthehimalayas.com/hampta-pass-trek",
+        "https://www.bikatadventures.com/Home/Itinerary/Hampta-Pass-Chandratal-Lake-Trek"
       ]
     }
   },
   {
+    "_id": "6b2bc16e9888ef051a0d58e3",
     "name": "Pin Parvati Pass",
     "state": "Himachal Pradesh",
-    "difficulty": "Hard",
-    "duration": 11,
-    "maxAltitude": 17450,
-    "price": 25000,
-    "description": "The Pin Parvati Pass (17,457 ft) is one of the highest and most challenging treks in India, crossing from the lush green Parvati Valley in Kullu to the austere Spiti desert in a high-altitude traverse that demands genuine mountaineering experience. The approach through Kheerganga and Mantalai offers cascading waterfalls and wild camping, while the descent into Pin Valley drops you into a brown, wind-carved moonscape. Reserved for experienced trekkers with technical gear and high-altitude acclimatisation.",
-    "imageUrl": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=1200&q=80",
-    "startPoint": "Barsheni",
-    "endPoint": "Mud Village",
-    "groupSize": "8-12",
-    "rating": "4.9",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Kheerganga",
-        "description": "Trek through the dense Parvati valley."
-      },
-      {
-        "day": 2,
-        "title": "Tunda Bhuj",
-        "description": "Cross the river into higher terrain."
-      },
-      {
-        "day": 3,
-        "title": "Thakur Kuan",
-        "description": "Negotiate rockfalls and bridges."
-      },
-      {
-        "day": 4,
-        "title": "Odi Thatch",
-        "description": "Meadow walking."
-      },
-      {
-        "day": 5,
-        "title": "Mantalai",
-        "description": "Reach the sacred glacial lake."
-      },
-      {
-        "day": 6,
-        "title": "Base Camp",
-        "description": "Steep climb towards the pass."
-      },
-      {
-        "day": 7,
-        "title": "The Traverse",
-        "description": "Cross the massive Pin Parvati glacier."
-      },
-      {
-        "day": 8,
-        "title": "Spiti Side",
-        "description": "Descend into the stark landscape."
-      },
-      {
-        "day": 9,
-        "title": "Wichkurung",
-        "description": "Trek along the Pin river."
-      },
-      {
-        "day": 10,
-        "title": "Mud",
-        "description": "Arrive at the first Spiti village."
-      },
-      {
-        "day": 11,
-        "title": "Kaza",
-        "description": "Drive out to civilization."
-      }
-    ],
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        77.8511,
-        31.8522
-      ]
-    }
-  },
-  {
-    "name": "Goechala",
-    "state": "Sikkim",
-    "difficulty": "Hard",
     "duration": 10,
-    "maxAltitude": 15100,
-    "price": 18500,
-    "description": "Goechala Pass (16,207 ft) is the premier viewpoint in the entire Eastern Himalaya, placing you face-to-face with the world's third-highest mountain \u2014 Kanchenjunga (8,586 m) \u2014 at terrifyingly close range. The ten-day trek through the Kanchenjunga Conservation Area passes ancient monasteries, yak pastures, and alpine lakes en route to the pass, where sunrise colours the south face of Kanchenjunga in shades of fire. Arguably the most awe-inspiring mountain view accessible on foot in India.",
-    "imageUrl": "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1200&q=80",
-    "startPoint": "Yuksom",
-    "endPoint": "Goechala Viewpoint",
-    "groupSize": "8-12",
-    "rating": "4.8",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Yuksom",
-        "description": "Basecamp briefing."
-      },
-      {
-        "day": 2,
-        "title": "Sachen",
-        "description": "Trek through thick rainforests."
-      },
-      {
-        "day": 3,
-        "title": "Tshoka",
-        "description": "Steep climb to the Tibetan settlement."
-      },
-      {
-        "day": 4,
-        "title": "Dzongri",
-        "description": "Trek through wooden paths to alpine meadows."
-      },
-      {
-        "day": 5,
-        "title": "Dzongri Top",
-        "description": "Acclimatization climb for sunrise views."
-      },
-      {
-        "day": 6,
-        "title": "Thangsing",
-        "description": "Descend into the Prek Chu valley."
-      },
-      {
-        "day": 7,
-        "title": "Lamuney",
-        "description": "Short trek to the final camp."
-      },
-      {
-        "day": 8,
-        "title": "The Pass",
-        "description": "Midnight push to Goechala Viewpoint 1."
-      },
-      {
-        "day": 9,
-        "title": "Return",
-        "description": "Rapid descent to Tshoka."
-      },
-      {
-        "day": 10,
-        "title": "Yuksom",
-        "description": "End of expedition."
-      }
-    ],
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        88.1911,
-        27.5322
-      ]
-    }
-  },
-  {
-    "name": "Sandakphu Phalut",
-    "state": "Sikkim",
-    "difficulty": "Moderate",
-    "duration": 7,
-    "maxAltitude": 11930,
-    "price": 12500,
-    "description": "The Sandakphu-Phalut ridge walk (11,941 ft) is the only trek in India from which you can see four of the world's five highest peaks \u2014 Everest, Kangchenjunga, Lhotse, and Makalu \u2014 simultaneously at dawn. The trail follows the high ridge on the Nepal-India border through forests of magnolia and rhododendron, with traditional Sherpa teahouses serving piping hot chai at every village. A long, rewarding ridge walk that delivers the greatest summit views in the Darjeeling Himalaya.",
-    "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=80",
-    "startPoint": "Manebhanjan",
-    "endPoint": "Phalut",
-    "groupSize": "8-12",
-    "rating": "4.6",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Tonglu",
-        "description": "Steep climb to the border of Nepal."
-      },
-      {
-        "day": 2,
-        "title": "Kalipokhri",
-        "description": "Trek through the bamboo forests."
-      },
-      {
-        "day": 3,
-        "title": "Sandakphu",
-        "description": "Summit the highest peak in West Bengal."
-      },
-      {
-        "day": 4,
-        "title": "Phalut",
-        "description": "The 21km ridge walk."
-      },
-      {
-        "day": 5,
-        "title": "Gorkhey",
-        "description": "Descend into the pristine valley."
-      },
-      {
-        "day": 6,
-        "title": "Srikhola",
-        "description": "Trek out through pine forests."
-      },
-      {
-        "day": 7,
-        "title": "Darjeeling",
-        "description": "Drive out."
-      }
-    ],
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        88.0111,
-        27.1022
-      ]
-    }
-  },
-  {
-    "name": "Kanchenjunga Base Camp",
-    "state": "Sikkim",
     "difficulty": "Hard",
-    "duration": 11,
-    "maxAltitude": 16500,
-    "price": 28000,
-    "description": "The Kanchenjunga Base Camp trek is a remote and physically demanding expedition into one of the least-visited corners of the Himalaya \u2014 the Kanchenjunga Conservation Area of North Sikkim. The trail passes through sub-tropical forest, yak grazing grounds, and high moraines before reaching the base camp at 17,800 ft below the world's third-highest massif. Limited group permits and restricted access make this a genuine wilderness experience for seasoned high-altitude trekkers.",
-    "imageUrl": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=1200&q=80",
-    "startPoint": "Yuksom",
-    "endPoint": "Kanchenjunga BC",
-    "groupSize": "6-10",
-    "rating": "4.9",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Briefing",
-        "description": "Logistics preparation."
-      },
-      {
-        "day": 2,
-        "title": "Bakhim",
-        "description": "Jungle trek."
-      },
-      {
-        "day": 3,
-        "title": "Dzongri",
-        "description": "Gain serious altitude."
-      },
-      {
-        "day": 4,
-        "title": "Bikhbari",
-        "description": "Enter the remote zones."
-      },
-      {
-        "day": 5,
-        "title": "Chaurikhang",
-        "description": "Basecamp approach."
-      },
-      {
-        "day": 6,
-        "title": "Rathong Glacier",
-        "description": "Ice training and acclimatization."
-      },
-      {
-        "day": 7,
-        "title": "KBC",
-        "description": "Push to the final base camp."
-      },
-      {
-        "day": 8,
-        "title": "Explore",
-        "description": "Reconnaissance."
-      },
-      {
-        "day": 9,
-        "title": "Descent",
-        "description": "Retrace steps."
-      },
-      {
-        "day": 10,
-        "title": "Tshoka",
-        "description": "Lower altitudes."
-      },
-      {
-        "day": 11,
-        "title": "Complete",
-        "description": "Return to Yuksom."
-      }
-    ],
+    "description": "The high crossing from Barshaini to Mud joins the Parvati valley with the dry Pin valley in Spiti.",
     "geometry": {
       "type": "Point",
       "coordinates": [
-        88.1411,
-        27.6922
+        77.846486,
+        31.837272
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=17736903",
+    "imageUrl": "/treks/17736903.webp",
+    "photo": {
+      "author": "Timothy Gonsalves",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pin_Valley_Spiti_Himachal_Jun18_D72_7092.jpg",
+      "title": "Pin Valley Spiti Himachal Jun18 D72 7092.jpg"
+    },
+    "osmId": 8171221,
+    "trackName": "Barsheni to Mud",
+    "coordinateUrl": "https://www.openstreetmap.org/relation/8171221",
+    "maxAltitude": 17231,
+    "startPoint": "Barshaini",
+    "endPoint": "Mud",
+    "guide": {
+      "distance": "95–110 km",
+      "highPointM": 5321,
+      "season": "Jul–Sep",
+      "budget": [
+        30000,
+        48000
+      ],
+      "access": "Travel from Bhuntar through Kasol and Manikaran to Barshaini.",
+      "days": [
+        "Climb to Kheerganga",
+        "Follow the Parvati to Tunda Bhuj",
+        "Cross the gorge to Thakur Kuan",
+        "Continue to Odi Thach",
+        "Climb to Mantalai",
+        "Acclimatise at Mantalai",
+        "Move to the Parvati base camp",
+        "Cross the glacier and pass to Pin base camp",
+        "Descend to Tiya",
+        "Walk out to Mud and transfer to Kaza"
+      ],
+      "stay": "Supported camps with a glacier team and a guesthouse in Mud",
+      "permits": "Arrange forest and Pin Valley park permissions, guide and technical support before departure.",
+      "packing": "Glacier kit agreed with your guide, insulated boots and dry bags",
+      "water": "Treat river water and carry a full supply over the glacier.",
+      "signal": "Arrange expedition communications before leaving Barshaini.",
+      "sources": [
+        "https://www.indiahikes.com/documented-trek/pin-parvati-pass",
+        "https://www.himachaltourism.org/trekking-in-himachal-pradesh/",
+        "https://indiahikes.com/documented-trek/pin-parvati-pass"
       ]
     }
   },
   {
-    "name": "Dzongri Trail",
-    "state": "Sikkim",
+    "_id": "6b2bc16e9888ef051a0d58e4",
+    "name": "Bhrigu Lake",
+    "state": "Himachal Pradesh",
+    "duration": 3,
     "difficulty": "Moderate",
-    "duration": 5,
-    "maxAltitude": 13000,
-    "price": 10500,
-    "description": "The Dzongri trail (13,215 ft) is the classic acclimatisation route in the Kanchenjunga Conservation Area, climbing through forests of rhododendron to high viewpoints that frame the entire west face of the Kanchenjunga range. The pre-dawn hike to Dzongri Top delivers one of the most spectacular mountain panoramas in Sikkim, with peaks including Kabru, Rathong, and Kokthang glowing in the first light. A perfect introduction to high-altitude Sikkimese trekking.",
-    "imageUrl": "https://images.unsplash.com/photo-1534880606858-29b0e8a24e8d?w=1200&q=80",
-    "startPoint": "Yuksom",
-    "endPoint": "Dzongri Top",
-    "groupSize": "8-12",
-    "rating": "4.5",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Yuksom",
-        "description": "Briefing."
-      },
-      {
-        "day": 2,
-        "title": "Sachen",
-        "description": "Forest walk."
-      },
-      {
-        "day": 3,
-        "title": "Tshoka",
-        "description": "Steep climb."
-      },
-      {
-        "day": 4,
-        "title": "Dzongri Top",
-        "description": "Sunrise views and return."
-      },
-      {
-        "day": 5,
-        "title": "Descent",
-        "description": "Trek back to basecamp."
-      }
-    ],
+    "description": "The Vashisht approach climbs through forest and grazing grounds to a lake above Manali.",
     "geometry": {
       "type": "Point",
       "coordinates": [
-        88.1611,
-        27.4222
+        77.24249,
+        32.29342
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=19010644",
+    "imageUrl": "/treks/19010644.webp",
+    "photo": {
+      "author": "In Transit",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bhrigu_Lake_by_Ahmad_Faiz_Mustafa_(3).jpg",
+      "title": "Bhrigu Lake by Ahmad Faiz Mustafa (3).jpg"
+    },
+    "osmId": 11244101,
+    "trackName": "Bhrigu Lake (Vashisht Route)",
+    "maxAltitude": 13678,
+    "startPoint": "Gulaba",
+    "endPoint": "Vashisht",
+    "guide": {
+      "distance": "22–26 km",
+      "highPointM": 4270,
+      "season": "Jun–Sep",
+      "budget": [
+        4500,
+        8000
+      ],
+      "access": "Book a cab from Manali up the Rohtang road to Gulaba.",
+      "days": [
+        "Climb from Gulaba to Rola Kholi",
+        "Visit Bhrigu Lake and descend towards Pandu Ropa",
+        "Follow the forest path to Vashisht"
+      ],
+      "stay": "Organised meadow camps on either side of the lake",
+      "permits": "Have a Manali guide confirm the through route and arrange forest and campsite fees.",
+      "packing": "Waterproof boots, rain shell and a warm hat",
+      "water": "Treat water at Rola Kholi and fill before going up.",
+      "signal": "Download the Vashisht descent in Manali.",
+      "sources": [
+        "https://www.indiahikes.com/bhrigu-lake",
+        "https://www.potala-himalaya.com/trekking/bhrigu-lake-trek",
+        "https://discoverwithdheeraj.com/bhrigu-lake-travel-guide-trekkers-backpackers/"
       ]
     }
   },
   {
-    "name": "Singalila Ridge",
-    "state": "Sikkim",
+    "_id": "6b2bc16e9888ef051a0d58e5",
+    "name": "Chandratal Lake",
+    "state": "Himachal Pradesh",
+    "duration": 1,
     "difficulty": "Easy",
-    "duration": 4,
-    "maxAltitude": 10400,
-    "price": 8500,
-    "description": "The Singalila Ridge trail runs along the Nepal-India border through Singalila National Park, a biodiversity hotspot protecting red pandas, Himalayan black bear, and over 100 species of orchid. The high-altitude ridge walk (11,000\u201312,000 ft) offers constantly shifting views of the Darjeeling Himalaya and, on clear mornings, the iconic outline of Kanchenjunga dominating the entire western horizon. Rich in both wildlife and scenery, this is one of the finest multi-day treks in Northeast India.",
-    "imageUrl": "https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=1200&q=80",
-    "startPoint": "Dhotrey",
-    "endPoint": "Tonglu",
-    "groupSize": "8-12",
-    "rating": "4.3",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Start",
-        "description": "Dhotrey to Tonglu."
-      },
-      {
-        "day": 2,
-        "title": "Ridge",
-        "description": "Walk to Tumling."
-      },
-      {
-        "day": 3,
-        "title": "Views",
-        "description": "Sunrise at Meghma."
-      },
-      {
-        "day": 4,
-        "title": "End",
-        "description": "Descent to Manebhanjan."
-      }
-    ],
+    "description": "A short walk from the roadhead leads to a crescent lake on the Samudra Tapu plateau.",
     "geometry": {
       "type": "Point",
       "coordinates": [
-        88.0811,
-        27.0322
+        77.61706,
+        32.47518
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=6147799",
+    "imageUrl": "/treks/6147799.webp",
+    "photo": {
+      "author": "Lodhra",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chandratal_1.JPG",
+      "title": "Chandratal 1.JPG"
+    },
+    "maxAltitude": 14006,
+    "wayIds": [
+      252198021,
+      402141338
+    ],
+    "trackName": "Chandratal approach and shore path",
+    "mapLabel": "Chandratal approach and shore path",
+    "startPoint": "Chandratal parking area",
+    "endPoint": "Chandratal parking area",
+    "guide": {
+      "distance": "3–4 km",
+      "highPointM": 4300,
+      "season": "Jul–Sep",
+      "budget": [
+        1000,
+        3000
+      ],
+      "access": "Arrange a vehicle from Batal for the narrow lake road.",
+      "days": [
+        "Walk from the vehicle barrier to the shore and return by the same path"
+      ],
+      "stay": "Use the designated tent area away from the shore.",
+      "permits": "Pay the local entry charge at the barrier. Lakeside camping is restricted.",
+      "packing": "Sun hat, gloves and a wind layer for the exposed shore",
+      "water": "Bring water from Batal or camp.",
+      "signal": "Expect no reception at the lake.",
+      "sources": [
+        "https://www.trekkaro.com/article/chandratal-lake",
+        "https://discoverwithdheeraj.com/chandratal-lake-common-itinerary/"
       ]
     }
   },
   {
+    "_id": "6b2bc16e9888ef051a0d58e6",
+    "name": "Rupin Pass",
+    "state": "Himachal Pradesh",
+    "duration": 7,
+    "difficulty": "Hard",
+    "description": "The upper Rupin valley climbs past a series of waterfalls before the pass into Kinnaur.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        78.162743,
+        31.357721
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=26809612",
+    "imageUrl": "/treks/26809612.webp",
+    "photo": {
+      "author": "Engti",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rupin_Pass_-_View_towards_Sangla_Valley.jpg",
+      "title": "Rupin Pass - View towards Sangla Valley.jpg"
+    },
+    "osmId": 11232395,
+    "trackName": "Rupin Pass",
+    "coordinateUrl": "https://www.openstreetmap.org/relation/11232395",
+    "maxAltitude": 14875,
+    "startPoint": "Jiskun",
+    "endPoint": "Sangla",
+    "guide": {
+      "distance": "40–45 km",
+      "highPointM": 4657,
+      "season": "May–Jun, Sep–Oct",
+      "budget": [
+        14500,
+        22000
+      ],
+      "access": "Book the road transfer from Shimla through Rohru to Jiskun.",
+      "days": [
+        "Reach Jiskun",
+        "Walk through Jakha to the upper village",
+        "Descend to the Rupin and follow it to Saruwas Thach",
+        "Climb to Dhanderas Thach",
+        "Ascend beside the waterfall to the upper camp",
+        "Cross Rupin Pass and descend to Ronti Gad",
+        "Walk down to Sangla"
+      ],
+      "stay": "Village accommodation followed by supported camps",
+      "permits": "Arrange forest and camp permissions with a local operator before the crossing.",
+      "packing": "Gaiters, warm gloves and trekking poles for the snow gully",
+      "water": "Treat water by the Rupin and stock up before the crossing.",
+      "signal": "Make calls in Rohru. Expect a gap until Sangla.",
+      "sources": [
+        "https://www.bikatadventures.com/Home/Itinerary/rupin-pass-trek",
+        "https://indiahikes.com/rupin-pass",
+        "https://www.bikatadventures.com/home/itinerary/rupin-pass-trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58e7",
+    "name": "Triund",
+    "state": "Himachal Pradesh",
+    "duration": 2,
+    "difficulty": "Moderate",
+    "description": "The ridge above McLeod Ganj looks down into the Kangra valley and up at the Dhauladhar range.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        76.35273,
+        32.270344
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=50967940",
+    "imageUrl": "/treks/50967940.webp",
+    "photo": {
+      "author": "Ashish Gupta from Noida, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Triund_(22356802630).jpg",
+      "title": "Triund (22356802630).jpg"
+    },
+    "maxAltitude": 10594,
+    "osmId": 15522720,
+    "trackName": "Galu Devi - Triund",
+    "coordinateUrl": "https://www.openstreetmap.org/relation/15522720",
+    "startPoint": "Gallu Devi Temple",
+    "endPoint": "Gallu Devi Temple",
+    "guide": {
+      "distance": "10–12 km",
+      "highPointM": 2850,
+      "season": "Mar–Jun, Sep–Nov",
+      "budget": [
+        1200,
+        3000
+      ],
+      "access": "Take a taxi or walk from McLeod Ganj through Dharamkot to Gallu.",
+      "days": [
+        "Stay in Dharamkot and arrange gate entry",
+        "Hike from Gallu to Triund and descend before sunset"
+      ],
+      "stay": "Guesthouses in Dharamkot avoid a night on the ridge.",
+      "permits": "The forest day ticket is about ₹100. Check Kangra winter orders before setting out. Night trekking is prohibited.",
+      "packing": "Windbreaker and grippy shoes for the rocky bends",
+      "water": "Fill at Gallu. Ridge stalls are seasonal.",
+      "signal": "Signal comes and goes on the ridge.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/triund-trek",
+        "https://cdn.s3waas.gov.in/s348aedb8880cab8c45637abc7493ecddd/uploads/2026/02/17719382026388.pdf#page=1",
+        "https://hpkangra.nic.in/adventures/",
+        "https://discoverwithdheeraj.com/how-to-plan-a-trip-to-triund-trek-over-weekend/",
+        "https://hpecotourism.com/Trekking/TrekkingDetails/gzn9kdIqcl6JMRgSt24GMA%3D%3D"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58e8",
+    "name": "Pin Bhaba Pass",
+    "state": "Himachal Pradesh",
+    "duration": 6,
+    "difficulty": "Hard",
+    "description": "From Mud in Spiti, this route crosses into the greener Bhaba valley above Kafnu.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        77.996,
+        31.787
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=61699679",
+    "imageUrl": "/treks/61699679.webp",
+    "photo": {
+      "author": "Mike Shaw",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Climbing_the_northern_side_of_Bhaba_Pass,_Himachal_Pradesh,_India.jpg",
+      "title": "Climbing the northern side of Bhaba Pass, Himachal Pradesh, India.jpg"
+    },
+    "osmId": 11231027,
+    "trackName": "Mud to Kafnu",
+    "maxAltitude": 15509,
+    "startPoint": "Kafnu",
+    "endPoint": "Mud",
+    "guide": {
+      "distance": "48–52 km",
+      "highPointM": 4909,
+      "season": "Jul–Sep",
+      "budget": [
+        14000,
+        23000
+      ],
+      "access": "Travel from Shimla via Rampur and Wangtu into the Bhaba valley.",
+      "days": [
+        "Arrive in Kafnu",
+        "Climb to Mulling",
+        "Walk to Kara",
+        "Cross the river flats to Phutsirang",
+        "Cross Pin Bhaba Pass to Mangrungse",
+        "Follow the Pin valley to Mud"
+      ],
+      "stay": "Kafnu guesthouse and supported tents through to Mud",
+      "permits": "Arrange forest and national park entry with the operator before leaving Kafnu.",
+      "packing": "Stream-crossing shoes, warm layers and waterproof bags",
+      "water": "Treat stream water and fill at Phutsirang before the pass.",
+      "signal": "Call from Kafnu. Service resumes around Kaza.",
+      "sources": [
+        "https://indiahikes.com/pin-bhaba-pass-trek",
+        "https://www.indiahikes.com/pin-bhaba-pass-trek",
+        "https://www.bikatadventures.com/Home/Itinerary_io/Pin-Bhaba-Pass-Trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58e9",
+    "name": "Kareri Lake",
+    "state": "Himachal Pradesh",
+    "duration": 2,
+    "difficulty": "Moderate",
+    "description": "Follow the stream above Kareri village to a shallow lake below the Dhauladhar crest.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        76.2736,
+        32.3256
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=7629276",
+    "imageUrl": "/treks/7629276.webp",
+    "photo": {
+      "author": "Shorya Pathania",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File%3AKareri_Dal.jpg",
+      "title": "Kareri Dal.jpg"
+    },
+    "osmId": 15522704,
+    "trackName": "Kareri Lake",
+    "maxAltitude": 9636,
+    "startPoint": "Kareri village",
+    "endPoint": "Kareri village",
+    "guide": {
+      "distance": "26 km",
+      "highPointM": 2950,
+      "season": "Apr–Jun, Sep–Nov",
+      "budget": [
+        2500,
+        5000
+      ],
+      "access": "Take a cab from Dharamshala via Ghera to Kareri village.",
+      "days": [
+        "Climb along the Nyund stream to the lake camp",
+        "Descend via Liyoti to Kareri before sunset"
+      ],
+      "stay": "Reserve an approved campsite or stay in Kareri village.",
+      "permits": "Confirm forest entry and overnight permission at Kareri. Kangra bars night trekking.",
+      "packing": "Rain jacket, poles and boots for wet rock",
+      "water": "Treat water from the stream along the approach.",
+      "signal": "Save the trail in Kareri before leaving the village.",
+      "sources": [
+        "https://trekthehimalayas.com/kareri-lake-trek",
+        "https://www.trekkaro.com/article/kareri-lake-trek-distance",
+        "https://hpkangra.nic.in/adventures/",
+        "https://discoverwithdheeraj.com/kareri-lake-trek-a-complete-travel-guide/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58ea",
+    "name": "Prashar Lake",
+    "state": "Himachal Pradesh",
+    "duration": 2,
+    "difficulty": "Moderate",
+    "description": "The walk from Baggi ends by a pagoda-style temple and a small floating island.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        77.10141,
+        31.75426
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=7741107",
+    "imageUrl": "/treks/7741107.webp",
+    "photo": {
+      "author": "Harvinder Chandigarh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Prashar_Lake_and_temple_,Mandi_,Himachal_Pardesh.jpg",
+      "title": "Prashar Lake and temple ,Mandi ,Himachal Pardesh.jpg"
+    },
+    "maxAltitude": 8507,
+    "osmId": 11321613,
+    "trackName": "Parasar Lake",
+    "mapLabel": "Prashar Lake trail",
+    "startPoint": "Baggi",
+    "endPoint": "Baggi",
+    "guide": {
+      "distance": "14–16 km",
+      "highPointM": 2730,
+      "season": "Mar–Jun, Sep–Nov",
+      "budget": [
+        1500,
+        3500
+      ],
+      "access": "Use the Mandi to Baggi road by bus or shared cab.",
+      "days": [
+        "Walk through the forest from Baggi to the lake",
+        "Visit the temple and return to Baggi"
+      ],
+      "stay": "Reserve the rest house or a nearby village stay.",
+      "permits": "Ask the local committee about accommodation fees and keep tents outside the temple grounds.",
+      "packing": "Light fleece and shoes with grip on loose soil",
+      "water": "Start full from Baggi. Refills on the climb are limited.",
+      "signal": "Save the forest trail in Mandi.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/prashar-lake-trek",
+        "https://www.bikatadventures.com/Home/Itinerary/prashar-lake-trek",
+        "https://himtrails.in/trek/prashar-lake-trek/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58eb",
+    "name": "Manimahesh Lake",
+    "state": "Himachal Pradesh",
+    "duration": 3,
+    "difficulty": "Hard",
+    "description": "A pilgrim trail from Hadsar follows the valley towards the lake beneath Manimahesh Kailash.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        76.63722222,
+        32.395
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=7741879",
+    "imageUrl": "/treks/7741879.webp",
+    "photo": {
+      "author": "Truewebsolution photographed by Vinod Rana (vinodrana@truewebsolution.com)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Manimaheshlake.jpg",
+      "title": "Manimaheshlake.jpg"
+    },
+    "maxAltitude": 13724,
+    "wayIds": [
+      732573625,
+      819116909,
+      732573614,
+      62067549
+    ],
+    "trackName": "Dhanchho to Manimahesh Lake",
+    "mapLabel": "Dhanchho to the lake",
+    "startPoint": "Hadsar",
+    "endPoint": "Hadsar",
+    "guide": {
+      "distance": "26 km",
+      "highPointM": 3960,
+      "season": "Aug–Sep",
+      "budget": [
+        2500,
+        5500
+      ],
+      "access": "Take a shared jeep from Bharmour to Hadsar during the yatra.",
+      "days": [
+        "Walk from Hadsar to Dhancho",
+        "Climb to the lake and return to Dhancho",
+        "Descend to Hadsar"
+      ],
+      "stay": "Seasonal pilgrim shelters and rented tents at Dhancho",
+      "permits": "Complete the district yatra registration and health formalities for the announced dates.",
+      "packing": "Warm rainproof clothing and a waterproof document pouch",
+      "water": "Carry water between seasonal pilgrim stalls.",
+      "signal": "Reception is unreliable beyond Bharmour.",
+      "sources": [
+        "https://hpchamba.nic.in/manimahesh-yatra/",
+        "https://himtrails.in/attraction/manimahesh-lake-and-pilgrimage/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58ec",
+    "name": "Jakhu Hill",
+    "state": "Himachal Pradesh",
+    "duration": 1,
+    "difficulty": "Easy",
+    "description": "The path from Shimla’s Ridge climbs through deodars to the hilltop Hanuman temple.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        77.1818317,
+        31.1011706
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=8039305",
+    "imageUrl": "/treks/8039305.webp",
+    "photo": {
+      "author": "Rohan1331",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jakhoo_temple.jpg",
+      "title": "Jakhoo temple.jpg"
+    },
+    "maxAltitude": 7736,
+    "wayIds": [
+      87009821,
+      87009809,
+      87009803,
+      87009875
+    ],
+    "trackName": "Jakhu temple steps",
+    "mapLabel": "Temple steps",
+    "startPoint": "The Ridge, Shimla",
+    "endPoint": "The Ridge, Shimla",
+    "guide": {
+      "distance": "4–5 km",
+      "highPointM": 2455,
+      "season": "Mar–Jun, Sep–Nov",
+      "budget": [
+        200,
+        800
+      ],
+      "access": "Walk to the Ridge via Mall Road from central Shimla.",
+      "days": [
+        "Follow the uphill path by Christ Church to Jakhu temple and return"
+      ],
+      "stay": "Stay near Mall Road for a morning walk.",
+      "permits": "Temple entry is normally free. The ropeway has a separate fare.",
+      "packing": "Zipped bag for food and glasses around monkeys",
+      "water": "Bring a bottle from the Ridge.",
+      "signal": "Shimla has town coverage along much of the approach.",
+      "sources": [
+        "https://www.himalayashelter.com/trek/jakhu-temple-trek",
+        "https://guidesofheaven.com/jakhu-temple-complete-travel-guide-routes/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58ed",
+    "name": "Churdhar",
+    "state": "Himachal Pradesh",
+    "duration": 2,
+    "difficulty": "Moderate",
+    "description": "The approach from Nohradhar crosses forest and exposed rock on the way to the summit shrine.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        77.471457,
+        30.865058
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=8934417",
+    "imageUrl": "/treks/8934417.webp",
+    "photo": {
+      "author": "Hariom5463",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Churdhar,_Sirmour_(Himachal_Pradesh).jpg",
+      "title": "Churdhar, Sirmour (Himachal Pradesh).jpg"
+    },
+    "maxAltitude": 10856,
+    "osmId": 19753459,
+    "trackName": "Nohradhar Churdhar",
+    "coordinateUrl": "https://www.openstreetmap.org/relation/19753459",
+    "mapLabel": "Nohradhar approach",
+    "startPoint": "Nohradhar",
+    "endPoint": "Nohradhar",
+    "guide": {
+      "distance": "32–36 km",
+      "highPointM": 3647,
+      "season": "Apr–Jun, Sep–Oct",
+      "budget": [
+        2000,
+        4500
+      ],
+      "access": "Take a bus or taxi to Nohradhar via Rajgarh from Solan.",
+      "days": [
+        "Climb through Jamnala and Teesri to the temple shelter",
+        "Visit the summit and descend to Nohradhar"
+      ],
+      "stay": "Confirm a bed at the temple sarai or an approved camp near Teesri.",
+      "permits": "Check sanctuary access and seasonal trail orders at Nohradhar. Shelter charges vary.",
+      "packing": "Fleece, headlamp and a rain layer for the ridge",
+      "water": "Refill at the trail stops before the upper rocks.",
+      "signal": "Call from Nohradhar. Signal is intermittent in the forest.",
+      "sources": [
+        "https://hpsirmaur.nic.in/churdhar-trek/",
+        "https://www.bikatadventures.com/Home/Blog/diy-guide-to-churdhar-peak-trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58ee",
+    "name": "Indrahar Pass",
+    "state": "Himachal Pradesh",
+    "duration": 4,
+    "difficulty": "Hard",
+    "description": "Above Triund the path passes Lahesh Cave before climbing the rocky divide between Kangra and Chamba.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        76.3812,
+        32.29753333
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=25334655",
+    "imageUrl": "/treks/25334655.webp",
+    "photo": {
+      "author": "Ashish Gupta from Noida, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Looking_up_to_the_Indrahar_Pass_(22356846090).jpg",
+      "title": "Looking up to the Indrahar Pass (22356846090).jpg"
+    },
+    "osmId": 11232623,
+    "trackName": "Indrahar Pass",
+    "maxAltitude": 14117,
+    "startPoint": "Gallu Devi Temple",
+    "endPoint": "Gallu Devi Temple",
+    "guide": {
+      "distance": "30–36 km",
+      "highPointM": 4342,
+      "season": "May–Jun, Sep–Oct",
+      "budget": [
+        6500,
+        12000
+      ],
+      "access": "Travel from McLeod Ganj to Gallu via Dharamkot.",
+      "days": [
+        "Walk to Triund",
+        "Climb via Snowline towards Lahesh Cave",
+        "Reach the pass with a guide and return to camp",
+        "Descend to Gallu in daylight"
+      ],
+      "stay": "Book authorised camps with a Dharamshala guide.",
+      "permits": "Kangra’s winter closure above 2,500 m covers Indrahar. Confirm reopening and arrange forest clearance before planning a crossing.",
+      "packing": "Helmet and traction as advised by your guide for the rocky gully",
+      "water": "Fill before leaving camp. There are few upper refills.",
+      "signal": "Plan for no service above Triund.",
+      "sources": [
+        "https://www.dharamshalastay.com/blog/indrahar-pass-trek-guide",
+        "https://indiahikes.com/documented-trek/indrahar-pass-trek",
+        "https://hpkangra.nic.in/adventures/",
+        "https://www.bikatadventures.com/Home/Itinerary/Indrahar-pass-trek",
+        "https://timesofindia.indiatimes.com/city/chandigarh/kangra-admn-bans-trekking-above-2500-metres-from-dec-20/amp_articleshow/136635038.cms"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58ef",
     "name": "Kashmir Great Lakes",
     "state": "Jammu & Kashmir",
-    "difficulty": "Moderate",
-    "duration": 8,
-    "maxAltitude": 13750,
-    "price": 16500,
-    "description": "The Kashmir Great Lakes trek is one of the most visually spectacular multi-day treks in all of South Asia, connecting a chain of seven glacial lakes \u2014 Vishansar, Krishansar, Gadsar, Satsar, Gangabal \u2014 through passes above 13,500 ft in the Sindh Valley. The high meadows of Kashmir, dotted with wildflowers and flocks of sheep, are as beautiful as anything in the Himalaya. This is a trek where every camp feels like a painting and every morning light a revelation.",
-    "imageUrl": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=1200&q=80",
-    "startPoint": "Sonamarg",
-    "endPoint": "Naranag",
-    "groupSize": "8-12",
-    "rating": "5.0",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Sonamarg",
-        "description": "Arrival and briefing."
-      },
-      {
-        "day": 2,
-        "title": "Nichnai",
-        "description": "Steep climb out of the valley."
-      },
-      {
-        "day": 3,
-        "title": "Vishansar",
-        "description": "Cross Nichnai Pass to the first lake."
-      },
-      {
-        "day": 4,
-        "title": "Krishansar",
-        "description": "Rest day and exploration."
-      },
-      {
-        "day": 5,
-        "title": "Gadsar",
-        "description": "Cross Gadsar Pass, highest point."
-      },
-      {
-        "day": 6,
-        "title": "Satsar",
-        "description": "Trek past seven connected lakes."
-      },
-      {
-        "day": 7,
-        "title": "Gangabal",
-        "description": "Cross Zaj Pass to the twin lakes."
-      },
-      {
-        "day": 8,
-        "title": "Naranag",
-        "description": "Long descent to civilization."
-      }
-    ],
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        75.0511,
-        34.3422
-      ]
-    }
-  },
-  {
-    "name": "Tarsar Marsar",
-    "state": "Jammu & Kashmir",
-    "difficulty": "Moderate",
     "duration": 7,
-    "maxAltitude": 13200,
-    "price": 14500,
-    "description": "The Tarsar Marsar trek connects two impossibly beautiful lakes \u2014 Tarsar (13,455 ft) and Marsar (13,648 ft) \u2014 through steep passes and glacial meadows above the Aru Valley in Kashmir. The terrain shifts dramatically from dense pine forest to open alpine plateau, and the brilliant blue of the twin lakes set against snowy peaks is one of the finest sights in the entire Himalayan range. A moderately challenging trek through the very heart of the Kashmir wilderness.",
-    "imageUrl": "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=1200&q=80",
-    "startPoint": "Aru Valley",
-    "endPoint": "Sumbal",
-    "groupSize": "8-12",
-    "rating": "4.8",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Aru",
-        "description": "Drive from Srinagar to basecamp."
-      },
-      {
-        "day": 2,
-        "title": "Lidderwat",
-        "description": "Trek along the Lidder river."
-      },
-      {
-        "day": 3,
-        "title": "Shekwas",
-        "description": "Climb into the meadows."
-      },
-      {
-        "day": 4,
-        "title": "Tarsar",
-        "description": "Arrive at the first pristine lake."
-      },
-      {
-        "day": 5,
-        "title": "Sunderdas",
-        "description": "Cross the pass for views of Marsar."
-      },
-      {
-        "day": 6,
-        "title": "Homwas",
-        "description": "Descend towards the treeline."
-      },
-      {
-        "day": 7,
-        "title": "Departure",
-        "description": "Trek to Sumbal."
-      }
-    ],
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        75.1211,
-        34.1522
-      ]
-    }
-  },
-  {
-    "name": "Warwan Valley",
-    "state": "Jammu & Kashmir",
     "difficulty": "Hard",
-    "duration": 9,
-    "maxAltitude": 14500,
-    "price": 19000,
-    "description": "The Warwan Valley trek is one of the most remote and culturally rich trails in Kashmir, crossing the Great Himalayan Range via the Marbog and Bhoj Patri passes to traverse a valley barely touched by modern tourism. The trail passes traditional Gujjar herding camps, ancient nomadic routes, and rivers thick with brown trout, with the soaring walls of the Pir Panjal range looming on every horizon. A genuine off-the-beaten-path adventure for experienced trekkers.",
-    "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=80",
-    "startPoint": "Panikhar",
-    "endPoint": "Inshan",
-    "groupSize": "6-10",
-    "rating": "4.9",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Kargil",
-        "description": "Drive to Panikhar."
-      },
-      {
-        "day": 2,
-        "title": "Denora",
-        "description": "Trek into the Suru valley."
-      },
-      {
-        "day": 3,
-        "title": "Kalapari",
-        "description": "Approach the glacial moraine."
-      },
-      {
-        "day": 4,
-        "title": "Kaintal",
-        "description": "Cross the massive Lomvilad glacier."
-      },
-      {
-        "day": 5,
-        "title": "Humpet",
-        "description": "Descend into the Warwan valley."
-      },
-      {
-        "day": 6,
-        "title": "Sukhnai",
-        "description": "Trek to the isolated wooden village."
-      },
-      {
-        "day": 7,
-        "title": "Purmandal",
-        "description": "Valley walk."
-      },
-      {
-        "day": 8,
-        "title": "Inshan",
-        "description": "Final trek day."
-      },
-      {
-        "day": 9,
-        "title": "Return",
-        "description": "Drive out to Srinagar."
-      }
-    ],
+    "description": "The route crosses high grasslands between Sonamarg and Naranag, passing Vishansar and Gangabal.",
     "geometry": {
       "type": "Point",
       "coordinates": [
-        75.6511,
-        33.9522
+        75.11875,
+        34.388119
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=34818048",
+    "imageUrl": "/treks/34818048.webp",
+    "photo": {
+      "author": "Mehrajmir13",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vishansar_Lake.jpg",
+      "title": "Vishansar Lake.jpg"
+    },
+    "osmId": 11246723,
+    "trackName": "Kashmir Great Lakes",
+    "maxAltitude": 12028,
+    "startPoint": "Shitkadi",
+    "endPoint": "Naranag",
+    "guide": {
+      "distance": "69 km",
+      "highPointM": 4206,
+      "season": "Jul–Sep",
+      "budget": [
+        15000,
+        24000
+      ],
+      "access": "Book a shared cab from Srinagar to Shitkadi near Sonamarg.",
+      "days": [
+        "Settle in at Shitkadi",
+        "Climb past the tableland to Nichnai",
+        "Cross Nichnai Pass to Vishansar",
+        "Cross Gadsar Pass to Gadsar",
+        "Walk to the Satsar lakes",
+        "Cross Zaj Pass to the Gangabal basin",
+        "Descend through the forest to Naranag"
+      ],
+      "stay": "Supported camps in the lake valleys",
+      "permits": "Bring original ID and arrange forest permits and security clearance through a registered operator.",
+      "packing": "Waterproof boots, poles for boulder fields and a wind shell",
+      "water": "Treat stream water and fill before each pass.",
+      "signal": "Complete calls in Srinagar. Expect long stretches offline.",
+      "sources": [
+        "https://www.bikatadventures.com/home/Itinerary/kashmir-great-lakes-trek",
+        "https://indiahikes.com/our-trecks/kashmir-great-lakes",
+        "https://indiahikes.com/kashmir-great-lakes"
       ]
     }
   },
   {
-    "name": "Naubani Valley",
-    "state": "Jammu & Kashmir",
-    "difficulty": "Easy",
-    "duration": 4,
-    "maxAltitude": 11500,
-    "price": 8000,
-    "description": "The Naubani Valley lies in the lesser-explored region between the Lidder and Sind river catchments of Kashmir, offering a quiet, forested alternative to the more popular tourist trails. The route climbs through meadows carpeted with blue iris and yellow mustard, past glacial streams, and into upper pastures where nomadic Bakkarwal shepherds camp in summer. Ideal for those seeking solitude, wildlife, and the authentic pace of Kashmir's mountain heartland.",
-    "imageUrl": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1200&q=80",
-    "startPoint": "Srinagar",
-    "endPoint": "Naubani",
-    "groupSize": "8-12",
-    "rating": "4.4",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Start",
-        "description": "Drive and short trek."
-      },
-      {
-        "day": 2,
-        "title": "Meadows",
-        "description": "Explore the Naubani grass."
-      },
-      {
-        "day": 3,
-        "title": "Shepherds",
-        "description": "Cultural interactions."
-      },
-      {
-        "day": 4,
-        "title": "End",
-        "description": "Return to Srinagar."
-      }
-    ],
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        74.9511,
-        33.8522
-      ]
-    }
-  },
-  {
+    "_id": "6b2bc16e9888ef051a0d58f0",
     "name": "Tulian Lake",
     "state": "Jammu & Kashmir",
-    "difficulty": "Moderate",
-    "duration": 3,
-    "maxAltitude": 12000,
-    "price": 7500,
-    "description": "Tulian Lake (11,748 ft) is one of the highest accessible lakes in the Kashmir Valley, reached via a demanding ascent from Pahalgam through forests of silver birch and open stony hillside. The lake sits in a natural amphitheatre of rock and scree, partially frozen even in late summer, with the peaks of the Pir Panjal reflected in its steel-grey surface. A rewarding out-and-back trek that packs genuine high-altitude drama into a compact two-day itinerary.",
-    "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=80",
+    "duration": 2,
+    "difficulty": "Hard",
+    "description": "A climb through pine forest above Pahalgam leads to a turquoise lake tucked between steep ridges.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        75.39,
+        33.99
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=35205239",
+    "imageUrl": "/treks/35205239.webp",
+    "photo": {
+      "author": "Raqueeb Mir",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tulian_Lake.jpg",
+      "title": "Tulian Lake.jpg"
+    },
+    "maxAltitude": 12093,
+    "osmId": 14150359,
+    "trackName": "Tuliyan lake",
     "startPoint": "Pahalgam",
-    "endPoint": "Tulian Lake",
-    "groupSize": "8-12",
-    "rating": "4.5",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Baisaran",
-        "description": "Trek through pine forests."
-      },
-      {
-        "day": 2,
-        "title": "The Lake",
-        "description": "Steep climb to Tulian."
-      },
-      {
-        "day": 3,
-        "title": "Descent",
-        "description": "Return to Pahalgam."
-      }
-    ],
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        75.3311,
-        34.0122
+    "endPoint": "Pahalgam",
+    "guide": {
+      "distance": "24–26 km",
+      "highPointM": 3684,
+      "season": "Jun–Sep",
+      "budget": [
+        5000,
+        9000
+      ],
+      "access": "Take the road from Anantnag to Pahalgam and arrange a local guide.",
+      "days": [
+        "Climb through Baisaran to the valley camp",
+        "Cross the boulder field to Tulian Lake and return to Pahalgam"
+      ],
+      "stay": "Camp with a local guide in the upper valley.",
+      "permits": "Confirm Baisaran access with Pahalgam authorities before arranging forest entry or pony hire.",
+      "packing": "Boots with ankle support and poles for the last rocky section",
+      "water": "Treat stream water at camp and carry enough for the lake.",
+      "signal": "Save the approach before leaving Pahalgam.",
+      "sources": [
+        "https://indiahikes.com/tulian-lake",
+        "https://himalayanbird.com/tulian-lake/",
+        "https://www.indiahikes.com/tulian-lake"
       ]
     }
   },
   {
-    "name": "Pin Bhaba Pass",
-    "state": "Lahaul and Spiti",
+    "_id": "6b2bc16e9888ef051a0d58f1",
+    "name": "Kolahoi Glacier",
+    "state": "Jammu & Kashmir",
+    "duration": 4,
     "difficulty": "Hard",
-    "duration": 8,
-    "maxAltitude": 16100,
-    "price": 17500,
-    "description": "The Pin Bhaba Pass (16,125 ft) is one of the most accessible high-altitude crossings between the green Kinnaur Valley and the arid Spiti plateau, connecting two of Himachal's most contrasting landscapes in a five-day traverse. The approach through the Bhaba Valley passes dense forests of maple and blue pine before giving way to the sparse, boulder-strewn terrain of the upper snowfield. The descent into Pin Valley is an almost surreal shift from lush Himalaya to Tibetan desert.",
-    "imageUrl": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200&q=80",
-    "startPoint": "Kafnu",
-    "endPoint": "Mud Village",
-    "groupSize": "8-12",
-    "rating": "4.9",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Kafnu",
-        "description": "Basecamp arrival."
-      },
-      {
-        "day": 2,
-        "title": "Mulling",
-        "description": "Trek through dense pine forests."
-      },
-      {
-        "day": 3,
-        "title": "Kara",
-        "description": "Enter the high altitude meadows."
-      },
-      {
-        "day": 4,
-        "title": "Pushtirang",
-        "description": "Climb towards the pass base."
-      },
-      {
-        "day": 5,
-        "title": "The Pass",
-        "description": "Cross into Spiti."
-      },
-      {
-        "day": 6,
-        "title": "Baldar",
-        "description": "Descend into the stark desert."
-      },
-      {
-        "day": 7,
-        "title": "Mud",
-        "description": "Trek to the first village."
-      },
-      {
-        "day": 8,
-        "title": "Kaza",
-        "description": "Drive out."
-      }
-    ],
+    "description": "From Aru, follow the Lidder valley towards the glacier beneath Mount Kolahoi.",
     "geometry": {
       "type": "Point",
       "coordinates": [
-        78.0111,
-        31.8522
+        75.314305,
+        34.204245
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=35614362",
+    "imageUrl": "/treks/35614362.webp",
+    "photo": {
+      "author": "Irfanaru",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mt.KOLAHOI_(5425m)_highest_peak_of_Kashmir_Valley.jpg",
+      "title": "Mt.KOLAHOI (5425m) highest peak of Kashmir Valley.jpg"
+    },
+    "osmId": 19877314,
+    "trackName": "Kolahoi Glacier",
+    "coordinateUrl": "https://www.openstreetmap.org/relation/19877314",
+    "maxAltitude": 10961,
+    "startPoint": "Aru",
+    "endPoint": "Aru",
+    "guide": {
+      "distance": "36–44 km",
+      "highPointM": 3840,
+      "season": "Jun–Sep",
+      "budget": [
+        8500,
+        15000
+      ],
+      "access": "Take a registered local taxi from Pahalgam to Aru.",
+      "days": [
+        "Follow the Lidder to Lidderwat",
+        "Move upriver to Satlanjan",
+        "Walk to the glacier viewpoint and return to camp",
+        "Retrace the Lidder valley to Aru"
+      ],
+      "stay": "Aru guesthouse and supported riverside camps",
+      "permits": "Arrange forest and security permissions in Pahalgam. The plan ends at the viewpoint.",
+      "packing": "Poles and sturdy boots for the moraine",
+      "water": "Treat side-stream water at camp. Carry a full bottle for the moraine.",
+      "signal": "Arrange pickup in Aru before starting. Reception is scarce.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/kolahoi-glacier-trek",
+        "https://trekkashmir.com/kolahoi-glacier/",
+        "https://www.kashmirtrekkers.com/treks/kolahoi-glacier"
       ]
     }
   },
   {
-    "name": "Mount Kanamo",
-    "state": "Lahaul and Spiti",
-    "difficulty": "Hard",
-    "duration": 6,
-    "maxAltitude": 19600,
-    "price": 16000,
-    "description": "Mount Kanamo (19,574 ft) is the highest trekking peak in Spiti Valley, a non-technical summit accessible to fit trekkers with basic high-altitude experience and strong acclimatisation. The approach through the village of Kibber \u2014 one of the world's highest motorable villages \u2014 offers views of the entire Spiti valley stretching to the horizon. Standing on Kanamo's summit, surrounded by the brown and ochre folds of the Tibetan plateau, is one of the most uniquely Himalayan experiences available on foot.",
-    "imageUrl": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=1200&q=80",
-    "startPoint": "Kibber",
-    "endPoint": "Kanamo Summit",
-    "groupSize": "6-10",
-    "rating": "4.7",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Kibber",
-        "description": "Acclimatize in the high village."
-      },
-      {
-        "day": 2,
-        "title": "Base Camp",
-        "description": "Trek to the scree slopes."
-      },
-      {
-        "day": 3,
-        "title": "Load Ferry",
-        "description": "Move gear higher."
-      },
-      {
-        "day": 4,
-        "title": "Advanced Camp",
-        "description": "Position for summit."
-      },
-      {
-        "day": 5,
-        "title": "Summit",
-        "description": "Push to 19,600ft."
-      },
-      {
-        "day": 6,
-        "title": "Descent",
-        "description": "Return to Kibber."
-      }
-    ],
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        78.0111,
-        32.3322
-      ]
-    }
-  },
-  {
-    "name": "Chandratal Lake",
-    "state": "Lahaul and Spiti",
-    "difficulty": "Easy",
-    "duration": 3,
-    "maxAltitude": 14100,
-    "price": 7000,
-    "description": "Chandratal \u2014 'Moon Lake' (14,100 ft) \u2014 is a crescent-shaped glacial lake of startling turquoise set in the high-altitude desert of Lahaul, accessible via a short but breathtaking trail from the Kunzum Pass road. The lake is a sacred site in both Buddhist and Hindu traditions, and the play of colour across its surface as the light shifts from dawn to dusk is extraordinary. Combining Chandratal with the Hampta Pass crossing creates one of the finest combined treks in the Western Himalaya.",
-    "imageUrl": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&q=80",
-    "startPoint": "Batal",
-    "endPoint": "Chandratal",
-    "groupSize": "8-12",
-    "rating": "4.6",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Batal",
-        "description": "Arrive and acclimatize."
-      },
-      {
-        "day": 2,
-        "title": "The Moon Lake",
-        "description": "Trek alongside the Chandra river."
-      },
-      {
-        "day": 3,
-        "title": "Kunzum",
-        "description": "Drive over the pass."
-      }
-    ],
-    "geometry": {
-      "type": "Point",
-      "coordinates": [
-        77.6111,
-        32.4822
-      ]
-    }
-  },
-  {
-    "name": "Spiti Valley Explore",
-    "state": "Lahaul and Spiti",
+    "_id": "6b2bc16e9888ef051a0d58f2",
+    "name": "Tarsar Marsar",
+    "state": "Jammu & Kashmir",
+    "duration": 7,
     "difficulty": "Moderate",
-    "duration": 5,
-    "maxAltitude": 13500,
-    "price": 12000,
-    "description": "The Spiti Valley Exploration trek follows ancient trade routes through the most dramatic desert-mountain landscape in India, linking mediaeval monasteries, fossil-rich riverbanks, and villages where Tibetan culture survives largely intact at 12,000\u201314,000 ft. The route threads past the cliff-top gompa of Ki, the painted caves of Tabo, and the wind-carved formations of the Spiti riverbed, offering a journey that is as much a cultural immersion as a physical adventure.",
-    "imageUrl": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=1200&q=80",
-    "startPoint": "Kaza",
-    "endPoint": "Dhankar",
-    "groupSize": "8-12",
-    "rating": "4.5",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Kaza",
-        "description": "Arrival."
-      },
-      {
-        "day": 2,
-        "title": "Key Monastery",
-        "description": "Trek to the ancient gompa."
-      },
-      {
-        "day": 3,
-        "title": "Langza",
-        "description": "Village homestay."
-      },
-      {
-        "day": 4,
-        "title": "Dhankar",
-        "description": "Trek to the cliffside monastery."
-      },
-      {
-        "day": 5,
-        "title": "End",
-        "description": "Drive out."
-      }
-    ],
+    "description": "The approach through Lidderwat links alpine meadows with two lakes separated by a ridge.",
     "geometry": {
       "type": "Point",
       "coordinates": [
-        78.0711,
-        32.2222
+        75.1457983,
+        34.1431324
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=37848501",
+    "imageUrl": "/treks/37848501.webp",
+    "photo": {
+      "author": "Irfanaru",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tarsar_lake_Aru.jpg",
+      "title": "Tarsar lake Aru.jpg"
+    },
+    "maxAltitude": 12543,
+    "wayIds": [
+      1551688388,
+      1551688387,
+      1551688386,
+      1551688385,
+      1551688384
+    ],
+    "trackName": "Narastan–Tarsar path at Tarsar Lake",
+    "coordinateUrl": "https://www.openstreetmap.org/way/1551688384",
+    "mapLabel": "Tarsar section",
+    "startPoint": "Aru",
+    "endPoint": "Aru",
+    "guide": {
+      "distance": "48 km",
+      "highPointM": 4013,
+      "season": "Jul–Sep",
+      "budget": [
+        14000,
+        22000
+      ],
+      "access": "Reach Pahalgam from Srinagar and hire a local cab to Aru.",
+      "days": [
+        "Arrive in Aru",
+        "Walk along the Lidder to Lidderwat",
+        "Climb to Shekwas",
+        "Follow the valley to Tarsar",
+        "Cross towards Sundarsar",
+        "Visit the Marsar overlook and descend to Homwas",
+        "Return through Lidderwat to Aru"
+      ],
+      "stay": "Aru guesthouse and permitted alpine camps",
+      "permits": "A registered guide can arrange forest fees and current security clearance for the lakes.",
+      "packing": "Waterproof pack liner and boots for the wet meadows",
+      "water": "Treat water at the stream crossings before the lake climbs.",
+      "signal": "Plan for no signal between Aru and the lakes.",
+      "sources": [
+        "https://indiahikes.com/tarsar-marsar",
+        "https://www.bikatadventures.com/Home/Itinerary/tarsar-marsar-trek",
+        "https://www.kashmirtrekkers.com/treks/tarsar-marsar"
       ]
     }
   },
   {
-    "name": "Parang La",
-    "state": "Lahaul and Spiti",
-    "difficulty": "Hard",
+    "_id": "6b2bc16e9888ef051a0d58f3",
+    "name": "Warwan Valley",
+    "state": "Jammu & Kashmir",
     "duration": 9,
-    "maxAltitude": 18300,
-    "price": 22000,
-    "description": "The Parang La trek (19,060 ft) is one of the highest and most challenging crossings in the Indian Himalaya, linking the Spiti Valley with the Rupshu plateau of Ladakh via a multi-day high-altitude traverse above 17,000 ft. The remote landscape of blue sky, brown rock, and glinting ice patches is unlike anything else in India, and the crossing itself demands genuine trekking fitness and experience. A rare and extraordinary journey through one of the last truly wild corridors of the Trans-Himalaya.",
-    "imageUrl": "https://images.unsplash.com/photo-1522163182402-834f871fd851?w=1200&q=80",
-    "startPoint": "Kibber",
-    "endPoint": "Karzok",
-    "groupSize": "6-10",
-    "rating": "4.9",
-    "itinerary": [
-      {
-        "day": 1,
-        "title": "Dumla",
-        "description": "Short trek from Kibber."
-      },
-      {
-        "day": 2,
-        "title": "Thaltak",
-        "description": "Steep descent into a gorge."
-      },
-      {
-        "day": 3,
-        "title": "Bongrojen",
-        "description": "Climb towards the pass."
-      },
-      {
-        "day": 4,
-        "title": "The Pass",
-        "description": "Cross Parang La and walk on the glacier."
-      },
-      {
-        "day": 5,
-        "title": "Datang Yongma",
-        "description": "Enter the vast plains of Ladakh."
-      },
-      {
-        "day": 6,
-        "title": "Norbu Sumdo",
-        "description": "River crossings."
-      },
-      {
-        "day": 7,
-        "title": "Kiangdom",
-        "description": "Reach the southern edge of Tsomoriri."
-      },
-      {
-        "day": 8,
-        "title": "Karzok",
-        "description": "Walk along the lake to the village."
-      },
-      {
-        "day": 9,
-        "title": "Leh",
-        "description": "Drive out."
-      }
-    ],
+    "difficulty": "Hard",
+    "description": "The crossing between Margi and Panikhar links the Warwan valley with the Suru valley in Ladakh.",
     "geometry": {
       "type": "Point",
       "coordinates": [
-        78.0411,
-        32.6122
+        75.523856,
+        33.917914
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=59933761",
+    "imageUrl": "/treks/59933761.webp",
+    "photo": {
+      "author": "Sheikh Shahnawaz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File%3AMarwa_-_panoramio.jpg",
+      "title": "Marwa - panoramio.jpg"
+    },
+    "osmId": 11246794,
+    "trackName": "Margi to Panikhar",
+    "coordinateUrl": "https://www.openstreetmap.org/relation/11246794",
+    "maxAltitude": 8619,
+    "startPoint": "Panikhar",
+    "endPoint": "Margi",
+    "guide": {
+      "distance": "95 km",
+      "highPointM": 4420,
+      "season": "Jul–Sep",
+      "budget": [
+        24000,
+        38000
+      ],
+      "access": "Transfer from Kargil into the Suru valley. Arrange the exit from Warwan separately.",
+      "days": [
+        "Arrive in Panikhar",
+        "Follow the valley to Denora",
+        "Move up to Kalapari",
+        "Cross Lomvilad Pass and the Bracken glacier with the team",
+        "Descend to the upper Warwan meadows",
+        "Follow the river to Humpet",
+        "Continue to Sukhnai",
+        "Walk out towards Margi",
+        "Leave the valley by road via Inshan"
+      ],
+      "stay": "Supported camps and a village stay near the roadhead",
+      "permits": "Arrange Ladakh and Kishtwar permissions, glacier support and local security clearance in advance.",
+      "packing": "Glacier equipment agreed with the team, river shoes and dry bags",
+      "water": "Treat side streams and fill before the glacier traverse.",
+      "signal": "Arrange a communications plan in Kargil for several days offline.",
+      "sources": [
+        "https://indiahikes.com/warwan-valley",
+        "https://www.bikatadventures.com/Home/Itinerary/warwan-valley-kashmir-trek",
+        "https://www.indiahikes.com/warwan-valley",
+        "https://indiahikes.com/blog/warwan-valley-kashmir-open"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58f4",
+    "name": "Gangabal Lake",
+    "state": "Jammu & Kashmir",
+    "duration": 3,
+    "difficulty": "Hard",
+    "description": "The climb from Naranag reaches the twin lakes of Nundkol and Gangabal below Harmukh.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        74.942707,
+        34.4204616
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=33438846",
+    "imageUrl": "/treks/33438846.webp",
+    "photo": {
+      "author": "Owais Mushtaq Zargar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gangabal_Lake.jpg",
+      "title": "Gangabal Lake.jpg"
+    },
+    "maxAltitude": 11506,
+    "wayIds": [
+      493201061
+    ],
+    "trackName": "Naranag to the Gangabal lakes",
+    "coordinateUrl": "https://www.openstreetmap.org/way/493201061",
+    "mapLabel": "Naranag approach",
+    "startPoint": "Naranag",
+    "endPoint": "Naranag",
+    "guide": {
+      "distance": "26–30 km",
+      "highPointM": 3570,
+      "season": "Jul–Sep",
+      "budget": [
+        5500,
+        10000
+      ],
+      "access": "Take the Srinagar to Kangan road and turn up to Naranag.",
+      "days": [
+        "Climb through pine woods towards Trunkhol",
+        "Visit Nundkol and Gangabal and return to camp",
+        "Descend the ridge to Naranag"
+      ],
+      "stay": "Organised camps near Trunkhol or Nundkol",
+      "permits": "Register for the Naranag route with the forest and security posts. Bring photo ID.",
+      "packing": "Poles for the steep forest descent and a warm fleece",
+      "water": "Fill in Naranag before the long climb. Treat stream water above.",
+      "signal": "Arrange transport in advance. Coverage varies above Naranag.",
+      "sources": [
+        "https://www.trekkaro.com/article/gangabal-lake",
+        "https://www.outlooktraveller.com/destinations/india/ot-travel-itinerary-your-perfect-four-day-guide-to-the-gangabal-lake-trek",
+        "https://www.escape2explore.com/tours/himalayan-treks/gangabal-lake-trek/521"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58f5",
+    "name": "Sheshnag Lake",
+    "state": "Jammu & Kashmir",
+    "duration": 3,
+    "difficulty": "Hard",
+    "description": "The pilgrimage route from Chandanwari passes Pissu Top on the way to the lake.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        75.4957134,
+        34.0984792
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=35590949",
+    "imageUrl": "/treks/35590949.webp",
+    "photo": {
+      "author": "Sauood07",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File%3ASheshnag_Lake_Pahalgam.jpg",
+      "title": "Sheshnag Lake Pahalgam.jpg"
+    },
+    "maxAltitude": 12037,
+    "wayIds": [
+      272672919
+    ],
+    "trackName": "Chandanwari to Sheshnag",
+    "coordinateUrl": "https://www.openstreetmap.org/way/272672919",
+    "mapLabel": "Chandanwari to Sheshnag",
+    "startPoint": "Chandanwari",
+    "endPoint": "Chandanwari",
+    "guide": {
+      "distance": "20–24 km",
+      "highPointM": 3590,
+      "season": "Jul–Aug",
+      "budget": [
+        4000,
+        8000
+      ],
+      "access": "Hire a Pahalgam taxi to Chandanwari when the pilgrimage road is open.",
+      "days": [
+        "Reach Pahalgam and complete access checks",
+        "Drive to Chandanwari and climb via Pissu Top to Sheshnag",
+        "Descend past Jojibal to Chandanwari"
+      ],
+      "stay": "Pahalgam lodge and seasonal authorised tents at Sheshnag",
+      "permits": "This is on the Amarnath route. Follow the shrine board registration, health and checkpoint rules during the yatra.",
+      "packing": "Waterproof jacket, document sleeve and warm layers",
+      "water": "Use designated pilgrim water points when operating.",
+      "signal": "Keep permits offline. Reception varies at the camps.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/sheshnag-lake-trek",
+        "https://www.escape2explore.com/tours/himalayan-treks/sheshnag-lake-trek/513",
+        "https://www.treksandtrails.in/treks/sheshnag-lake/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58f6",
+    "name": "Markha Valley",
+    "state": "Ladakh",
+    "duration": 7,
+    "difficulty": "Hard",
+    "description": "The river corridor links settlements and old hilltop monasteries before the climb towards Kongmaru La.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        77.501189,
+        33.838254
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=24596085",
+    "imageUrl": "/treks/24596085.webp",
+    "photo": {
+      "author": "SlartibErtfass der bertige",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Markha_Valley1.JPG",
+      "title": "Markha Valley1.JPG"
+    },
+    "maxAltitude": 13051,
+    "osmId": 16395266,
+    "trackName": "Kongmaru La East",
+    "coordinateUrl": "https://www.openstreetmap.org/relation/16395266",
+    "mapLabel": "Kongmaru La section",
+    "startPoint": "Chilling",
+    "endPoint": "Chokdo",
+    "guide": {
+      "distance": "65–75 km",
+      "highPointM": 5200,
+      "season": "Jun–Sep",
+      "budget": [
+        13000,
+        22000
+      ],
+      "access": "After acclimatising in Leh, hire a vehicle via Nimmu to Chilling.",
+      "days": [
+        "Cross into the valley and walk to Skiu",
+        "Follow the Markha river to Sara",
+        "Continue to Markha village",
+        "Walk to Hankar",
+        "Climb to Nimaling",
+        "Acclimatise on the plateau",
+        "Cross Kongmaru La and descend to Chokdo for the ride to Leh"
+      ],
+      "stay": "Village homestays and a seasonal tent camp at Nimaling",
+      "permits": "Arrange Hemis National Park entry and applicable wildlife fees in Leh.",
+      "packing": "Sun protection, river shoes and a warm layer for the pass",
+      "water": "Refill at homestays and treat stream water past Hankar.",
+      "signal": "Expect limited reception in the valley. Save pickup details offline.",
+      "sources": [
+        "https://www.bikatadventures.com/home/Itinerary/markha-valley-trek",
+        "https://www.muchbetteradventures.com/magazine/markha-valley-trek-guide/",
+        "https://indiahikes.com/documented-trek/markha-valley-trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58f7",
+    "name": "Tso Moriri",
+    "state": "Ladakh",
+    "duration": 3,
+    "difficulty": "Moderate",
+    "description": "This high plateau walk follows the lakeshore near the settlement of Karzok.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        78.284374,
+        32.899629
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=5678236",
+    "imageUrl": "/treks/5678236.webp",
+    "photo": {
+      "author": "Tanay Kibe",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tso_Moriri,_Ladakh_(34855616204).jpg",
+      "title": "Tso Moriri, Ladakh (34855616204).jpg"
+    },
+    "osmId": 11233233,
+    "trackName": "Tso Miori",
+    "coordinateUrl": "https://www.openstreetmap.org/relation/11233233",
+    "maxAltitude": 14852,
+    "startPoint": "Korzok",
+    "endPoint": "Korzok",
+    "guide": {
+      "distance": "15–20 min each way",
+      "highPointM": 4522,
+      "season": "Jun–Sep",
+      "budget": [
+        6500,
+        12500
+      ],
+      "access": "After acclimatising in Leh, book a return trip via Chumathang to Korzok.",
+      "days": [
+        "Drive to Korzok",
+        "Walk from the village to the designated shore viewpoints and back",
+        "Return to Leh via the Indus valley"
+      ],
+      "stay": "Korzok homestays and designated tent sites away from the wetland",
+      "permits": "Check Ladakh visitor fees and protected area requirements for your nationality. No camping at the waterline.",
+      "packing": "Windproof jacket, sun hat and binoculars for wetland birds",
+      "water": "Bring drinking water from the village. The lake is brackish.",
+      "signal": "Save maps in Leh. Coverage on the Changthang plateau is sparse.",
+      "sources": [
+        "https://www.incredibleindia.gov.in/en/ladakh/leh/tso-moriri",
+        "https://endeavorladakh.com/tso-moriri-bike-trip/",
+        "https://www.tourism.ladakh.gov.in/places/tso-moriri",
+        "https://travelcoffee.in/blog/tso-moriri-lake-in-september"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58f9",
+    "name": "Phugtal Monastery",
+    "state": "Ladakh",
+    "duration": 2,
+    "difficulty": "Moderate",
+    "description": "A riverside trail in the Lungnak valley approaches a monastery built around a cave in the cliff.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        77.17954189,
+        33.26836381
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=22002470",
+    "imageUrl": "/treks/22002470.webp",
+    "photo": {
+      "author": "Timothy A. Gonsalves",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cave_Buildings_Phuktal_Gompa_Oct22_A7C_04465.jpg",
+      "title": "Cave Buildings Phuktal Gompa Oct22 A7C 04465.jpg"
+    },
+    "maxAltitude": 13107,
+    "wayIds": [
+      239429909,
+      819154065,
+      79372538
+    ],
+    "trackName": "Purne to Phugtal approach",
+    "mapLabel": "Phugtal approach",
+    "startPoint": "Purne",
+    "endPoint": "Purne",
+    "guide": {
+      "distance": "10–12 km",
+      "highPointM": 3850,
+      "season": "Jun–Sep",
+      "budget": [
+        2500,
+        5500
+      ],
+      "access": "Book a vehicle from Padum to Purne in the Lungnak valley.",
+      "days": [
+        "Travel to Purne and stay in the village",
+        "Walk the gorge path to Phugtal Monastery and return to Purne"
+      ],
+      "stay": "Purne homestay or guesthouse",
+      "permits": "Ask the monastery about visitor hours and donations. Photography rules vary by room.",
+      "packing": "Sun hat, modest clothing and shoes for a narrow cliff path",
+      "water": "Fill in Purne before the gorge walk.",
+      "signal": "Save return arrangements in Padum.",
+      "sources": [
+        "https://discoverwithdheeraj.com/phugtal-monastery-trek-travel-guide/",
+        "https://vargiskhan.com/log/phugtal-monastery-travel-guide/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58fa",
+    "name": "Goecha La",
+    "state": "Sikkim",
+    "duration": 10,
+    "difficulty": "Hard",
+    "description": "From Yuksom, the forest path climbs towards Dzongri and the viewpoints facing Kangchenjunga.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        88.188651,
+        27.581221
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=4008752",
+    "imageUrl": "/treks/4008752.webp",
+    "photo": {
+      "author": "Ashinpt at enwiki",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kangch-Goechala.jpg",
+      "title": "Kangch-Goechala.jpg"
+    },
+    "osmId": 8168901,
+    "trackName": "Goecha La Trek",
+    "coordinateUrl": "https://www.openstreetmap.org/relation/8168901",
+    "maxAltitude": 15072,
+    "startPoint": "Yuksom",
+    "endPoint": "Yuksom",
+    "guide": {
+      "distance": "80–90 km",
+      "highPointM": 4570,
+      "season": "Apr–May, Oct–Nov",
+      "budget": [
+        18000,
+        28000
+      ],
+      "access": "Book a shared jeep from New Jalpaiguri or Siliguri via Jorethang.",
+      "days": [
+        "Reach Yuksom",
+        "Walk to Sachen",
+        "Climb through Bakhim to Tshoka",
+        "Continue via Phedang to Dzongri",
+        "Acclimatise at Dzongri Top",
+        "Descend to Kokchurang and climb to Thansing",
+        "Move to Lamuney",
+        "Visit Viewpoint 1 and return to Thansing",
+        "Walk through the forest to Tshoka",
+        "Descend to Yuksom"
+      ],
+      "stay": "Trekker huts and designated camps inside the park",
+      "permits": "Arrange Khangchendzonga National Park entry and a registered guide at Yuksom. The visitor route stops at Viewpoint 1.",
+      "packing": "Insulated gloves, headlamp and a waterproof pack liner",
+      "water": "Treat stream water at camp. Fill at Lamuney before the viewpoint.",
+      "signal": "Finish calls in Yuksom and carry a power bank.",
+      "sources": [
+        "https://www.heyhimalayas.com/goecha-la-trek",
+        "https://sikkimescapes.com/guides/goecha-la-dzongri-trek-guide/",
+        "https://sikkimtourism.gov.in/DownloadableFiles/Notifications/2b89b505-4618-45fc-8951-93d55bc5dfae_Notice.pdf#page=3",
+        "https://www.sikkimescapes.com/packages/goecha-la-trek-group-budget-10n/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58fb",
+    "name": "Khecheopalri Lake",
+    "state": "Sikkim",
+    "duration": 1,
+    "difficulty": "Easy",
+    "description": "A forest path and wooden walkway lead to a sacred lake in western Sikkim.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        88.1913226,
+        27.3507109
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=1533417",
+    "imageUrl": "/treks/1533417.webp",
+    "photo": {
+      "author": "Kothanda Srinivasan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Foot_bridge_to_Khecheolpalri_Lake.jpg",
+      "title": "Foot bridge to Khecheolpalri Lake.jpg"
+    },
+    "maxAltitude": 5965,
+    "wayIds": [
+      215481031,
+      685786395,
+      215481027,
+      1248765228,
+      685784561
+    ],
+    "trackName": "Yuksom footpath near Khecheopalri Lake",
+    "coordinateUrl": "https://www.openstreetmap.org/way/685784561",
+    "mapLabel": "Lake approach",
+    "startPoint": "Khecheopalri entrance",
+    "endPoint": "Khecheopalri entrance",
+    "guide": {
+      "distance": "1 km",
+      "season": "Mar–May, Oct–Dec",
+      "budget": [
+        300,
+        1000
+      ],
+      "access": "Take a local cab from Pelling on the Yuksom road to the lake car park.",
+      "days": [
+        "Follow the prayer flags to the boardwalk and return through the trees"
+      ],
+      "stay": "Pelling hotels or a village homestay near the lake",
+      "permits": "Pay the site ticket at the entrance and leave shoes at the marked point.",
+      "packing": "Easy-off footwear and a light rain layer",
+      "water": "Use the shops near the entrance for drinking water.",
+      "signal": "Arrange pickup before the walk. Reception varies in the hollow.",
+      "sources": [
+        "https://sd2.tourism.gov.in/DocumentRepoFiles/MasterPlan/MP71000a63-31f1-4cf6-ade1-be43ba681dda.pdf#page=51",
+        "https://www.trawell.in/sikkim/pelling/khecheopalri-lake",
+        "https://uasatish.com/khecheopalri-lake-sacred-lake-in-sikkim/"
+      ],
+      "highPointM": 1700
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58fc",
+    "name": "Tashiding Monastery",
+    "state": "Sikkim",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "Footpaths climb the hill between the Rathong and Rangeet rivers to the monastery grounds.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        88.29805556,
+        27.30833333
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=25157020",
+    "imageUrl": "/treks/25157020.webp",
+    "photo": {
+      "author": "walter callens",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mani_stone_slabs_outside_Tashiding_Monastery.jpg",
+      "title": "Mani stone slabs outside Tashiding Monastery.jpg"
+    },
+    "maxAltitude": 4803,
+    "wayIds": [
+      465928633,
+      366219564
+    ],
+    "trackName": "Monastery grounds and footpath",
+    "mapLabel": "Monastery path",
+    "startPoint": "Tashiding village",
+    "endPoint": "Tashiding village",
+    "guide": {
+      "distance": "5 km",
+      "highPointM": 1465,
+      "season": "Feb–May, Oct–Dec",
+      "budget": [
+        300,
+        900
+      ],
+      "access": "Take a shared jeep from Gyalshing or arrange a taxi from Yuksom.",
+      "days": [
+        "Walk uphill to the monastery, circle the chortens and return to the village"
+      ],
+      "stay": "Local homestays or a guesthouse in Yuksom",
+      "permits": "Ask at the gate about visiting hours and donations, especially during Bumchu.",
+      "packing": "Modest clothing and slip-off shoes for the prayer halls",
+      "water": "Refill in Tashiding village.",
+      "signal": "Confirm the return jeep in the village.",
+      "sources": [
+        "https://hcs.gov.in/hcs/sites/default/files/Library/HC_Tel_Dir_2021_organized.pdf#page=99",
+        "https://gyalshing.nic.in/tourist-place/tashiding/",
+        "https://site.outlookindia.com/traveller/ot-getaway-guides/tashiding-gompa-hopping/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58fd",
+    "name": "Sandakphu Phalut",
+    "state": "West Bengal",
+    "duration": 6,
+    "difficulty": "Moderate",
+    "description": "The Singalila ridge follows the India–Nepal border, with long views towards Kangchenjunga.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        88.00166667,
+        27.10583333
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=6877148",
+    "imageUrl": "/treks/6877148.webp",
+    "photo": {
+      "author": "Firojali.art",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:From_Sandakphu_trek.jpg",
+      "title": "From Sandakphu trek.jpg"
+    },
+    "maxAltitude": 11644,
+    "wayIds": [
+      526888939,
+      887678732,
+      514966886,
+      267256292,
+      186528597,
+      245778289,
+      245778286,
+      245778555
+    ],
+    "trackName": "Sandakphu to Phalut · shared roads and tracks",
+    "mapLabel": "Ridge roads and tracks",
+    "startPoint": "Manebhanjan",
+    "endPoint": "Srikhola",
+    "guide": {
+      "distance": "64–70 km",
+      "highPointM": 3636,
+      "season": "Mar–May, Oct–Dec",
+      "budget": [
+        10000,
+        17000
+      ],
+      "access": "Travel by shared jeep from Siliguri via Mirik or from Darjeeling to Manebhanjan.",
+      "days": [
+        "Climb via Chitrey to Tumling",
+        "Walk through Gairibas to Kalipokhri",
+        "Climb the final ridge to Sandakphu",
+        "Follow the open ridge to Phalut",
+        "Descend through the forest to Gorkhey",
+        "Walk out via Samanden to Srikhola"
+      ],
+      "stay": "Book village lodges and the Phalut trekkers’ hut ahead.",
+      "permits": "Arrange a registered guide and Singalila entry. Carry ID and follow the border rules for your nationality.",
+      "packing": "Wind layer, torch and warm sleeping liner for ridge huts",
+      "water": "Leave Sandakphu with water for the long Phalut ridge.",
+      "signal": "Ridge signal may switch networks near Nepal. Save lodge contacts offline.",
+      "sources": [
+        "https://www.indiahikes.com/sandakphu-phalut",
+        "https://darjeeling.gov.in/adventures/",
+        "https://discoverwithdheeraj.com/sandakphu-travel-guide/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58fe",
+    "name": "Singalila National Park",
+    "state": "West Bengal",
+    "duration": 3,
+    "difficulty": "Moderate",
+    "description": "The lower ridge around Gairibas winds through bamboo and rhododendron forest.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        88.023293,
+        27.0610737
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=3227793",
+    "imageUrl": "/treks/3227793.webp",
+    "photo": {
+      "author": "Spattadar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vast_green_meadows_and_hills_in_Singalila_National_Park.jpg",
+      "title": "Vast green meadows and hills in Singalila National Park.jpg"
+    },
+    "maxAltitude": 9465,
+    "wayIds": [
+      186528625
+    ],
+    "trackName": "Gairibas ridge path",
+    "coordinateUrl": "https://www.openstreetmap.org/way/186528625",
+    "mapLabel": "Gairibas section",
+    "startPoint": "Tumling",
+    "endPoint": "Tumling",
+    "guide": {
+      "distance": "16–20 km",
+      "highPointM": 3000,
+      "season": "Mar–May, Oct–Nov",
+      "budget": [
+        4500,
+        8000
+      ],
+      "access": "Arrange a licensed Land Rover from Manebhanjan to the Tumling area.",
+      "days": [
+        "Reach Tumling and meet your guide",
+        "Follow the park trail to Gairibas and return",
+        "Walk the ridge near Tumling before the drive down"
+      ],
+      "stay": "Book a lodge near the park gate on the permitted side of the border.",
+      "permits": "Pay park and guide fees at the entry post. Check the annual monsoon closure.",
+      "packing": "Binoculars, a quiet rain layer and warm fleece",
+      "water": "Fill at the lodge before the Gairibas walk.",
+      "signal": "Use offline maps along the border ridge.",
+      "sources": [
+        "https://darjeelingkalimpongtourism.com/places/india/west-bengal/destination-darjeeling/singalila-national-park/",
+        "https://darjeeling.travel/singalila-national-park/",
+        "https://darjeelinghimalayas.com/hills/singalila/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d58ff",
+    "name": "Nuranang Falls",
+    "state": "Arunachal Pradesh",
+    "duration": 1,
+    "difficulty": "Easy",
+    "description": "The approach from Jang ends near the hydroelectric station below Nuranang Falls.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        91.9817448,
+        27.5885799
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=29433094",
+    "imageUrl": "/treks/29433094.webp",
+    "photo": {
+      "author": "Sdasamdabad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nuranang_Waterfall.jpg",
+      "title": "Nuranang Waterfall.jpg"
+    },
+    "maxAltitude": 6811,
+    "wayIds": [
+      1163625298
+    ],
+    "trackName": "Waterfall access road · final steps unmapped",
+    "coordinateUrl": "https://www.openstreetmap.org/way/1163625298",
+    "mapLabel": "Waterfall access road",
+    "startPoint": "Jang",
+    "endPoint": "Jang",
+    "guide": {
+      "distance": "4 km",
+      "season": "Mar–May, Oct–Nov",
+      "budget": [
+        300,
+        900
+      ],
+      "access": "Stop at Jang on the Dirang to Tawang road.",
+      "days": [
+        "Follow the access road from Jang to the hydel station, visit the falls via the steps and return to town"
+      ],
+      "stay": "Jang guesthouses or a hotel in Tawang",
+      "permits": "Arrange Arunachal entry permission for your nationality. Ask at the viewpoint about local charges.",
+      "packing": "Non-slip footwear and a splash cover for your phone",
+      "water": "Bring a bottle from Jang.",
+      "signal": "Set a meeting point in Jang before descending.",
+      "sources": [
+        "https://www.incredibleindia.gov.in/en/arunachal-pradesh/tawang/nuranang-falls",
+        "https://www.nhidcl.com/en/node/5394",
+        "https://arunachaltourism.com/ilp/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5900",
+    "name": "Mechuka Valley",
+    "state": "Arunachal Pradesh",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "The footpath from Dorjeeling village follows the valley floor east of Mechuka.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        94.1625516,
+        28.601687
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=27907140",
+    "imageUrl": "/treks/27907140.webp",
+    "photo": {
+      "author": "Quentin Talon & Mario Geiger",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mechuka_overview_2.jpg",
+      "title": "Mechuka overview 2.jpg"
+    },
+    "maxAltitude": 6545,
+    "wayIds": [
+      551986353,
+      551986354,
+      551986355
+    ],
+    "trackName": "Dorjeeling village path in the Mechuka valley",
+    "coordinateUrl": "https://www.openstreetmap.org/way/551986353",
+    "mapLabel": "Dorjeeling village walk",
+    "startPoint": "Mechuka town",
+    "endPoint": "Dorjeeling village",
+    "guide": {
+      "distance": "About 1 hour on foot",
+      "season": "Mar–May, Oct–Nov",
+      "budget": [
+        500,
+        1500
+      ],
+      "access": "Reach Mechuka by road from Aalo and arrange a return ride from Dorjeeling.",
+      "days": [
+        "Walk across the valley from Mechuka to Dorjeeling, explore the lanes and return by road"
+      ],
+      "stay": "Mechuka homestays",
+      "permits": "Arrange the relevant Arunachal permit. Ask your host about restricted border roads and village access.",
+      "packing": "Waterproof shoes for muddy lanes and a light fleece",
+      "water": "Fill up at your homestay before the drive.",
+      "signal": "Keep your driver’s details offline. Valley reception is intermittent.",
+      "sources": [
+        "https://www.newindianexpress.com/lifestyle/travel/2026/Sep/09/what-to-explore-in-mechuka-arunachal-pradesh",
+        "https://arunachaltourism.com/wp-content/uploads/2024/05/Dec-News-Letter-Machukha.pdf#page=1",
+        "https://arunachaltourism.com/ilp/",
+        "https://sd2.tourism.gov.in/DocumentRepoFiles/MasterPlan/MP4b430c14-eb4e-44f2-9120-812e8f249f79.pdf#page=22",
+        "https://northeastindiaconnect.com/trail/dorjeeling-village-trek/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5901",
+    "name": "Dzüko Valley",
+    "state": "Nagaland",
+    "duration": 2,
+    "difficulty": "Moderate",
+    "description": "The climb from the Nagaland side emerges onto rolling hills covered in dwarf bamboo.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        94.067065,
+        25.553329
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=19593726",
+    "imageUrl": "/treks/19593726.webp",
+    "photo": {
+      "author": "Original: Samudra Bikash Hazarika Derivative work: UnpetitproleX",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_(edit).jpg",
+      "title": "Breathtaking beauty of Dzukou Valley in Manipur-Nagaland border (edit).jpg"
+    },
+    "maxAltitude": 8058,
+    "wayIds": [
+      751045582,
+      751045583,
+      751045585
+    ],
+    "trackName": "Dzüko Valley approach",
+    "mapLabel": "Dzüko Valley approach",
+    "startPoint": "Viswema roadhead",
+    "endPoint": "Viswema roadhead",
+    "guide": {
+      "distance": "12–16 km",
+      "highPointM": 2438,
+      "season": "Jun–Sep, Oct–Nov",
+      "budget": [
+        2500,
+        5000
+      ],
+      "access": "Arrange a cab from Kohima via Viswema to the upper roadhead.",
+      "days": [
+        "Climb the forest steps and follow the contour path to the rest house",
+        "Walk down into the valley and return via Viswema"
+      ],
+      "stay": "Reserve a dormitory bed or tent space at the rest house.",
+      "permits": "Carry the applicable Nagaland entry permit and pay the village entry and overnight charges.",
+      "packing": "Sleeping liner, rain cover and shoes for muddy bamboo paths",
+      "water": "Treat stream water near the rest house and carry water for the approach.",
+      "signal": "Arrange a pickup time in Viswema. Reception is scarce in the valley.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/dzukou-valley-and-japfu-peak-trek",
+        "https://nagalandolympic.com/wp-content/uploads/2022/11/Nagaland-2022-Coffee-Table-Book_compressed.pdf#page=145",
+        "https://www.treksandtrails.in/treks/dzukou-valley/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5902",
+    "name": "Nongriat Living Root Bridges",
+    "state": "Meghalaya",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "Stone steps descend from Tyrna towards the double-decker root bridge in Nongriat.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        91.6717328,
+        25.2515328
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=27897045",
+    "coordinateUrl": "https://www.openstreetmap.org/way/554749520",
+    "imageUrl": "/treks/27897045.webp",
+    "photo": {
+      "author": "Arshiya Urveeja Bose",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Living_root_bridges,_Nongriat_village,_Meghalaya2.jpg",
+      "title": "Living root bridges, Nongriat village, Meghalaya2.jpg"
+    },
+    "maxAltitude": 1266,
+    "wayIds": [
+      366117034,
+      366116305,
+      662697536,
+      366116304,
+      554672540,
+      554672541,
+      554672536,
+      390202526,
+      1267007976,
+      1267007977,
+      390202523,
+      662697535,
+      554749520
+    ],
+    "trackName": "Nongriat steps and bridge approach",
+    "mapLabel": "Bridge approach",
+    "startPoint": "Tyrna",
+    "endPoint": "Tyrna",
+    "guide": {
+      "distance": "6–7 km",
+      "season": "Oct–Apr",
+      "budget": [
+        500,
+        1500
+      ],
+      "access": "Take a taxi from Sohra to the top of the steps in Tyrna.",
+      "days": [
+        "Descend through Nongthymmai, cross the suspension bridges to Nongriat and climb back to Tyrna"
+      ],
+      "stay": "Village homestays in Nongriat or a lodge in Sohra",
+      "permits": "Allow about ₹50 for community entry plus any camera charge.",
+      "packing": "Shoes with grip on wet steps and a dry shirt for the climb back",
+      "water": "Refill at village stalls before the return climb.",
+      "signal": "Arrange pickup in Tyrna. Signal fades in the gorge.",
+      "sources": [
+        "https://www.meghalayatourism.in/explore/destinations/by-interest/living-root-bridges/nongriat/",
+        "https://visitindia.co/double-decker-living-root-bridge-nongriat/",
+        "https://www.nezotours.com/cherrapunji/attractions/double-decker-living-root-bridge"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5903",
+    "name": "Reiek Peak",
+    "state": "Mizoram",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "A forest trail above Reiek village ends at a rocky viewpoint over the hills west of Aizawl.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        92.6003881,
+        23.6887267
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=36614199",
+    "imageUrl": "/treks/36614199.webp",
+    "photo": {
+      "author": "Coolcolney",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Reiek.JPG",
+      "title": "Reiek.JPG"
+    },
+    "maxAltitude": 4298,
+    "wayIds": [
+      1421284814
+    ],
+    "trackName": "Reiek viewpoint footpath",
+    "coordinateUrl": "https://www.openstreetmap.org/way/1421284814",
+    "mapLabel": "Reiek viewpoint",
+    "startPoint": "Reiek Tourist Resort",
+    "endPoint": "Reiek Tourist Resort",
+    "guide": {
+      "distance": "3–4 km",
+      "highPointM": 1465,
+      "season": "Oct–Mar",
+      "budget": [
+        300,
+        1000
+      ],
+      "access": "Take a cab from Aizawl via the Tlawng crossing to Reiek.",
+      "days": [
+        "Follow the forest path from the resort to the cliff viewpoint and return"
+      ],
+      "stay": "Stay at the tourist resort or return to Aizawl.",
+      "permits": "Carry the required Mizoram entry pass and pay the local trail charge at Reiek.",
+      "packing": "Grippy shoes and a light jacket for the windy summit",
+      "water": "Refill at the resort before the forest section.",
+      "signal": "Confirm transport at the resort. Reception varies on the path.",
+      "sources": [
+        "https://mizoramtourism.com/lodge-detail/39",
+        "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states/mizoram/things-to-do/trekking-at-reiek-mountain-reiek-mamit-district.html",
+        "https://tourism.mizoram.gov.in/page/entry-formality",
+        "https://www.treksandtrails.in/treks/reiek-tlang/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5904",
+    "name": "Kalsubai Peak",
+    "state": "Maharashtra",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "The route from Bari village uses ladders on the final rock steps below Maharashtra’s highest summit.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        73.70916667,
+        19.60111111
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=976173",
+    "imageUrl": "/treks/976173.webp",
+    "photo": {
+      "author": "Mvkulkarni23",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kalasubai_from_base.jpg",
+      "title": "Kalasubai from base.jpg"
+    },
+    "maxAltitude": 5203,
+    "wayIds": [
+      729081375,
+      866142927,
+      1350432197
+    ],
+    "trackName": "Kalsubai via Bari",
+    "mapLabel": "Kalsubai via Bari",
+    "startPoint": "Bari",
+    "endPoint": "Bari",
+    "guide": {
+      "distance": "6–7 km",
+      "highPointM": 1646,
+      "season": "Oct–Feb",
+      "budget": [
+        500,
+        1200
+      ],
+      "access": "Take a shared jeep from Kasara or Igatpuri towards Bhandardara and get off at Bari.",
+      "days": [
+        "Climb the farm trail and iron ladders to the summit shrine and retrace the route"
+      ],
+      "stay": "Village homestays in Bari",
+      "permits": "No standard trekking permit. Carry cash for village parking or guide charges.",
+      "packing": "Shoes with wet-rock grip and a small bag for the ladders",
+      "water": "Fill in Bari. Seasonal stalls sell drinks on the way.",
+      "signal": "Reception fades in gullies. Agree on a meeting point in Bari.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/kalsubai-peak-trek",
+        "https://maharashtratourism.gov.in/nature/kalsubai-peak/",
+        "https://www.mischieftreks.com/tours/kalsubai_trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5905",
+    "name": "Sinhagad Fort",
+    "state": "Maharashtra",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "The footpath from Atkarwadi climbs to the fort walls overlooking the Khadakwasla reservoir.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        73.75526944,
+        18.36566389
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=1649381",
+    "imageUrl": "/treks/1649381.webp",
+    "photo": {
+      "author": "DesiBoy101",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kalyan_Darwaza,_Sinhgad_fort,_Pune.jpg",
+      "title": "Kalyan Darwaza, Sinhgad fort, Pune.jpg"
+    },
+    "maxAltitude": 4298,
+    "osmId": 11855988,
+    "trackName": "Sinhagad",
+    "startPoint": "Atkarwadi",
+    "endPoint": "Atkarwadi",
+    "guide": {
+      "distance": "5–6 km",
+      "highPointM": 1312,
+      "season": "Jul–Feb",
+      "budget": [
+        300,
+        900
+      ],
+      "access": "Take the Pune bus towards Donje and continue to Atkarwadi.",
+      "days": [
+        "Follow the old footpath up to Pune Darwaza, explore the ramparts and walk down"
+      ],
+      "stay": "Pune or a guesthouse near Donje",
+      "permits": "Road and parking charges are separate from the footpath.",
+      "packing": "Cap and shoes with traction on loose rock",
+      "water": "Buy water at the base or from the fort stalls.",
+      "signal": "Pune-side coverage varies under the ridge.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/sinhagad-fort-trek",
+        "https://maharashtratourism.gov.in/fort/sinhagad/",
+        "https://www.treksandtrails.in/treks/sinhagad/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5906",
+    "name": "Lohagad Fort",
+    "state": "Maharashtra",
+    "duration": 1,
+    "difficulty": "Easy",
+    "description": "Steps from Lohagadwadi pass through successive gates to the fort and its long spur, Vinchu Kata.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        73.47666667,
+        18.70888889
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=5815740",
+    "imageUrl": "/treks/5815740.webp",
+    "photo": {
+      "author": "Rangan Datta Wiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_the_bastions_of_Lohagad_Fort_2.jpg",
+      "title": "Panoramic view of the bastions of Lohagad Fort 2.jpg"
+    },
+    "maxAltitude": 3360,
+    "osmId": 15552749,
+    "trackName": "Loganwadi",
+    "mapLabel": "Lohagad approach",
+    "startPoint": "Malavli station",
+    "endPoint": "Malavli station",
+    "guide": {
+      "distance": "9–10 km",
+      "highPointM": 1033,
+      "season": "Jul–Feb",
+      "budget": [
+        300,
+        900
+      ],
+      "access": "Use a Pune–Lonavala local train to Malavli and follow the Bhaja road.",
+      "days": [
+        "Walk via Bhaja and Lohagadwadi to the fort gates and back to the station"
+      ],
+      "stay": "Lonavala hotels or village rooms in Lohagadwadi",
+      "permits": "Carry cash for local road and parking charges. Bhaja Caves has a separate ticket.",
+      "packing": "Rain cover and non-slip shoes for the stone gateways",
+      "water": "Buy water in Lohagadwadi before the steps.",
+      "signal": "Save the return train timetable before the climb.",
+      "sources": [
+        "https://maharashtratourism.gov.in/fort/lohagad/",
+        "https://blog.explurger.com/lohagad-trek/",
+        "https://www.treksandtrails.in/treks/lohagad/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5907",
+    "name": "Rajmachi Fort",
+    "state": "Maharashtra",
+    "duration": 2,
+    "difficulty": "Moderate",
+    "description": "The track from Lonavala reaches Udhewadi between the twin forts of Shrivardhan and Manaranjan.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        73.3955267,
+        18.825799
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=15456509",
+    "imageUrl": "/treks/15456509.webp",
+    "photo": {
+      "author": "Rhushiraj Patil (rishanimates)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rajmachi_Fort.JPG",
+      "title": "Rajmachi Fort.JPG"
+    },
+    "maxAltitude": 2103,
+    "osmId": 15552720,
+    "trackName": "Rajmachi Fort",
+    "mapLabel": "Fort approach",
+    "startPoint": "Lonavala",
+    "endPoint": "Lonavala",
+    "guide": {
+      "distance": "24–30 km",
+      "highPointM": 830,
+      "season": "Oct–Feb, Jun",
+      "budget": [
+        1200,
+        2800
+      ],
+      "access": "Start from Lonavala station and arrange a drop towards the Tungarli trail.",
+      "days": [
+        "Follow the forest road to Udhewadi and visit Manaranjan",
+        "Walk up Shrivardhan and return by the Lonavala route"
+      ],
+      "stay": "Book meals and a homestay in Udhewadi.",
+      "permits": "Pay the village entry charge near the base. Ask hosts about seasonal access.",
+      "packing": "Torch, rain cover and spare socks for stream crossings",
+      "water": "Carry water on the forest road and refill in Udhewadi.",
+      "signal": "Confirm the homestay before leaving Lonavala. Reception is patchy.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/rajmachi-trek",
+        "https://www.indiahikes.com/documented-trek/rajmachi-trek",
+        "https://www.bikatadventures.com/Home/Itinerary/rajmachi-fort-trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5908",
+    "name": "Torna Fort",
+    "state": "Maharashtra",
+    "duration": 1,
+    "difficulty": "Hard",
+    "description": "The ridge above Velhe leads to the ramparts of Prachandagad and the Budhla Machi spur.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        73.62271667,
+        18.27607222
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=15590978",
+    "imageUrl": "/treks/15590978.webp",
+    "photo": {
+      "author": "Sopan Patil",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Torna_Fort_aka_Kille_Prachangad.jpg",
+      "title": "Torna Fort aka Kille Prachangad.jpg"
+    },
+    "maxAltitude": 4475,
+    "osmId": 15554627,
+    "trackName": "Torna Fort",
+    "startPoint": "Velhe",
+    "endPoint": "Velhe",
+    "guide": {
+      "distance": "5–7 km",
+      "highPointM": 1403,
+      "season": "Oct–Feb",
+      "budget": [
+        400,
+        1000
+      ],
+      "access": "Take a Pune bus or cab via Nasrapur to Velhe.",
+      "days": [
+        "Climb to Bini Darwaza, visit the central fort and retrace the ridge"
+      ],
+      "stay": "Stay in Velhe or return to Pune.",
+      "permits": "No routine permit for the main day trail. Check gate timings in Velhe.",
+      "packing": "Sun hat and grippy shoes for the exposed rock steps",
+      "water": "Carry the full climb supply from Velhe. Fort cisterns are seasonal.",
+      "signal": "Reception varies behind the ramparts.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/torna-fort-tek",
+        "https://maharashtratourism.gov.in/fort/torna/",
+        "https://www.bikatadventures.com/Home/Blog/diy-guide-to-torna-fort-trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5909",
+    "name": "Raigad Fort",
+    "state": "Maharashtra",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "The stairway from Pachad climbs through Maha Darwaja towards the remains of the hilltop capital.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        73.4406,
+        18.2335
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=7196248",
+    "imageUrl": "/treks/7196248.webp",
+    "photo": {
+      "author": "Nilamgandhre",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nagarkhana,_Raigad_Fort,_India.jpg",
+      "title": "Nagarkhana, Raigad Fort, India.jpg"
+    },
+    "maxAltitude": 2766,
+    "osmId": 15010971,
+    "trackName": "Raigad Fort",
+    "startPoint": "Pachad foothills",
+    "endPoint": "Pachad foothills",
+    "guide": {
+      "distance": "About 1,700 steps up",
+      "highPointM": 820,
+      "season": "Oct–Feb",
+      "budget": [
+        500,
+        1500
+      ],
+      "access": "Take a bus from Mahad to Pachad and continue to the step entrance.",
+      "days": [
+        "Climb to Maha Darwaza, walk through the royal precinct and return by the steps"
+      ],
+      "stay": "Stay at Pachad or in Mahad.",
+      "permits": "Buy the monument ticket at the gate. The ropeway is priced separately.",
+      "packing": "Hat and cushioned shoes for the stone staircase",
+      "water": "Refill at the base and use the fort stalls when open.",
+      "signal": "Save return transport details in Pachad.",
+      "sources": [
+        "https://www.maharashtratourism.gov.in/wp-content/uploads/2024/08/MH-Leaflet-Forts-Slides.pdf#page=10",
+        "https://www.maharashtradesha.org/tours/raigad-fort-trek-140121",
+        "https://www.treksandtrails.in/treks/raigad/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d590a",
+    "name": "Rajgad Fort",
+    "state": "Maharashtra",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "The approach from Gunjavane reaches Padmavati Machi below the central citadel.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        73.6821929,
+        18.2459862
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=12475798",
+    "imageUrl": "/treks/12475798.webp",
+    "photo": {
+      "author": "Rohan sangodkar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Suvela_machi,Rajgad_fort,_Maharashtra,India_July2015.jpg",
+      "title": "Suvela machi,Rajgad fort, Maharashtra,India July2015.jpg"
+    },
+    "maxAltitude": 4147,
+    "osmId": 15554626,
+    "trackName": "Rajgad Fort",
+    "startPoint": "Gunjavane",
+    "endPoint": "Gunjavane",
+    "guide": {
+      "distance": "7–9 km",
+      "highPointM": 1376,
+      "season": "Oct–Feb",
+      "budget": [
+        400,
+        1100
+      ],
+      "access": "Take a jeep from Nasrapur on the Pune–Satara highway to Gunjavane.",
+      "days": [
+        "Climb via Chor Darwaza to Padmavati Machi and return by the same trail"
+      ],
+      "stay": "Village homestays in Gunjavane",
+      "permits": "The village approach has no regular trekking permit. Carry cash for parking.",
+      "packing": "Shoes with a firm sole for the steep rail section",
+      "water": "Bring water from Gunjavane. Treat any cistern refill.",
+      "signal": "Reception drops in the approach forest.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/rajgad-trek",
+        "https://maharashtratourism.gov.in/fort/rajgad/",
+        "https://www.indiahikes.com/documented-trek/rajgad-trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d590b",
+    "name": "Ratangad",
+    "state": "Maharashtra",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "The trail above Ratanwadi climbs towards the fort’s natural window in the rock.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        73.7013996,
+        19.50314
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=14036411",
+    "imageUrl": "/treks/14036411.webp",
+    "photo": {
+      "author": "Ccmarathe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ratangad_fort_from_ratanwadi.jpg",
+      "title": "Ratangad fort from ratanwadi.jpg"
+    },
+    "maxAltitude": 4049,
+    "wayIds": [
+      865219034,
+      1351791884,
+      1150890106
+    ],
+    "trackName": "Ratanwadi to Ratangad",
+    "coordinateUrl": "https://www.openstreetmap.org/way/1150890106",
+    "mapLabel": "Ratanwadi to Ratangad",
+    "startPoint": "Ratanwadi",
+    "endPoint": "Ratanwadi",
+    "guide": {
+      "distance": "10–12 km",
+      "highPointM": 1297,
+      "season": "Oct–Feb",
+      "budget": [
+        600,
+        1500
+      ],
+      "access": "Arrange a jeep from Bhandardara via Shendi to the Amruteshwar temple.",
+      "days": [
+        "Follow the forest path to the ladders, visit the rock window and descend to Ratanwadi"
+      ],
+      "stay": "Ratanwadi homestays or Bhandardara lodges",
+      "permits": "Ask the village forest post about entry collection and a local guide for the junctions.",
+      "packing": "Long trousers and grip shoes for the ladder approach",
+      "water": "Carry water from Ratanwadi. The upper tanks are seasonal.",
+      "signal": "Confirm the ride back in advance. Fort reception is weak.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/ratangad-trek",
+        "https://ahilyanagar.maharashtra.gov.in/en/tourist-place/ratangad/",
+        "https://theinvincibleindia.in/ratangad-fort-guide/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d590c",
+    "name": "Prabalgad",
+    "state": "Maharashtra",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "From Thakurwadi the path reaches the Prabalmachi plateau before climbing to the fort.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        73.225293,
+        18.971193
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=23503269",
+    "imageUrl": "/treks/23503269.webp",
+    "photo": {
+      "author": "Niteshsavane143",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Prabal_machi.jpg",
+      "title": "Prabal machi.jpg"
+    },
+    "maxAltitude": 2293,
+    "wayIds": [
+      1153410984
+    ],
+    "trackName": "Prabalgad ridge path",
+    "mapLabel": "Prabalgad ridge",
+    "startPoint": "Thakurwadi",
+    "endPoint": "Thakurwadi",
+    "guide": {
+      "distance": "9–12 km",
+      "highPointM": 700,
+      "season": "Oct–Feb",
+      "budget": [
+        500,
+        1400
+      ],
+      "access": "Take a bus or auto from Panvel towards Thakurwadi.",
+      "days": [
+        "Climb to Prabalmachi, take the Prabalgad fork and return via the plateau"
+      ],
+      "stay": "Village rooms and camps at Prabalmachi",
+      "permits": "Pay the local entry charge at the village post. Ask about a guide on the wooded plateau.",
+      "packing": "Closed shoes, insect repellent and an offline trail map",
+      "water": "Refill at Prabalmachi before the fort climb.",
+      "signal": "Signal is patchy on the wooded summit.",
+      "sources": [
+        "https://navimumbai.com/prabalgad-fort-trek-guide/",
+        "https://www.treksandtrails.in/treks/prabalgad/",
+        "https://www.thrillophilia.com/attractions/prabalgad-fort"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d590d",
+    "name": "Kalavantin Durg",
+    "state": "Maharashtra",
+    "duration": 1,
+    "difficulty": "Hard",
+    "description": "A narrow flight of rock-cut steps climbs the pinnacle beside Prabalgad.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        73.219892,
+        18.98284
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=38965663",
+    "imageUrl": "/treks/38965663.webp",
+    "photo": {
+      "author": "Anthonyrosyl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:KALAVANTIN_DURG_(FORT).jpg",
+      "title": "KALAVANTIN DURG (FORT).jpg"
+    },
+    "maxAltitude": 1696,
+    "osmId": 15587601,
+    "trackName": "Kalavantin Durg",
+    "startPoint": "Thakurwadi",
+    "endPoint": "Thakurwadi",
+    "guide": {
+      "distance": "7–8 km",
+      "highPointM": 672,
+      "season": "Nov–Feb",
+      "budget": [
+        600,
+        1600
+      ],
+      "access": "Take a bus or auto from Panvel to Thakurwadi via Shedung.",
+      "days": [
+        "Walk to Prabalmachi, take the Kalavantin fork and return from the permitted viewpoint"
+      ],
+      "stay": "Prabalmachi homestays or Panvel hotels",
+      "permits": "Follow gate restrictions and hire a village guide for the exposed upper steps. Entry and guide charges are separate.",
+      "packing": "Grippy shoes and a close-fitting pack for the rock staircase",
+      "water": "Buy water on the plateau before the final climb.",
+      "signal": "Save your guide’s contact at the village. Ridge service varies.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/kalavantin-durg-trek",
+        "https://www.treksandtrails.in/treks/kalavantin-durg/",
+        "https://www.indiahikes.com/documented-trek/kalavantin-durg-trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d590e",
+    "name": "Tadiandamol",
+    "state": "Karnataka",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "Above Nalknad Palace the path crosses shola forest and the open slopes of Kodagu.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        75.608815,
+        12.21756411
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=1126894",
+    "imageUrl": "/treks/1126894.webp",
+    "photo": {
+      "author": "Navi guy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tadiandamol_Trek_25Aug_Pic_3_View_From_Top.jpg",
+      "title": "Tadiandamol Trek 25Aug Pic 3 View From Top.jpg"
+    },
+    "osmId": 19354123,
+    "trackName": "Tadiandmol Peak",
+    "maxAltitude": 5535,
+    "startPoint": "Nalknad Palace road",
+    "endPoint": "Nalknad Palace road",
+    "guide": {
+      "distance": "11–14 km",
+      "highPointM": 1748,
+      "season": "Oct–Feb",
+      "budget": [
+        700,
+        1800
+      ],
+      "access": "Travel via Kakkabe from Madikeri and arrange a drop near the palace road.",
+      "days": [
+        "Walk through the estate, pass the forest checkpoint and return from the grassland summit"
+      ],
+      "stay": "Coffee estate homestays around Kakkabe",
+      "permits": "Arrange forest entry for your date and pay the trail fee. Use valley accommodation after the walk.",
+      "packing": "Leech socks and a rain shell for the shola forest",
+      "water": "Bring water from the estate. Upper refills depend on rainfall.",
+      "signal": "Save the palace road junction before leaving Kakkabe.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/tadiandamol-trek",
+        "https://karnatakatourism.org/en/experiences/tadiandamol-trek-experience/",
+        "https://www.bikatadventures.com/Home/Itinerary/tadiyandamol-trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d590f",
+    "name": "Kudremukh Peak",
+    "state": "Karnataka",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "The path from Mullodi crosses streams and grassland on the way to the horse-shaped ridge.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        75.26855278,
+        13.12951111
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=2149022",
+    "imageUrl": "/treks/2149022.webp",
+    "photo": {
+      "author": "Karunakar Rayker",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shola_Grasslands_and_forests_in_the_Kudremukh_National_Park,_Western_Ghats,_Karnataka.jpg",
+      "title": "Shola Grasslands and forests in the Kudremukh National Park, Western Ghats, Karnataka.jpg"
+    },
+    "osmId": 16850469,
+    "trackName": "Kudremukh Trek",
+    "maxAltitude": 6076,
+    "startPoint": "Mullodi",
+    "endPoint": "Mullodi",
+    "guide": {
+      "distance": "18–22 km",
+      "highPointM": 1892,
+      "season": "Oct–Feb",
+      "budget": [
+        1500,
+        3200
+      ],
+      "access": "Reach Kalasa, then take a local jeep from Balegal to Mullodi.",
+      "days": [
+        "Start at the forest post, cross the streams and return from the peak before the cutoff"
+      ],
+      "stay": "Mullodi homestays arrange meals and jeeps.",
+      "permits": "Reserve a national park slot and forest guide. Jeep transfers are extra.",
+      "packing": "Leech socks, quick-drying clothes and a waterproof pack liner",
+      "water": "Treat stream water and carry enough for the open ridge.",
+      "signal": "Confirm your jeep at Mullodi. Most of the route is offline.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/kudremukh-trek",
+        "https://karnatakatourism.org/en/experiences/kudremukh-trek/",
+        "https://www.bikatadventures.com/Home/Itinerary/kudremukh-trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5910",
+    "name": "Kodachadri",
+    "state": "Karnataka",
+    "duration": 2,
+    "difficulty": "Moderate",
+    "description": "A forest approach via Hidlumane Falls climbs towards the ridge above the Mookambika sanctuary.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        74.87472222,
+        13.86083333
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=1553644",
+    "imageUrl": "/treks/1553644.webp",
+    "photo": {
+      "author": "Magentic Manifestations",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kodachadri.JPG",
+      "title": "Kodachadri.JPG"
+    },
+    "maxAltitude": 3704,
+    "wayIds": [
+      372698743,
+      679433481
+    ],
+    "trackName": "Hidlumane Falls and Sarvajna Peetha paths",
+    "mapLabel": "Falls and summit paths",
+    "startPoint": "Kattinahole",
+    "endPoint": "Kodachadri jeep stand",
+    "guide": {
+      "distance": "10–12 km",
+      "highPointM": 1343,
+      "season": "Oct–Feb",
+      "budget": [
+        1800,
+        3800
+      ],
+      "access": "Take a bus towards Kollur from Nittur and arrange the Kattinahole transfer.",
+      "days": [
+        "Reach the village and organise the guide and return jeep",
+        "Climb past Hidlumane Falls to the ridge, visit Sarvajna Peetha and return to the jeep stand"
+      ],
+      "stay": "Stay at a village homestay near Kattinahole.",
+      "permits": "Reserve the approved forest route. Confirm waterfall access, guide fees and the return jeep separately.",
+      "packing": "Shoes with wet-rock grip and dry bags for the waterfall section",
+      "water": "Fill at the homestay and treat stream water.",
+      "signal": "Arrange your return jeep before leaving the village.",
+      "sources": [
+        "https://www.indiahikes.com/documented-trek/kodachadri-trek",
+        "https://kstdc.co/wp-content/uploads/2024/09/Nature-Brochure-1.pdf#page=9",
+        "https://indiahikes.com/documented-trek/kodachadri-trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5911",
+    "name": "Savandurga",
+    "state": "Karnataka",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "The granite slope above the foothill temples offers views over the Arkavathi basin.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        77.2921,
+        12.9195
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=4248652",
+    "imageUrl": "/treks/4248652.webp",
+    "photo": {
+      "author": "Pravega",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Savandurga_Hill_02.jpg",
+      "title": "Savandurga Hill 02.jpg"
+    },
+    "osmId": 17918856,
+    "trackName": "Savanadurga",
+    "maxAltitude": 3917,
+    "startPoint": "Lakshmi Narasimha temple",
+    "endPoint": "Lakshmi Narasimha temple",
+    "guide": {
+      "distance": "4 km",
+      "highPointM": 1226,
+      "season": "Nov–Feb",
+      "budget": [
+        500,
+        1200
+      ],
+      "access": "Travel from Bengaluru via Magadi and take an auto to the Savandurga temple complex.",
+      "days": [
+        "Follow the marked Billigudda rock route to the Nandi pavilion and retrace it"
+      ],
+      "stay": "Stay in Magadi or return to Bengaluru.",
+      "permits": "Book the forest slot for Savandurga. Carry the ticket and ID to the checkpost.",
+      "packing": "High-grip shoes and a sun hat for bare granite",
+      "water": "Carry the full supply from the temple shops. There is no ridge refill.",
+      "signal": "Save the rock route before leaving the temple.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/savandurga-trek",
+        "https://karnatakaecotourism.com/treks/savanadurga",
+        "https://www.treksandtrails.in/treks/savandurga/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5912",
+    "name": "Madhugiri Fort",
+    "state": "Karnataka",
+    "duration": 1,
+    "difficulty": "Hard",
+    "description": "Fort gates and exposed rock slabs mark the ascent of the granite hill above Madhugiri.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        77.21,
+        13.66
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=5800077",
+    "imageUrl": "/treks/5800077.webp",
+    "photo": {
+      "author": "NithishKWiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Madhugiri_Fort_entrance_at_summit_Karnataka.jpg",
+      "title": "Madhugiri Fort entrance at summit Karnataka.jpg"
+    },
+    "osmId": 17918506,
+    "trackName": "Madhugiri Fort",
+    "maxAltitude": 2477,
+    "startPoint": "Madhugiri fort gate",
+    "endPoint": "Madhugiri fort gate",
+    "guide": {
+      "distance": "4–6 km",
+      "highPointM": 1198,
+      "season": "Nov–Feb",
+      "budget": [
+        400,
+        1000
+      ],
+      "access": "Take a bus from Tumakuru to Madhugiri and walk to the lower fort.",
+      "days": [
+        "Follow the successive gates and railings to the upper fort and descend the same way"
+      ],
+      "stay": "Rooms near the Madhugiri bus stand or in Tumakuru",
+      "permits": "Check gate hours and local admission charges at the fort entrance.",
+      "packing": "Shoes with a sticky sole and a cap for the exposed slabs",
+      "water": "Fill in town before climbing through the gates.",
+      "signal": "Town coverage varies behind the rock walls.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/madhugiri-fort",
+        "https://tumkur.nic.in/en/tourist-place/madhugiri-fort/",
+        "https://www.indiahikes.com/documented-trek/madhugiri-fort"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5913",
+    "name": "Kumara Parvatha",
+    "state": "Karnataka",
+    "duration": 2,
+    "difficulty": "Hard",
+    "description": "The climb from Kukke Subramanya passes forest and open grassland on the Pushpagiri ridge.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        75.68333333,
+        12.66666667
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=7483063",
+    "imageUrl": "/treks/7483063.webp",
+    "photo": {
+      "author": "Sujay Kulkarni",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:KumaraParvata.jpg",
+      "title": "KumaraParvata.jpg"
+    },
+    "osmId": 13650202,
+    "trackName": "Subramanya to Kumara Parvatha",
+    "maxAltitude": 4843,
+    "startPoint": "Kukke Subramanya",
+    "endPoint": "Kukke Subramanya",
+    "guide": {
+      "distance": "25–29 km",
+      "highPointM": 1712,
+      "season": "Oct–Feb",
+      "budget": [
+        2000,
+        4500
+      ],
+      "access": "Travel by bus to Kukke or take a jeep from Subrahmanya Road railway station.",
+      "days": [
+        "Climb through the forest to Bhattara Mane and the forest camp",
+        "Climb via Shesha Parvatha to the summit and descend to Kukke"
+      ],
+      "stay": "Reserve space near the forest post if overnight stays are open. No summit camping.",
+      "permits": "The Beedalli day route and this longer Kukke route have separate access rules. Confirm Kukke entry and overnight permission with the forest office before booking.",
+      "packing": "Headlamp, leech socks and a light daypack for the upper climb",
+      "water": "Refill at Bhattara Mane or the forest post before the long ridge.",
+      "signal": "Send your plans from Kukke. Coverage is poor inside the forest.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/kumara-parvatha-trek",
+        "https://karnatakatourism.org/en/attractions/kumara-parvatha/",
+        "https://logout.world/tours/kumara-parvatha-coorg-trek/",
+        "https://timesofindia.indiatimes.com/city/mysuru/kumara-parvatha-trekking-resumes-with-new-safety-rules/articleshow/135053995.cms"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5914",
+    "name": "Skandagiri",
+    "state": "Karnataka",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "The path above Papagni Math climbs to fort ruins overlooking the Nandi Hills.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        77.68277778,
+        13.4175
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=13549346",
+    "imageUrl": "/treks/13549346.webp",
+    "photo": {
+      "author": "Vijets at English Wikipedia",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Skandagiri.jpg",
+      "title": "Skandagiri.jpg"
+    },
+    "osmId": 227205,
+    "trackName": "Skandagiri",
+    "maxAltitude": 4557,
+    "startPoint": "Papagni Mutt",
+    "endPoint": "Papagni Mutt",
+    "guide": {
+      "distance": "8 km",
+      "highPointM": 1450,
+      "season": "Oct–Mar",
+      "budget": [
+        600,
+        1500
+      ],
+      "access": "Take a bus to Chikkaballapur and hire an auto to Kalavara village.",
+      "days": [
+        "Check in at Papagni Mutt, climb to the fort ruins and return within the booked slot"
+      ],
+      "stay": "Stay in Chikkaballapur for an early start.",
+      "permits": "Reserve a timed forest ticket. Carry ID and follow the allotted gate time.",
+      "packing": "Torch for early slots and a wind layer for the ridge",
+      "water": "Bring water from Chikkaballapur. There are no dependable trail shops.",
+      "signal": "Download the entry pass before reaching Kalavara.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/skandagiri-trek",
+        "https://karnatakatourism.org/en/experiences/skandagiri-trek/",
+        "https://www.indiahikes.com/documented-trek/skandagiri-trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5915",
+    "name": "Makalidurga",
+    "state": "Karnataka",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "A granite hill topped by a ruined fort rises above the lakes north of Bengaluru.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        77.50096,
+        13.432604
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=24957816",
+    "imageUrl": "/treks/24957816.webp",
+    "photo": {
+      "author": "Sanjeevengineer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Makalidurga_Hill.jpg",
+      "title": "Makalidurga Hill.jpg"
+    },
+    "osmId": 17165979,
+    "trackName": "Makali Durga",
+    "maxAltitude": 3642,
+    "startPoint": "Makalidurga trail gate",
+    "endPoint": "Makalidurga trail gate",
+    "guide": {
+      "distance": "4–6 km",
+      "highPointM": 1350,
+      "season": "Nov–Feb",
+      "budget": [
+        600,
+        1400
+      ],
+      "access": "Take a cab from Doddaballapur to the designated forest entrance.",
+      "days": [
+        "Follow the marked rocky path to the fort above the reservoir and retrace it"
+      ],
+      "stay": "Doddaballapur lodges or a return trip to Bengaluru",
+      "permits": "Book the forest entry slot and use the official approach away from the railway tracks.",
+      "packing": "Sun protection and shoes for loose stones",
+      "water": "Fill before reaching the gate. Carry water for the full loop.",
+      "signal": "Save the permit and pickup pin in town.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/makalidurga-trek",
+        "https://www.treksandtrails.in/treks/makalidurga/",
+        "https://www.indiahikes.com/documented-trek/makalidurga-trek"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5916",
+    "name": "Chembra Peak",
+    "state": "Kerala",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "Above the tea estates of Wayanad, the trail climbs to a heart-shaped lake below Chembra Peak.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        76.0830819,
+        11.547448
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=3827993",
+    "imageUrl": "/treks/3827993.webp",
+    "photo": {
+      "author": "Aneesh Jose",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chembra.jpg",
+      "title": "Chembra.jpg"
+    },
+    "maxAltitude": 4514,
+    "wayIds": [
+      298984701
+    ],
+    "trackName": "Chembra trekking point to Heart Lake",
+    "coordinateUrl": "https://www.openstreetmap.org/way/298984701",
+    "mapLabel": "Heart Lake trail",
+    "startPoint": "Chembra forest checkpoint",
+    "endPoint": "Chembra forest checkpoint",
+    "guide": {
+      "distance": "6 km",
+      "season": "Oct–Feb",
+      "budget": [
+        700,
+        2000
+      ],
+      "access": "Take a jeep from Meppadi via the tea estates to the forest ticket office.",
+      "days": [
+        "Continue to the watchtower and walk up to Heart Lake before returning to the checkpoint"
+      ],
+      "stay": "Stay in Meppadi or Kalpetta.",
+      "permits": "The guided entry tariff is quoted at ₹1,770 for up to five Indian visitors. Check the daily quota and current rate at the gate.",
+      "packing": "Rain cover and shoes for wet grass",
+      "water": "Buy water in Meppadi and carry it to the lake.",
+      "signal": "Keep your jeep details offline above the estates.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/chembra-peak-trek",
+        "https://www.dtpcwayanad.com/destination/chembra-peak-wayanad",
+        "https://www.indiahikes.com/documented-trek/chembra-peak-trek",
+        "https://www.bikatadventures.com/Home/Blog/diy-guide-to-chembra-peak-trek",
+        "https://www.keralatourism.org/ecotourism/trekking-programs/chembra-trek/14"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16e9888ef051a0d5917",
+    "name": "Agasthyakoodam",
+    "state": "Kerala",
+    "duration": 3,
+    "difficulty": "Hard",
+    "description": "The forest route from Bonacaud passes Athirumala on the approach to the peak.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        77.24572778,
+        8.61628889
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=9587643",
+    "imageUrl": "/treks/9587643.webp",
+    "photo": {
+      "author": "Unbound Rover",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Agasthyarkoodam.JPG",
+      "title": "Agasthyarkoodam.JPG"
+    },
+    "osmId": 21681365,
+    "trackName": "Agasthyakoodam Trail",
+    "maxAltitude": 5820,
+    "startPoint": "Bonacaud",
+    "endPoint": "Bonacaud",
+    "guide": {
+      "distance": "40–48 km",
+      "highPointM": 1868,
+      "season": "Jan–Feb",
+      "budget": [
+        4500,
+        7500
+      ],
+      "access": "Travel from Thiruvananthapuram via Vithura to the Bonacaud forest station.",
+      "days": [
+        "Walk through the reserve to Athirumala",
+        "Climb the upper slopes with the forest team and return to camp",
+        "Retrace the forest trail to Bonacaud"
+      ],
+      "stay": "Designated forest accommodation at Athirumala",
+      "permits": "The Kerala Forest Department releases seasonal slots. Allow about ₹3,000 for the pass and ecosystem charge, plus meals.",
+      "packing": "Leech socks, rain cover and reusable food containers",
+      "water": "Carry a refillable bottle and use the camp supply at Athirumala.",
+      "signal": "Save permits before Bonacaud. Reserve coverage is unreliable.",
+      "sources": [
+        "https://www.keralatourism.org/event/agasthyarkoodam-trekking/121/",
+        "https://www.treksandtrails.in/treks/agasthyarkoodam/",
+        "https://ecotourism.forest.kerala.gov.in/propertydetail/74",
+        "https://www.scribd.com/document/1009670506/ServicePlus-Online-Reservation-for-Agasthyarkoodam-Trekking-2026"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16f9888ef051a0d5918",
+    "name": "Meesapulimala",
+    "state": "Kerala",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "The route above Munnar crosses grass-covered ridges and pockets of shola forest.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        77.2044051,
+        10.0875014
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=32661663",
+    "imageUrl": "/treks/32661663.webp",
+    "photo": {
+      "author": "Sarathgks92",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Meeahapullimala.jpg",
+      "title": "Meeahapullimala.jpg"
+    },
+    "maxAltitude": 8461,
+    "wayIds": [
+      618509502,
+      50917811
+    ],
+    "trackName": "Meesapulimala summit path",
+    "coordinateUrl": "https://www.openstreetmap.org/way/50917811",
+    "mapLabel": "Meesapulimala summit path",
+    "startPoint": "Rhodo Valley",
+    "endPoint": "Rhodo Valley",
+    "guide": {
+      "distance": "8–16 km",
+      "highPointM": 2640,
+      "season": "Oct–Feb",
+      "budget": [
+        2000,
+        5500
+      ],
+      "access": "Report to the Kerala Forest Development Corporation in Munnar for the transfer to the starting point.",
+      "days": [
+        "Follow the guide over the grassland ridges to Meesapulimala and return to the authorised pickup"
+      ],
+      "stay": "Book a KFDC base camp tent or Rhodo Valley stay.",
+      "permits": "Use a KFDC trekking package. Confirm which transfers, guide and lodging the price includes.",
+      "packing": "Windproof jacket and waterproof shoes for the shola crossings",
+      "water": "Fill at base camp before the exposed ridge.",
+      "signal": "Set your return plan in Munnar. Mobile coverage fades above the tea estates.",
+      "sources": [
+        "https://indiahikes.com/documented-trek/meesapulimala-peak-trek",
+        "https://www.dtpcidukki.com/adventure/meesapulimala",
+        "https://www.exoticamp.com/blogs/meesapulimala-trek-complete-guide-permit-route-cost-best-time-and-tips"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16f9888ef051a0d5919",
+    "name": "Velliangiri Hills",
+    "state": "Tamil Nadu",
+    "duration": 1,
+    "difficulty": "Hard",
+    "description": "The pilgrimage trail from Poondi climbs a succession of hills west of Coimbatore.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        76.6873,
+        10.9888
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=25698518",
+    "imageUrl": "/treks/25698518.webp",
+    "photo": {
+      "author": "Silvershocky",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Velliangiri_Mountains.jpg",
+      "title": "Velliangiri Mountains.jpg"
+    },
+    "osmId": 16850460,
+    "trackName": "Velliangiri Climb",
+    "maxAltitude": 5837,
+    "startPoint": "Poondi temple",
+    "endPoint": "Poondi temple",
+    "guide": {
+      "distance": "13 km",
+      "highPointM": 1850,
+      "season": "Feb–May",
+      "budget": [
+        500,
+        1500
+      ],
+      "access": "Take the Coimbatore bus towards Poondi in the Velliangiri foothills.",
+      "days": [
+        "Pass the forest check, climb the seven hills to the shrine and retrace the route"
+      ],
+      "stay": "Stay near Poondi or in Coimbatore.",
+      "permits": "Entry follows the annual pilgrimage window and forest screening. Follow the plastic restrictions at Poondi.",
+      "packing": "Reusable bottles, a walking stick and a warm layer for the upper hills",
+      "water": "Fill at Poondi and carry enough between seasonal supply points.",
+      "signal": "Plan for patchy service above the foothills.",
+      "sources": [
+        "https://www.newindianexpress.com/states/tamil-nadu/2026/Jan/21/trekking-season-to-commence-at-coimbatores-velliangiri-hills-from-february-1",
+        "https://www.newindianexpress.com/amp/story/states/tamil-nadu/2026/Jan/21/trekking-season-to-commence-at-coimbatores-velliangiri-hills-from-february-1"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16f9888ef051a0d591a",
+    "name": "Dudhsagar Falls",
+    "state": "Goa",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "The forest approach through Bhagwan Mahavir Wildlife Sanctuary leads to the falls on the Mandovi.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        74.31416,
+        15.31277
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=2592560",
+    "imageUrl": "/treks/2592560.webp",
+    "photo": {
+      "author": "Riyazahammad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File%3ADhoodh_Sagar_falls.jpg",
+      "title": "Dhoodh Sagar falls.jpg"
+    },
+    "maxAltitude": 860,
+    "wayIds": [
+      915892251
+    ],
+    "trackName": "Dudhsagar waterfall walking trail",
+    "mapLabel": "Dudhsagar waterfall walking trail",
+    "startPoint": "Kulem jeep counter",
+    "endPoint": "Kulem jeep counter",
+    "guide": {
+      "distance": "0.4–1 km",
+      "season": "Oct–May",
+      "budget": [
+        900,
+        1800
+      ],
+      "access": "Reach Kulem station by train or road and report to the authorised jeep counter.",
+      "days": [
+        "Take the forest jeep to the drop-off, walk to the falls and return with your driver"
+      ],
+      "stay": "Kulem guesthouses or Mollem nature stays",
+      "permits": "Allow ₹600 per seat for the jeep plus park charges. Use the official approach. The railway tracks are off limits.",
+      "packing": "Shoes for wet boulders and a waterproof pouch",
+      "water": "Carry drinking water from Kulem for the forest excursion.",
+      "signal": "Save your vehicle number and return time. Service is weak by the falls.",
+      "sources": [
+        "https://forest.goa.gov.in/sites/default/files/2025-09/Management-Plan-of-Bhagwan-Mahavir-WIldlife-Sanctuary-and-National-Park.pdf#page=182",
+        "https://stag.dudhsagarjeeps.com/",
+        "https://forest.goa.gov.in/sites/default/files/2025-09/Management-Plan-of-Bhagwan-Mahavir-WIldlife-Sanctuary-and-National-Park.pdf#page=54",
+        "https://mygoa365.com/dudhsagar-falls-current-status-today/"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16f9888ef051a0d591b",
+    "name": "Deomali",
+    "state": "Odisha",
+    "duration": 1,
+    "difficulty": "Moderate",
+    "description": "Grassland tracks along the ridge look across the Eastern Ghats in Koraput district.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        82.98166667,
+        18.67555556
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=48216227",
+    "imageUrl": "/treks/48216227.webp",
+    "photo": {
+      "author": "Praptipanigrahi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Deomali.jpg",
+      "title": "Deomali.jpg"
+    },
+    "maxAltitude": 5285,
+    "wayIds": [
+      1014300584
+    ],
+    "trackName": "Deomali ridge approach",
+    "mapLabel": "Deomali approach",
+    "startPoint": "Putsil",
+    "endPoint": "Deomali watchtower",
+    "guide": {
+      "distance": "2.9 km point to point",
+      "highPointM": 1672,
+      "season": "Oct–Feb",
+      "budget": [
+        800,
+        1800
+      ],
+      "access": "Arrange a cab from Koraput via Semiliguda to the Putsil trail start.",
+      "days": [
+        "Follow the viewpoints across the tableland to Deomali Peak and finish at the watchtower"
+      ],
+      "stay": "Putsil nature camp or hotels in Koraput",
+      "permits": "EcoTour Odisha lists ₹100 trail entry and ₹500 guide fees per person, payable on site.",
+      "packing": "Wind layer, sun hat and closed shoes for the grassy ridge",
+      "water": "Fill in Putsil before the open tableland.",
+      "signal": "Agree on a watchtower pickup time before walking.",
+      "sources": [
+        "https://ecotourodisha.com/treks-trails/deomali/trail-to-deomali",
+        "https://koraput.odisha.gov.in/en/tourism/tourist-places/deomali"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16f9888ef051a0d591c",
+    "name": "Parasnath Hill",
+    "state": "Jharkhand",
+    "duration": 1,
+    "difficulty": "Hard",
+    "description": "The pilgrimage from Madhuban climbs through forest to the Jain shrines of Shikharji.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        86.129,
+        23.9634
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=3319054",
+    "imageUrl": "/treks/3319054.webp",
+    "photo": {
+      "author": "Nizil Shah",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Views_of_Shikharji_on_way_to_Anantnatha_Tonk_3.jpg",
+      "title": "Views of Shikharji on way to Anantnatha Tonk 3.jpg"
+    },
+    "maxAltitude": 4455,
+    "osmId": 16748368,
+    "trackName": "Shikharji Yatra",
+    "startPoint": "Madhuban",
+    "endPoint": "Madhuban",
+    "guide": {
+      "distance": "18 km",
+      "highPointM": 1350,
+      "season": "Oct–Mar",
+      "budget": [
+        400,
+        1200
+      ],
+      "access": "Take a shared vehicle from Parasnath railway station at Isri to Madhuban.",
+      "days": [
+        "Follow the pilgrim path to the hill shrines and descend to Madhuban. The full shrine circuit is longer."
+      ],
+      "stay": "Book a dharamshala or guesthouse in Madhuban.",
+      "permits": "Observe Jain pilgrimage rules at the shrines. Porter and palanquin services cost extra.",
+      "packing": "Modest clothing and a light bag for the long ascent",
+      "water": "Refill at pilgrim water points and carry water for the upper section.",
+      "signal": "Keep a meeting point in Madhuban. Summit reception is weak.",
+      "sources": [
+        "https://giridih.nic.in/tourist-place/parasnath/",
+        "https://panth.info/trails/parasnath-hill.html",
+        "https://www.waytoindia.com/travel-guide/jharkhand/parasnath-hill"
+      ]
+    }
+  },
+  {
+    "_id": "6b2bc16f9888ef051a0d591d",
+    "name": "Guru Shikhar",
+    "state": "Rajasthan",
+    "duration": 1,
+    "difficulty": "Easy",
+    "description": "A stepped path leads to the summit shrine on the highest point of the Aravalli range.",
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        72.77625,
+        24.64986111
+      ]
+    },
+    "sourceUrl": "https://en.wikipedia.org/?curid=3907912",
+    "imageUrl": "/treks/3907912.webp",
+    "photo": {
+      "author": "CorrectKnowledge",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Arbuda_Mountains.JPG",
+      "title": "Arbuda Mountains.JPG"
+    },
+    "maxAltitude": 5568,
+    "wayIds": [
+      185738389
+    ],
+    "trackName": "Guru Shikhar steps",
+    "mapLabel": "Summit steps",
+    "startPoint": "Guru Shikhar parking area",
+    "endPoint": "Guru Shikhar parking area",
+    "guide": {
+      "distance": "About 300 steps up",
+      "highPointM": 1722,
+      "season": "Oct–Mar",
+      "budget": [
+        300,
+        1000
+      ],
+      "access": "Hire a taxi from Mount Abu towards the observatory road.",
+      "days": [
+        "Climb the rock steps to the Dattatreya temple and viewpoint and return to the parking area"
+      ],
+      "stay": "Stay in Mount Abu town.",
+      "permits": "The viewpoint has no standard entry fee. Transport and parking are separate.",
+      "packing": "Easy-off shoes for the temple and a wind layer",
+      "water": "Buy water at the approach stalls before the steps.",
+      "signal": "Arrange pickup at the parking area. Ridge signal varies.",
+      "sources": [
+        "https://www.incredibleindia.gov.in/en/rajasthan/mount-abu/guru-shikhar",
+        "https://www.holidify.com/places/mount-abu/guru-shikhar-sightseeing-2849.html",
+        "https://rajasthanonwheeltours.com/guru-shikhar-mount-abu/"
       ]
     }
   }

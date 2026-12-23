@@ -1,39 +1,60 @@
 const express = require('express');
-const router = express.Router();
 const Bookmark = require('../models/Bookmark');
+const Trek = require('../models/Trek');
 const requireAuth = require('../middleware/requireAuth');
+const { isValidObjectId } = require('../middleware/validate');
+
+const router = express.Router();
 
 router.use(requireAuth);
 
 router.get('/', async (req, res) => {
   try {
-    const bookmarks = await Bookmark.find({ userId: req.user._id }).populate('trekId');
+    const bookmarks = await Bookmark.find({ userId: req.user._id }).populate({ path: 'trekId', match: { isModerated: true } });
+    const valid = bookmarks.filter((b) => b.trekId !== null);
 
-    const valid = bookmarks.filter(b => b.trekId !== null);
-
-    const staleIds = bookmarks.filter(b => b.trekId === null).map(b => b._id);
-    if (staleIds.length > 0) {
-      await Bookmark.deleteMany({ _id: { $in: staleIds } });
-    }
-
-    res.status(200).json(valid);
-  } catch (err) { res.status(400).json({ error: 'Radar failure' }); }
+    return res.status(200).json(valid);
+  } catch {
+    return res.status(500).json({ error: 'Could not load saved treks.' });
+  }
 });
-
 
 router.post('/', async (req, res) => {
+  const { trekId } = req.body || {};
+  if (!trekId || !isValidObjectId(trekId)) {
+    return res.status(400).json({ error: 'Valid trekId is required.' });
+  }
+
   try {
-    const bookmark = await Bookmark.create({ userId: req.user._id, trekId: req.body.trekId });
-    res.status(200).json(bookmark);
-  } catch (err) { res.status(400).json({ error: 'Already bookmarked or system error' }); }
+    const trekExists = await Trek.exists({ _id: trekId, isModerated: true });
+    if (!trekExists) {
+      return res.status(404).json({ error: 'Trek not found.' });
+    }
+
+    const existing = await Bookmark.findOne({ userId: req.user._id, trekId });
+    if (existing) {
+      return res.status(200).json(existing);
+    }
+
+    const bookmark = await Bookmark.create({ userId: req.user._id, trekId });
+    return res.status(201).json(bookmark);
+  } catch {
+    return res.status(400).json({ error: 'Could not save trek.' });
+  }
 });
 
-
 router.delete('/:trekId', async (req, res) => {
+  const { trekId } = req.params;
+  if (!isValidObjectId(trekId)) {
+    return res.status(400).json({ error: 'Invalid trekId.' });
+  }
+
   try {
-    await Bookmark.findOneAndDelete({ userId: req.user._id, trekId: req.params.trekId });
-    res.status(200).json({ message: 'Removed' });
-  } catch (err) { res.status(400).json({ error: 'Delete failed' }); }
+    await Bookmark.findOneAndDelete({ userId: req.user._id, trekId });
+    return res.status(200).json({ message: 'Removed' });
+  } catch {
+    return res.status(400).json({ error: 'Delete failed.' });
+  }
 });
 
 module.exports = router;

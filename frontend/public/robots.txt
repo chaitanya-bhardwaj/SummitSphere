@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /profile
+Disallow: /trips
+Disallow: /saved
+Disallow: /create
+Disallow: /edit-trek/
+
+Sitemap: /sitemap.xml

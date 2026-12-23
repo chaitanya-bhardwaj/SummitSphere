@@ -4,52 +4,62 @@ const bcrypt = require('bcrypt');
 const userSchema = new mongoose.Schema({
   name: {
     type: String,
-    required: [true, "Please enter your name"],
-    trim: true
+    required: [true, 'Please enter your name'],
+    trim: true,
+    minlength: [2, 'Name must be at least 2 characters long'],
+    maxlength: [80, 'Name must be at most 80 characters long'],
   },
   email: {
     type: String,
-    required: [true, "Please enter your email"],
+    required: [true, 'Please enter your email'],
     unique: true,
     lowercase: true,
+    trim: true,
     validate: {
-      validator: function(v) {
-        return /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/.test(v);
+      validator(v) {
+        return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
       },
-      message: "Please enter a valid email address"
-    }
+      message: 'Please enter a valid email address',
+    },
   },
+  googleId: { type: String, unique: true, sparse: true, select: false },
   password: {
     type: String,
-    required: [true, "Please enter your password"],
-    minlength: [6, "Password must be at least 6 characters long"]
+    required: function () { return !this.googleId; },
+    minlength: [6, 'Password must be at least 6 characters long'],
   },
   profilePicture: {
     type: String,
-    default: "https://res.cloudinary.com/dzj8q4m9c/image/upload/v1700000000/default-profile-picture.png"
+    default: '',
   },
   role: {
     type: String,
     enum: ['user', 'admin'],
-    default: 'user'
+    default: 'user',
   },
   resetPasswordToken: String,
   resetPasswordExpires: Date,
 }, { timestamps: true });
 
-userSchema.pre('save', async function() {
-  if (!this.isModified('password')) return;
+userSchema.pre('save', async function () {
+  if (!this.password || !this.isModified('password')) return;
   this.password = await bcrypt.hash(this.password, 10);
 });
 
-userSchema.statics.signup = async function(name, email, password) {
-  if (!name || !email || !password) throw Error('All fields must be filled');
+userSchema.statics.signup = async function (name, email, password) {
+  const cleanName = typeof name === 'string' ? name.trim() : '';
+  const cleanEmail = typeof email === 'string' ? email.trim().toLowerCase() : '';
 
-  const exists = await this.findOne({ email });
-  if (exists) throw Error('Email already in use');
+  if (!cleanName || !cleanEmail || !password) {
+    throw new Error('All fields must be filled');
+  }
 
-  const user = await this.create({ name, email, password });
-  return user;
+  const exists = await this.findOne({ email: cleanEmail });
+  if (exists) {
+    throw new Error('Email already in use');
+  }
+
+  return this.create({ name: cleanName, email: cleanEmail, password });
 };
 
 module.exports = mongoose.model('User', userSchema);

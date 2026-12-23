@@ -3,13 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
     <meta name="theme-color" content="#2d6a4f" />
-    <meta name="description" content="Discover, plan and explore the finest treks across India's Himalayas." />
-    <title>SummitSphere</title>
+    <meta name="description" content="Explore 72 mapped treks across India with trail guides, live weather alerts, elevation profiles, offline reading, and private trip planning." />
+    <meta property="og:site_name" content="SummitSphere" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="SummitSphere — Discover India's Finest Treks" />
+    <meta property="og:description" content="72 mapped treks across 18 Indian states with weather alerts, elevation profiles, offline guides, and trip planning." />
+    <meta property="og:image" content="/hero-1600.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="preload"
+      as="image"
+      href="/hero-1600.webp"
+      imagesrcset="/hero-800.webp 800w, /hero-1600.webp 1600w"
+      imagesizes="100vw"
+      fetchpriority="high"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700&family=Fraunces:ital,wght@0,700;0,900;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <title>SummitSphere — Discover India's Finest Treks</title>
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
